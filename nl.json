@@ -10,8 +10,6 @@
   },
   "authmodal": {
     "change_status_instruction": "Wijzig uw VRChat-status naar de onderstaande code, zodat het systeem weet dat u daadwerkelijk bent wie u zegt te zijn.",
-    "copied": "Gekopieerd!",
-    "copy": "Kopieer",
     "enter_username": "Voer uw VRChat-gebruikersnaam in om verder te gaan.",
     "find_account": "Vind uw account",
     "found_you": "Ben jij dit?",
@@ -296,7 +294,9 @@
     "clear_search": "Zoekopdracht wissen",
     "now": "nu",
     "step_n": "Stap {n}",
-    "manual": "Handmatig"
+    "manual": "Handmatig",
+    "are_you_sure": "Weet je het zeker?",
+    "copied": "Gekopieerd"
   },
   "components": {
     "accounttab": {
@@ -306,7 +306,6 @@
     },
     "accountverification": {
       "account_verification": "Accountverificatie.",
-      "after_verification_in_the_app_press_the_": "Nadat de verificatie in de app is voltooid, drukt u op de knop \"Doorgaan\" hieronder.",
       "already_friends_skip": "Al vrienden? Overslaan.",
       "primary_platform": "Welk platform gebruikt u?",
       "vrchat_desc": "Gebruik uw VRChat-Gebruikersnaam om te beginen",
@@ -316,19 +315,7 @@
       "resonite_search_error": "Deze Resonite-gebruiker is niet gevonden. Controleer de spelling of probeer de weergavenaam.",
       "vrchat_search_error": "Deze VRChat-gebruiker is niet gevonden. Controleer de spelling of probeer de volledige gebruikers-ID.",
       "verification_start_error": "Er is iets misgegaan bij het starten van de verificatie. Probeer eens opnieuw.",
-      "alternative_method_using_a_code_in_your_": "Alternatieve methode met behulp van een code in uw {platformName}-status.",
-      "automatic_verification": "Automatische verificatie.",
-      "automatic_verification_uses_a_secure_loc": "Automatische verificatie maakt gebruik van een veilig, lokaal inlogproces. Uw {platformName}-gegevens worden nooit naar de servers van GalleVR verzonden. Volg eenvoudigweg de ingebouwde instructies in de app om te beginnen.",
-      "back_to_options": "Terug naar de opties.",
       "link_your_vrchat_account_to_keep_your_ph": "Koppel uw {platformName}-account om uw foto's privé en veilig te houden. Uw inloggegevens zijn veilig en worden niet opgeslagen op de servers van GalleVR.",
-      "manual_verification": "Handmatige verificatie.",
-      "manual_verification_uses_a_unique_code_t": "De handmatige verificatie maakt gebruik van een unieke code die u kunt instellen in uw {platformName}-account. De app begeleidt u stap voor stap door dit proces.",
-      "next_step": "Volgende stap:",
-      "the_recommended_method_secure_private_an": "De aanbevolen methode. Veilig, discreet en snel.",
-      "use_this_method_if_you_prefer_not_to_log": "Gebruik deze methode als u er de voorkeur aan geeft om niet lokaal in te loggen met {platformNaam}, of als de automatische verificatie niet werkt.",
-      "when_to_use": "Wanneer te gebruiken:",
-      "your_login_information_never_leaves_your": "Uw inloggegevens verlaten uw apparaat nooit.",
-      "your_privacy_is_key": "Uw privacy staat voorop.",
       "who_are_you": "Wie ben u?",
       "enter_user_id_instruction": "Voeg in uw VRChat-Gebruikersnaam Naam/Gebruikers-ID (usr_...) of Resonite Gebruikers-ID (U-...).",
       "is_this_you": "Bent u hem?",
@@ -352,37 +339,26 @@
       "lookup_profile": "Profiel opzoeken"
     },
     "adminbadgemodal": {
-      "assign": "Toewijzen.",
-      "badge_updated": "Lintje bijgewerkt.",
       "done": "Voltooid.",
-      "error": "Fout: {error}",
-      "error_fetching_badges": "Fout bij het ophalen van de badges: {error}",
       "fetching": "Het ophalen van gegevens...",
-      "manage_badges": "Beheer badges.",
-      "remove": "Verwijderen."
+      "manage_badges": "Beheer badges."
     },
     "appearancetab": {
       "1200x400px_recommended": "Aanbevolen afmetingen: 1200 x 400 pixels.",
       "avatar_image": "Afbeelding van het profiel.",
-      "banner_image": "Afbeelding voor de banner.",
       "change_banner": "Wijzig banner.",
       "customize_how_your_profile_looks_to_othe": "Pas de weergave van uw profiel aan, zodat anderen het op hun eigen manier kunnen zien.",
       "profile_appearance": "Profielweergave",
       "supports_most_image_formats_lol": "Ondersteunt de meeste afbeeldingsformaten.",
-      "this_will_be_your_profile_picture_visibl": "Dit wordt uw profielfoto en is zichtbaar voor iedereen.",
       "upload_new": "Nieuw bestand uploaden"
     },
     "basicinfotab": {
-      "a_short_status_displayed_on_your_profile": "Een korte statusupdate die op uw profiel wordt weergegeven.",
       "bio": "Biografie.",
       "display_name": "Weergavenaam",
       "how_you_want_to_be_known": "Hoe u wilt worden aangesproken.",
       "personal_information": "Persoonlijke informatie",
-      "tell_others_a_bit_about_yourself": "Vertel anderen iets over jezelf.",
       "tell_others_about_yourself": "Vertel anderen over jezelf.",
-      "this_will_be_your_public_display_name": "Dit is de naam die publiekelijk getoond wordt.",
       "update_your_profile_information_visible_": "Bijwerk uw profielinformatie die zichtbaar is voor andere gebruikers.",
-      "whats_on_your_mind": "Wat houdt u bezig?",
       "status_placeholder": "Waar denk je aan?"
     },
     "batchactionstoolbar": {
@@ -394,31 +370,19 @@
     },
     "commentspanel": {
       "add_a_comment": "Voeg een reactie toe...",
-      "ago": "ago",
       "be_the_first_to_comment": "Wees de eerste om te reageren.",
-      "comment_deleted": "Reactie verwijderd.",
       "comments": "Commentaren",
       "comments_disabled_in_demo": "Commentaar is uitgeschakeld in de demoversie.",
-      "failed_to_add_comment": "Het lukte niet om het commentaar toe te voegen.",
-      "failed_to_delete_comment": "Het lukte niet om de reactie te verwijderen.",
-      "failed_to_update_favorite": "Kon favoriet niet bijwerken.",
       "like_this_comment": "Vind dit bericht leuk.",
       "no_comments_yet": "Nog geen reacties.",
-      "now": "nu",
-      "second": "seconde",
-      "seconds": "seconden",
       "your_profile": "Uw profiel",
       "reply": "Beantwoord",
       "replying_to": "Beantwoorden op {name}"
-    },
-    "communityguidelinesheader": {
-      "help_us_keep_gallevr_a_safe_and_welcomin": "Help om {appName} een veilige en gastvrije omgeving te houden."
     },
     "communityguidelinespage": {
       "1_respect_and_conduct": "1. Respect en gedrag.",
       "2_content_guidelines": "2. Richtlijnen voor inhoud.",
       "3_intellectual_property": "3. Intellectueel eigendom.",
-      "4_enforcement": "4. Handhaving",
       "all_content_must_follow": "Alle inhoud moet voldoen aan:",
       "be_kind": "Wees vriendelijk:",
       "content_depicting_illegal_acts_extreme_v": "Inhoud die illegale handelingen, extreme geweld of zelfbeschadiging afbeeldt, is niet toegestaan en zal indien nodig worden gemeld aan de autoriteiten.",
@@ -438,13 +402,9 @@
       "only_upload_photos_that_you_have_taken_o": "Alleen foto's uploaden die u zelf heeft gemaakt of waarvoor u toestemming hebt om ze te delen.",
       "our_mission": "Onze missie.",
       "own_your_captures": "Uw eigen foto's en video's beheren:",
-      "permanent_ban_from_gallevr_services": "Permanente blokkering van de diensten van {appName}.",
-      "removal_of_the_offending_content": "Verwijdering van de betreffende inhoud.",
       "respect_creators": "Respecteer de makers:",
       "see_something_wrong": "Ziet u iets dat niet klopt?",
-      "temporary_suspension_of_your_account": "Tijdelijke blokkering van uw account.",
       "treat_others_with_respect_harassment_bul": "Behandel anderen met respect. Pesten, intimidatie en haatdragende uitspraken zijn hier niet toegestaan.",
-      "violations_of_these_guidelines_may_resul": "Schendingen van deze richtlijnen kunnen leiden tot:",
       "vrchat_tos_compliance": "{platformName}: Naleving van de gebruiksvoorwaarden:",
       "vrchats_terms_of_service": "De algemene voorwaarden van {platformName}.",
       "we_reserve_the_right_to_determine_what_c": "Het moderatieteam behoudt zich het recht voor om te bepalen wat als een overtreding wordt beschouwd en neemt indien nodig passende maatregelen.",
@@ -477,18 +437,12 @@
     },
     "connectweb": {
       "browse_photos": "Blader door de foto's.",
-      "button_youll_be_automatically_signed_in_": "Knop. U wordt hier automatisch ingelogd.",
       "click_me": "Klik hier!",
       "code_expiration_info": "Voer dit in de applicatie {appName} in om direct een verbinding te maken. (Geldig tot over 10 minuten).",
       "create_galleries": "Galerijen maken",
-      "just_one_click_away": "U bent slechts een klik weg.",
-      "launch_the_gallevr_app_you_just_installe": "Start de zojuist geïnstalleerde {appName}-app en klik op de...",
       "once_youre_in_you_can": "Zodra u binnen bent, kunt u het volgende doen:",
-      "open_gallery": "\"Open galerie\"",
       "pair_instruction": "Voer deze code in de desktop-app van {appName} in om deze te koppelen aan dit account.",
-      "pair_with_desktop": "Combineer met de desktop-app.",
       "share_moments": "Momenten delen.",
-      "the_final_step_is_to_connect_the_app_to_": "De laatste stap is het verbinden van de applicatie met de website. Welkom bij {appName}!",
       "youre_all_set": "U bent klaar!",
       "generating_code": "Code genereren...",
       "generate_code": "Code genereren"
@@ -520,29 +474,15 @@
       "pick_another_gallery": "Andere kiezen"
     },
     "creditspage": {
-      "android": "Android",
-      "anu_ui": "Anu UI",
-      "backend": "Backend",
       "camera_has_been_instrumental_in_gallevrs": "Camera heeft een belangrijke rol gespeeld bij de ontwikkeling van {appName}. Hij heeft uitgebreid nieuwe functies getest op verschillende platformen, waaronder {os}, web en {device}. Zijn feedback en UI-concepten hebben direct invloed gehad op het ontwerp en de functionaliteit van de app, waardoor de gebruikerservaring intuïtief en gebruiksvriendelijker is geworden.",
       "core_team": "Kernteam",
-      "dart": "Dart",
       "every_share_helps_gallevr_grow": "Elke keer dat u dit deelt, helpt u {appName} verder groeien!",
-      "express": "Express.",
-      "flutter": "Flutter",
-      "frontend": "Frontend",
-      "im_in_charge_of_everything_at_gallevr_it": "Ik ben verantwoordelijk voor alles bij {appName}. Het begon als een klein programma dat ik uit persoonlijke noodzaak ontwikkelde, en het is uitgegroeid tot iets waarmee ik graag de wereld wil delen. Ik wist dat ik {appName} moest maken, en ik wilde dat het goed zou zijn.",
       "im_incredibly_grateful_to_misname_for_de": "Ik ben enorm dankbaar aan misname voor het ontwerpen van het logo voor {appName} en voor de waardevolle ontwerpadviezen die ze tijdens het hele project heeft gegeven. Haar creatieve talent heeft de visuele identiteit van {appName} verbeterd en heeft bijgedragen aan een meer verfijnde en professionele uitstraling.",
       "intro_paragraph": "Hallo daar, ik ben {name}! {appName} is een persoonlijk project waar ik al bijna {years} jaar aan werk. Het is volledig ontwikkeld vanuit mijn liefde voor de VR-community.",
-      "knex": "Knex",
-      "libwebp": "LibWebP",
       "logo_designer": "Logodesigner",
-      "photo_watcher": "Foto-observator",
-      "postgres": "PostgreSQL",
-      "router": "Router",
       "sharers": "Deelnemers",
       "special_thanks": "Speciale dankbetuigingen.",
       "supporters": "Ondersteuners.",
-      "technologies": "Technologieën.",
       "tester_roles": {
         "creator_and_developer": "Ontwikkelaar en bedenker.",
         "lead_tester_and_ui_consultant": "Hoofdtester en UI-consultant.",
@@ -552,8 +492,6 @@
         "windows_quest": "Venster- en zoekfunctionaliteit testen."
       },
       "testers": "Testpersonen",
-      "thanks_to_those_who_made_this_possible": "Bedankt aan allen die hieraan hebben bijgedragen.",
-      "unocss": "UnoCSS",
       "vrchat_community": "{platformName} Gemeenschap",
       "your_donations_help_keep_gallevr_running": "Uw donaties helpen ervoor te zorgen dat {appName} blijft functioneren.",
       "your_support_and_feedback_mean_the_world": "Jullie steun en feedback betekenen alles voor mij."
@@ -570,31 +508,19 @@
       "range_selected": "Bereik geselecteerd."
     },
     "downloadapp": {
-      "download_apk": "Download de APK-bestanden.",
-      "download_appimage": "Download de AppImage-installatie.",
-      "download_deb": "Download het .deb-bestand.",
-      "download_flatpak": "Download .flatpak bestand.",
-      "download_tar": "Download .tar.gz bestand.",
       "download_the_gallevr_app": "Download de {appName}-app.",
       "first_choose_your_platform_the_app_is_re": "Eerst, kies uw platform. De applicatie is nodig om uw foto's te authenticeren en te uploaden vanuit het spel.",
-      "for_linux": "Voor Linux.",
       "for_pc_vr": "Voor virtuele realiteit op de pc.",
-      "in_review_sideload_available": "In afwachting van beoordeling voor de Meta Quest Store. Blijf op de hoogte! U kunt het nu al installeren via een omweg.",
       "linux_description": "Kies het gewenste pakketformaat voor Linux.",
-      "linux_desktop": "Linux-bureaublad.",
       "plug_and_play": "Aansluiten en klaar voor gebruik.",
       "requires_sideloading": "Vereist handmatige installatie.",
       "standalone_vr": "Autonome VR-ervaring."
-    },
-    "favoritesheader": {
-      "your_collection_of_favorite_memories": "Uw verzameling van dierbare herinneringen."
     },
     "favoritespage": {
       "mark_some_photos_as_favorites_to_see_the": "Markeer bepaalde foto's als favorieten om ze hier te bekijken.",
       "no_favorite_photos_yet": "Nog geen favoriete foto's geselecteerd."
     },
     "feedheader": {
-      "explore_the_latest_moments_from_the_comm": "Ontdek de meest recente updates en berichten van de gemeenschap.",
       "feed": "Mediafeed."
     },
     "feedpage": {
@@ -608,14 +534,11 @@
       "empty_new_title": "Geen nieuwe uploads.",
       "empty_trending_desc": "Kom later terug om te zien welke trends er zijn.",
       "empty_trending_title": "Er zijn geen posts die trendy zijn.",
-      "failed_to_fetch_feed": "Kon de inhoud niet ophalen.",
       "gallery": "Galerij",
-      "loading_feed": "Het laden van de nieuwsfeed is bezig...",
       "new_post": "Nieuwe Upload",
       "next_post": "Volgende bericht",
       "photo": "Foto",
       "previous_post": "Vorige bericht",
-      "post_not_found_or_you_do_not_have_access": "Bericht niet gevonden of u heeft geen toegang.",
       "share_gallery": "Deel een galerij",
       "share_photo": "Deel een foto",
       "scroll_to_top": "Scroll naar de Top",
@@ -624,23 +547,23 @@
     },
     "feedpostcard": {
       "delete_post": "Bericht verwijderen.",
-      "post_link_copied": "De link is gekopieerd!",
       "report_post": "Meld deze post.",
       "this_action_cannot_be_undone_the_post_wi": "Deze actie kan niet worden teruggedraaid. De bericht zal permanent worden verwijderd."
     },
     "galleriesheader": {
-      "galleries": "Galerijen",
-      "organize_and_share_your_vr_photos": "Organiseer en deel uw virtuele reality-foto's."
+      "galleries": "Galerijen"
     },
     "galleriespage": {
       "create_a_gallery_to_organize_your_photos": "Maak een galerij om uw foto's te organiseren.",
       "failed_to_create_gallery": "Kon de galerij niet aanmaken.",
       "failed_to_delete_gallery": "Kon de galerij niet verwijderen.",
-      "failed_to_update_gallery": "Kon de galerij niet bijwerken.",
       "gallery_created_successfully": "Galerij succesvol aangemaakt.",
       "gallery_deleted_successfully": "Galerij succesvol verwijderd.",
       "gallery_updated_successfully": "Galerij succesvol bijgewerkt.",
-      "no_user_id_available": "Geen gebruikers-ID beschikbaar."
+      "no_user_id_available": "Geen gebruikers-ID beschikbaar.",
+      "leave_gallery_confirm": "Weet je zeker dat je \"{name}\" wilt verlaten?",
+      "delete_gallery_confirm": "Weet je zeker dat je \"{name}\" wilt verwijderen?",
+      "you_will_lose_access": "Je verliest de toegang tot deze galerij."
     },
     "gallerycard": {
       "edit_gallery": "Bewerken galerij"
@@ -682,7 +605,6 @@
       "select_instance_type": "Kies het instantietype."
     },
     "galleryheader": {
-      "browse_your_vr_photos": "Bekijk uw VR-foto's.",
       "search": "Zoeken..."
     },
     "gallerypage": {
@@ -692,10 +614,7 @@
     },
     "galleryselector": {
       "create_a_gallery": "Maak een galerij.",
-      "failed_to_add_photo_to_gallery": "Het lukte niet om de foto aan de galerij toe te voegen.",
-      "no_description": "Geen beschrijving beschikbaar.",
-      "no_galleries_available": "Er zijn geen galerijen beschikbaar.",
-      "photo_added_to_gallery": "Foto toegevoegd aan de galerij."
+      "no_galleries_available": "Er zijn geen galerijen beschikbaar."
     },
     "gallerytab": {
       "hide_gallery_from_profile": "Verberg de galerij op het profiel.",
@@ -706,12 +625,8 @@
     "galleryviewer": {
       "added_count_photos_to_gallery": "Succesvol toegevoegd: {count} foto's aan de galerij.",
       "added_count_photos_to_gallery_partial": "{succeeded} van de {total} foto's toegevoegd aan de galerij. {failed} mislukt",
-      "an_error_occurred_while_adding_photos": "Er is een fout opgetreden bij het toevoegen van foto's.",
       "deleted_count_photos": "Succesvol verwijderd: {count} foto's.",
       "deleted_count_photos_partial": "{succeeded} van de {total} foto's verwijderd. {failed} mislukt",
-      "failed_to_add_photo": "Foto kon niet worden toegevoegd.",
-      "failed_to_load_gallery": "Galerij kon niet worden geladen.",
-      "failed_to_load_gallery_photos": "De foto's van de galerij konden niet worden geladen.",
       "no_photos_found_in_this_gallery": "Geen foto's gevonden in deze galerij.",
       "search_gallery_photos": "Zoek in de fotogalerij...",
       "try_adjusting_your_search": "Probeer uw zoekopdracht aan te passen."
@@ -721,7 +636,6 @@
       "default_sort": "Sorteer de normale manier",
       "filters": "Filters:",
       "from_date": "Vanaf {datum}",
-      "gallery_link_copied": "Galeriekoppeling gekopieerd!",
       "share": "Deel.",
       "show_less": "Minder weergeven",
       "until_date": "Tot {datum}.",
@@ -733,7 +647,7 @@
       "database": "Database",
       "disk": "Schijf",
       "every_10s": "Elke 10 seconden.",
-      "live_update": "Live update",
+      "live_update": "Automatisch vernieuwen",
       "load_history": "Laadhistorie",
       "postgresql": "PostgreSQL",
       "process": "Proces",
@@ -749,14 +663,12 @@
       "instance": "Instantie:"
     },
     "homeheader": {
-      "welcome_back": "Welkom terug,",
-      "your_vr_photo_dashboard": "Uw VR-fotodashboard."
+      "welcome_back": "Welkom terug,"
     },
     "homepage": {
       "browse_search_and_manage_all_your_vr_pho": "Blader door, zoek en beheer al uw virtuele reality-foto's.",
       "community_feed": "Gemeenschapsberichtencentrum",
       "no_photos_of_you_by_others_found": "Geen foto's gevonden waarop u door anderen te zien is.",
-      "photos_of_you_by_others": "Foto's van jou, gemaakt door anderen.",
       "photos_you_are_in": "Foto's u in zit",
       "photos_you_might_be_in": "Foto's u Meschien In Zit",
       "no_photos_you_are_in_found": "Geen getagde foto's gevonden",
@@ -782,7 +694,6 @@
       "contrast": "Contrast.",
       "curves": "Curven",
       "edit_image": "Afbeelding bewerken",
-      "edits_applied_successfully": "De wijzigingen zijn succesvol toegepast!",
       "free_filters": "Gratis filters.",
       "mega": "Mega.",
       "presets": "Voorgeprogrammeerde instellingen.",
@@ -808,7 +719,6 @@
       "change_promo_image": "Wijzig promotieafbeelding.",
       "click_to_upload": "Klik om te uploaden.",
       "failed_to_read_image_file": "Het geselecteerde afbeeldingsbestand kon niet worden gelezen",
-      "file_is_too_large_maximum_size_is_5mb": "Het bestand is te groot. De maximale bestandsgrootte is 5 MB.",
       "image_preview": "Afbeeldingvoorbeeld.",
       "leave_empty_to_use_your_vrchat_profile_p": "Laat dit veld leeg om uw profielfoto van {platformName} te gebruiken.",
       "or": "OR",
@@ -827,10 +737,6 @@
       "could_not_load_image": "Afbeelding kon niet worden geladen.",
       "draw_a_box_around_someone_to_tag_them": "Teken een kader rond iemand om die persoon te markeren.",
       "edited_label": "(bewerkt)",
-      "edited_photo_uploaded_successfully_reloa": "De bewerkte foto is succesvol geüpload! De pagina wordt opnieuw geladen...",
-      "failed_to_load_comments": "Het lukte niet om de reacties te laden.",
-      "failed_to_remove_tag": "Het lukte niet om de tag te verwijderen.",
-      "failed_to_save_tag": "Het lukte niet om de markering op te slaan.",
       "filter_people_in_photo": "Filter personen op foto's...",
       "finish_tagging": "Het taggen is voltooid.",
       "finish_stickers": "Stickers af maken",
@@ -841,7 +747,6 @@
       "remove_tag": "Verwijder de markering.",
       "tag_people": "Mensen taggen.",
       "tag_this_person": "Markeer deze persoon.",
-      "uploading_edited_photo": "Het bewerken van de foto is voltooid. De foto wordt nu geüpload...",
       "flip_horizontal": "Flip Horizontaalig",
       "flipping_image": "We flippen de foto..."
     },
@@ -849,9 +754,7 @@
       "are_you_sure_you_want_to_delete_this_photo": "Weet u zeker dat u deze foto wilt verwijderen?",
       "are_you_sure_you_want_to_delete_this_post_this_action_cannot_be_undone": "Weet u zeker dat u dit bericht wilt verwijderen? Deze actie kan niet worden teruggedraaid.",
       "are_you_sure_you_want_to_remove_this_photo_from_the_gallery": "Bent u zeker dat u deze foto uit de galerij wilt verwijderen?",
-      "downloading_image": "Afbeelding wordt gedownload...",
       "failed_to_delete_photo": "Kon de foto niet verwijderen.",
-      "failed_to_remove_photo": "Kon de foto niet verwijderen.",
       "failed_to_remove_photo_from_gallery": "Kon de foto niet verwijderen uit de galerij.",
       "photo_deleted_successfully": "Foto succesvol verwijderd.",
       "photo_removed_from_gallery": "Foto verwijderd uit de galerij.",
@@ -859,9 +762,7 @@
     },
     "imageviewercontrols": {
       "add_to_gallery": "Voeg toe aan de galerij.",
-      "added_count_photos_to_gallery": "Toegevoegd: {count} foto's aan de galerij.",
       "copy_link": "Link kopiëren",
-      "deleted_count_photos": "Het aantal foto's ({count}) is verwijderd.",
       "download": "Downloaden",
       "edit_photo": "Foto bewerken",
       "more_actions": "Meer acties.",
@@ -897,18 +798,15 @@
       "upgrade_to_upload": "Upgrade naar Super Supporter om je eigen te uploaden!",
       "delete_permanently": "Permanent verwijderen",
       "remove_from_saved": "Verwijderen uit opgeslagen",
-      "delete_sticker": "Sticker verwijderen"
+      "delete_sticker": "Sticker verwijderen",
+      "delete_sticker_desc": "Hiermee wordt de sticker permanent verwijderd uit alle foto’s en reacties. Dit kan niet ongedaan worden gemaakt."
     },
     "landingcta": {
       "download_app": "App downloaden",
-      "free_to_use": "Gratis te gebruiken.",
       "gallevr_is_free_with_unlimited_storage_j": "{appName} is gratis en biedt onbeperkte opslagruimte. Koppel eenvoudig uw {platformName}-account om te beginnen.",
       "get_started_now": "Begin direct.",
       "in_minutes": "In enkele minuten.",
-      "instant_setup": "Directe installatie.",
-      "join_the_vr_community_organizing_their_m": "Word lid van de VR-community en organiseer je herinneringen met {appName}.",
-      "no_extra_account_needed": "Geen extra account nodig.",
-      "private_by_default": "Standaard ingesteld op privé."
+      "no_extra_account_needed": "Geen extra account nodig."
     },
     "landingdownload": {
       "become_a_supporter": "Word supporter.",
@@ -919,13 +817,11 @@
       "gallevr_is_a_solo_project_your_support_h": "{appName} is een solo project. Uw steun helpt om de kosten te dekken en zorgt ervoor dat het platform beschikbaar blijft voor iedereen.",
       "join_our_amazing_supporters": "Word lid van onze geweldige community!",
       "need_help": "Hulp nodig?",
-      "quest_pico": "{device} / {device}",
       "support_development": "Ondersteuning bij ontwikkeling.",
       "support_gallevr": "Ondersteuning voor {appName}.",
       "supporter_badge": "Supportersbadge",
       "try_new_features_first": "Probeer de nieuwe functies als eerste uit.",
-      "view_setup_guide": "Bekijk de installatiehandleiding.",
-      "vr_application": "Virtuele realiteit applicatie."
+      "view_setup_guide": "Bekijk de installatiehandleiding."
     },
     "landingfeatures": {
       "browse_on_your_phone_view_in_vr": "Blader door de inhoud op uw telefoon, bekijk het in virtual reality.",
@@ -958,8 +854,6 @@
       "free_unlimited_and_built_with_love": "creëren een overzichtelijke verzameling van uw herinneringen, die direct vindbaar is en eenvoudig te delen.",
       "gallevr_app": "{appName}-app",
       "gallevr_is_a_social_platform_for_your_vr": "Bent u het beu om door rommelige lokale mappen te zoeken?",
-      "pathfinder_announcement": "Krijg vandaag nog uw exclusieve \"Padvinder\"-badge.",
-      "show_me_more": "Laat meer zien.",
       "vr_photos": "VR-foto's"
     },
     "landingjourney": {
@@ -974,54 +868,33 @@
     },
     "landingpage": {
       "a_social_platform_for_your_vr_photos_cap": "Een sociaal platform voor uw virtuele reality-foto's. Maak foto's, deel ze en vind direct uw favoriete momenten.",
-      "authentication_failed": "Authenticatie mislukt.",
-      "authentication_failed_please_try_again": "Authenticatie mislukt. Probeer het opnieuw.",
       "copyright_all_rights_reserved": "© {year} {appName}. Alle rechten voorbehouden.",
-      "other_stuff": "Overige informatie",
-      "watch_video": "Bekijk de video.",
-      "welcome_back": "Welkom terug!"
+      "watch_video": "Bekijk de video."
     },
     "landingshowcase": {
       "a_full_social_platform": "Een compleet sociaal platform.",
       "back_to_gallery": "Terug naar de galerij.",
-      "build_your_brand_and_social_presence": "Bouw uw merk en online aanwezigheid op.",
       "features": {
         "favorites": {
           "description": "Markeer uw favoriete momenten met een hartje. Uw favorieten worden automatisch gesynchroniseerd op al uw apparaten.",
-          "label": "Favorieten",
-          "title": "   Aanbevolen producten."
+          "label": "Favorieten"
         },
         "gallery": {
           "description": "Nog geen zoeken door mappen of je afvragen waar die perfecte foto gebleven is. Alles bevindt zich precies op de plek waar u het verwacht.",
-          "label": "Foto's",
-          "title": "Al uw foto's, allemaal op een plek."
+          "label": "Foto's"
         },
         "profile": {
           "description": "Toon je mooiste foto's en volg je vrienden om hun nieuwste avonturen in de metaverse te zien.",
-          "label": "Profiel",
-          "title": "Uw virtuele identiteit."
+          "label": "Profiel"
         },
         "viewer": {
           "description": "Elke foto bevat metadata over de locatie waar deze is gemaakt en wie er aanwezig was. Tik op de namen van de personen om hun profielen te bekijken.",
-          "label": "Kijker.",
-          "title": "Gedetailleerde weergave."
+          "label": "Kijker."
         }
       },
-      "filter_as_you_type_find_what_you_want": "Filter de resultaten terwijl u typt en vind wat u zoekt.",
-      "find_your_photos_instantly": "Vind uw foto's direct.",
-      "follow_friends_to_see_their_latest_adven": "Volg je vrienden om hun laatste avonturen te zien.",
-      "gallevr": "{appName}",
       "heart_photos_in_the_gallery_to_see_them_": "Foto's met hartjes in de galerij, bekijk ze hier.",
       "i_was_tired_of_scrolling_through_endless": "Ik had genoeg van het eindeloos doorbladeren van mappen. Daarom heb ik een betere manier ontwikkeld om virtuele realiteit-herinneringen te bekijken, te delen en mee te interageren.",
-      "instant_profile_access_for_anyone_presen": "Directe toegang tot profielen voor iedereen die aanwezig is.",
-      "mark_your_best_photos_as_favorites": "Markeer uw favoriete foto's als \"favoriet\".",
-      "no_favorites_yet": "Nog geen favorieten geselecteerd.",
-      "oneclick_favoriting_from_any_view": "Met één klik toevoegen aan favorieten vanuit elke weergave",
-      "remember_the_exact_world_and_instance": "Denk eraan om de exacte omgeving en instantie te noteren.",
-      "see_every_player_present_in_the_photo": "Bekijk alle spelers die op de foto staan.",
-      "showcase_your_journey_and_top_shots": "Toon uw reis en de beste foto's.",
-      "syncs_instantly_across_all_your_devices": "Synchroniseert direct op al uw apparaten.",
-      "your_best_moments_always_one_tap_away": "De beste momenten van je leven, altijd slechts één tik weg."
+      "no_favorites_yet": "Nog geen favorieten geselecteerd."
     },
     "landingtestimonials": {
       "hear_from_the_awesome_people_who_are_alr": "Ontdek hoe geweldige mensen al gebruikmaken van {appName}.",
@@ -1039,11 +912,12 @@
       "no_additional_information": "Geen aanvullende informatie.",
       "photo_info": "Foto-informatie",
       "players": "Spelers",
-      "world": "Wereld"
+      "world": "Wereld",
+      "file": "Bestand",
+      "photographer": "Fotograaf"
     },
     "notificationspanel": {
       "avatar_alt": "Afbeelding van de acteur voor melding {id}.",
-      "get_notified_even_when_the_page_is_in_th": "Je ontvangt meldingen, zelfs als de pagina op de achtergrond draait.",
       "notifications": "Meldingen",
       "you_have_no_notifications": "U heeft geen meldingen ontvangen."
     },
@@ -1053,16 +927,12 @@
       "you_must_be_logged_in": "U moet ingelogd zijn.",
       "you_must_be_logged_in_to_support_us": "U moet ingelogd zijn om ons te kunnen ondersteunen."
     },
-    "photogallery": {
-      "failed_to_fetch_photos_with_user": "Kon de foto's met de gebruiker niet ophalen."
-    },
     "photopickermodal": {
       "clear_search": "Zoekopdracht wissen",
       "filter_placeholder": "Filter op wereld, speler of datum...",
       "loading_photos": "Uw foto's in laden...",
       "no_photos_match": "Er zijn geen foto's die aan je filter voldoen.",
       "pick_one_photo": "Kies één foto uit uw galerij",
-      "pick_up_to_5_photos": "Selecteer maximaal 5 foto's uit je galerij",
       "photos_selected": "{count} foto geselecteerd | {count} foto's geselecteerd",
       "select": "Selecteer",
       "select_a_photo": "Selecteer een Foto",
@@ -1083,13 +953,10 @@
     },
     "platforminstructions": {
       "apk": ".apk",
-      "appimage": ".AppImage",
       "download_and_open_the": "Download en open het volgende bestand.",
-      "download_appimage": "Download de AppImage-installatiebestanden.",
       "enable_vrchat_logging": "Activeer het loggen voor {platformName}.",
       "exe": ".exe",
       "file": "bestand.",
-      "file_from_the_previous_step": "bestand van de vorige stap.",
       "file_in_your_pico_browser": "Bewaar het bestand in de webbrowser van uw apparaat.",
       "find_and_open_it_from_your_main_app_libr": "Zoek het bestand en open het vanuit de hoofdmap van uw applicaties.",
       "find_and_open_it_from_your_unknown_sourc": "Vind het bestand en open het vanuit uw map met \"Onbekende bronnen\".",
@@ -1103,17 +970,12 @@
       "get_the": "Grijp de",
       "go_back_to_step_1_and_select_your_platfo": "Ga terug naar stap 1 en kies uw platform om de specifieke installatie-instructies te bekijken.",
       "in_vrchat_go_to_settings_debug_and_set_l": "Ga in {platformName} naar Instellingen → Foutopsporing en stel de logboekregistratie in op \"Volledig\".",
-      "install_apk": "Installeer het APK-bestand.",
       "launch_gallevr": "Start {appName}.",
-      "make_executable": "Maak uitvoerbaar.",
       "open_gallevr": "Open {appName}.",
       "open_the_app_from_your_desktop_or_start_": "Open de applicatie vanuit uw bureaublad of het startmenu.",
       "open_the_file_and_follow_the_installatio": "Open het bestand en volg de installatiewizard.",
       "please_select_a_platform": "Selecteer een platform:",
-      "right_click_the_appimage_file_go_to_permissions_a": "Klik met de rechtermuisknop op het AppImage-bestand, ga naar \"Rechten\" en vink de optie \"Sta bestand uit als programma te voeren\" aan.",
       "run_installer": "Start de installatie.",
-      "sideload_apk": "APK-bestand sideloaden.",
-      "use_sidequest_or_adb_to_install_the_down": "Gebruik Sidekick (voor het apparaat) of ADB om de gedownloade bestanden te installeren.",
       "view_on_meta_store": "Bekijk de Meta Store.",
       "resonite_integration": "Resonite Integratie",
       "resonite_desc": "Als je {appName} Gebruikt met Resonite, Zorg ervoor dat je het volgende hebt geïnstalleerd voor een volledig naadloze ervaring met het bijhouden van fotometadata",
@@ -1145,18 +1007,15 @@
     "profileheader": {
       "followers": "volgers",
       "following": "volgend",
-      "gallevr_join_date": "{appName} Datum van aanmelding.",
       "joined_gallevr": "Aangemeld bij {appName}.",
       "joined_vrchat": "Aangemeld bij {platformName}.",
       "manage": "Beheren.",
       "profile_banner": "Profielbanner",
-      "profile_link_copied": "Profielkoppeling gekopieerd!",
       "report_user": "Gebruiker melden.",
       "share_profile": "Delen",
       "this_user_is_not_registered_on_gallevr_d": "Deze gebruiker is niet geregistreerd bij {appName}. Er worden openbare gegevens van het {platformName}-platform weergegeven.",
       "total_favorites": "Totaal aantal favorieten.",
       "views": "Opinies",
-      "vrchat_join_date": "{platformName} Datum van aanmelding.",
       "vrchat_profile": "{platformName}-profiel",
       "block_user": "Block Gebruiker",
       "unblock_user": "Unblock Gebruiker",
@@ -1182,13 +1041,8 @@
       "posts": "Berichten",
       "showcase": "Presentatie"
     },
-    "publicgallerypage": {
-      "failed_to_load_photos": "De foto's konden niet worden geladen.",
-      "please_log_in_to_favorite_photos": "Log alstublieft in om uw favoriete foto's op te slaan."
-    },
     "reportmodal": {
       "additional_details": "Aanvullende details",
-      "failed_to_submit_report": "Het rapport kon niet worden verzonden.",
       "failed_to_submit_report_please_try_again": "Het rapport kon niet worden verzonden. Probeer het opnieuw.",
       "harassment_or_bullying": "Het is belangrijk om te weten dat intimidatie of pesten niet acceptabel is.",
       "illegal_content": "Illegale inhoud.",
@@ -1230,30 +1084,12 @@
       "date_this_year": "Dit jaar",
       "date_today": "Vandaag",
       "date_yesterday": "Gisteren",
-      "no_recent_searches": "Geen recente zoekopdrachten.",
-      "recent_searches": "Recente zoekopdrachten",
       "scroll_for_more": "Scroll om meer resultaten te zien (Toont {current} van {total}).",
       "search_date": "date: Zoeken op datum (maart, vorige week, before 2025...)",
       "search_edited": "bewerkt: Filter op basis van de bewerkingsstatus (ja/nee).",
       "search_player": "Speler: Zoeken op naam van de speler.",
       "search_world": "wereld: Zoek op naam van de wereld.",
       "type_to_search": "Typ om te zoeken naar {type}"
-    },
-    "searchresultspage": {
-      "discover_photos": "Ontdek foto's.",
-      "enter_a_search_term_above_to_find_users_": "Voer een zoekterm in hierboven om gebruikers en foto's te vinden.",
-      "find_users": "Vind gebruikers.",
-      "find_users_and_photos": "Vind gebruikers en foto's.",
-      "loading_more_results": "Het laden van meer resultaten...",
-      "no_more_results_to_load": "Geen resultaten meer om te laden.",
-      "no_photos_found_matching_your_search": "Geen foto's gevonden die overeenkomen met uw zoekopdracht.",
-      "no_users_found_matching_your_search": "Er zijn geen gebruikers gevonden die overeenkomen met uw zoekopdracht.",
-      "results_for": "Resultaten voor:",
-      "scroll_for_more_results": "Scroll om meer resultaten te zien.",
-      "search": "Zoeken",
-      "search_users_or_photos": "Zoek naar gebruikers of foto's...",
-      "start_your_search": "Begin uw zoektocht.",
-      "users": "Gebruikers."
     },
     "settingspage": {
       "account": "Account",
@@ -1272,11 +1108,9 @@
       "language_es": "Español",
       "language_nl": "Nederlands",
       "language_ja": "日本語",
-      "manage_your_preferences_and_account": "Beheer uw voorkeuren en uw account.",
       "reduced_motion": "Verminderde beweging.",
       "select_format": "Selecteer formaat...",
       "select_language": "Selecteer taal...",
-      "settings": "Instellingen.",
       "sign_out": "Uitloggen",
       "sign_out_description": "Meld u af bij deze browser. U moet zich opnieuw aanmelden om foto's te beheren.",
       "ui_language": "Gebruikersinterface-taal.",
@@ -1290,8 +1124,6 @@
       "go_home": "Naar huis."
     },
     "setuppage": {
-      "gallevr_setup": "{appName} Installatie",
-      "lets_get_you_set_up_in_just_a_few_minute": "Laten we u in slechts een paar minuten aan de slag helpen.",
       "steps": {
         "connect": "Verbinden.",
         "download": "Downloaden",
@@ -1300,43 +1132,29 @@
       }
     },
     "sharetofeedmodal": {
-      "a_title_is_required_to_share_a_post": "Een titel is vereist om een bericht te delen.",
       "add_a_catchy_title": "Voeg een pakkende titel toe...",
-      "failed_to_share_post": "Het delen van de post is mislukt.",
       "landscape_avatar_event": "landschap, avatar, evenement",
-      "photo_shared_to_the_feed": "Foto gedeeld op de tijdlijn!",
       "share_post": "Deel bericht",
       "show_world_data": "Wereldgegevens weergeven",
       "show_player_tags": "Speelerstags weergeven"
     },
     "sidebar": {
       "collapse": "Inklappen",
-      "collapse_sidebar": "Zijbalk Inklappen",
       "expand": "Uitbreiden",
       "expand_sidebar": "Zijbalk Uitbreiden",
       "go_to_landing_page": "Ga naar de landingspagina.",
       "profile": "Profiel"
     },
     "successpage": {
-      "all_features_have_been_automatically_act": "Alle functies zijn automatisch geactiveerd voor uw account. U kunt uw abonnement op elk moment beheren via de instellingen van uw profiel.",
-      "eternal_gratitude": "Mijn eeuwige dankbaarheid.",
-      "helps_me_keep_the_lights_on_and_the_serv": "Helpt mij om de elektriciteitsrekening te betalen en ervoor te zorgen dat de servers snel blijven werken.",
-      "it_might_take_a_few_seconds_for_the_badg": "Het kan even duren voordat het badge-symbool overal zichtbaar is, omdat de cache wordt bijgewerkt. Bedankt voor uw geduld!",
-      "keeping_the_lights_on": "Het bedrijf draaiende houden.",
-      "profile_update": "Profiel bijwerken",
       "return_home": "Terug naar de homepage.",
       "support": "Ondersteuning!",
       "thank_you_for_the": "Bedankt voor uw.",
-      "updating_your_profile_stats": "Het bijwerken van uw profielgegevens...",
       "view_your_profile": "Bekijk uw profiel.",
       "what_youve_unlocked": "Wat u heeft ontgrendeld.",
-      "your_contribution_as_a": "Uw bijdrage als een...",
-      "your_donation_goes_directly_towards_runn": "Uw donatie gaat rechtstreeks naar de operationele kosten, het onderhoud van de beeldhosting en het optimaliseren van de snelheid van de website voor iedereen."
+      "donator": "Donateur"
     },
     "supportpage": {
-      "always": "altijd",
       "any": "elke",
-      "be_free_for_everyone_help_keep_it_that_w": "Het moet voor iedereen toegankelijk blijven. Help ons dat zo te houden.",
       "benefits": {
         "100_highlights_day": "100 hoogtepunten per dag.",
         "15_highlights_day": "15 hoogtepunten per dag.",
@@ -1351,7 +1169,6 @@
         "early_access_features": "Vroegtijdige toegang tot functies.",
         "extra_image_filters": "Aanvullende beeldfilters.",
         "heart_badge_on_profile": "Hartje-badge op het profiel.",
-        "image_editor": "Afbeeldingseditor",
         "keeping_the_lights_on": "Houd de lichten aan.",
         "personal_branding_options": "Persoonlijke branding mogelijkheden.",
         "priority_dev_support": "Prioritaire ontwikkelingsondersteuning.",
@@ -1370,25 +1187,16 @@
       "ensuring_your_data_stays_private_and_the": "Het waarborgen van de privacy van uw gegevens en de veiligheid van de website.",
       "every_bit_helps_maintain_gallevr_unlocks": "Elke bijdrage helpt om {appName} te onderhouden. Ontvang de \"Donateur\"-badge!",
       "explore_tiers": "Verken de verschillende niveaus.",
-      "external_cloud_services_everything_is_ho": "Externe cloudservices? Alles wordt intern gehost en door mij zelf ontwikkeld. Een speciale dank aan mijn vriend.",
       "failed_to_open_billing_portal": "Kon de factuurportaal niet openen.",
       "failed_to_start_checkout": "Het opstarten van het afrekenproces is mislukt. Bent u ingelogd?",
       "failed_to_start_donation": "De donatie kon niet worden gestart.",
-      "for_providing_the_hosting_that_makes_thi": "Voor het leveren van de hostingdiensten die dit allemaal mogelijk maken.",
       "from_me_to_you": "Van mij naar jou.",
       "future_tech": "Toekomstige technologieën.",
-      "gallevr_is_a_passion_project_ive_been_wo": "{appName} is een project dat ik met veel enthousiasme heb ontwikkeld en waar ik als enige persoon aan heb gewerkt, bijna...",
-      "gallevr_will": "{appName} visie",
-      "help_keep_gallevr_growing": "Help ons om {appName} verder te ontwikkelen!",
       "helping_me_keep_gallevr_running": "Het helpt mij om {appName} draaiende te houden.",
-      "hi_there_im": "Hallo, ik ben...",
       "how_your_donation_helps": "Hoe uw donatie helpt.",
       "intro_paragraph_1": "Hallo! Ik ben {name}! {appName} is een project dat ik als hobby heb ontwikkeld, en waar ik al bijna {years} jaar aan werk. Het is volledig opnieuw opgebouwd, puur vanuit mijn liefde voor de VR-community.",
       "intro_paragraph_2": "Ik heb veel tijd besteed aan het uitzoeken hoe ik deze dienst gratis en onbeperkt kan blijven aanbieden voor iedereen, op platforms zoals {windows}, {linux}, {quest} en {pico}.",
       "intro_paragraph_3": "Om uw gegevens privé te houden, gebruik ik geen externe clouddiensten. Alles wordt intern gehost en is door mij ontwikkeld. Een speciale dank aan mijn vriend {venrey} voor het leveren van de hosting die dit allemaal mogelijk maakt.",
-      "its_developed_from_scratch_purely_out_of": "Het is volledig opnieuw ontwikkeld, puur uit liefde voor de VR-gemeenschap.",
-      "ive_spent_a_long_time_figuring_out_how_t": "Ik heb veel tijd besteed aan het uitzoeken hoe we deze dienst gratis en onbeperkt kunnen blijven aanbieden voor iedereen.",
-      "linux": "{os}",
       "manage_my_subscription": "Beheer mijn abonnement.",
       "mo": "/mo",
       "monthly_membership": "Maandelijks lidmaatschap.",
@@ -1399,10 +1207,8 @@
       "secure_stripe_payment": "Veilig betalen voor {dienst}.",
       "security_stability": "Veiligheid en stabiliteit.",
       "send_a_tip": "Tip sturen",
-      "stripe": "{service}",
       "subscribe_now": "Abonneer u nu.",
       "subscription_cancelled": "Abonnement geannuleerd.",
-      "support_galle": "Ondersteuning voor {appName}",
       "support_is_never_required_but_it_means_e": "Ondersteuning is nooit verplicht, maar het betekent alles voor de toekomst van {appName}. Ik heb talloze nachten besteed aan onderzoek naar de juiste manier om dingen te bouwen, in plaats van snelle oplossingen te zoeken, omdat ik geloof dat deze gemeenschap tools verdient die gemaakt zijn om lang mee te gaan.",
       "supporting_development_of_new_communityf": "Het ondersteunen van de ontwikkeling van nieuwe VR-functies die gericht zijn op gemeenschappen.",
       "tiers": {
@@ -1419,34 +1225,10 @@
           "name": "Ondersteuner."
         }
       },
-      "to_keep_your_data_private_we_dont_use": "Om uw gegevens privé te houden, gebruik ik geen...",
-      "unlock_exclusive_badges_8k_photo_uploads": "Ontgrendel exclusieve insignes, de mogelijkheid om foto's in 8K-resolutie te uploaden en nog veel meer met een maandelijks abonnement.",
-      "venrey": "Venrey"
-    },
-    "useauth": {
-      "invalid_profile_response": "Ongeldige reactie van het profiel."
-    },
-    "usecachemanagement": {
-      "all_caches_cleared_successfully": "Alle buffers zijn succesvol geleegd.",
-      "data_refreshed_successfully": "De gegevens zijn succesvol bijgewerkt.",
-      "failed_to_clear_cache_pattern": "Het lukte niet om het cache-patroon te wissen.",
-      "failed_to_clear_caches": "Kon de cache niet legen.",
-      "failed_to_refresh_data": "Kon de gegevens niet vernieuwen."
-    },
-    "usefavorites": {
-      "please_login_to_favorite_images": "Log in om uw favoriete afbeeldingen op te slaan."
-    },
-    "usefavoritesstate": {
-      "authentication_required": "Authenticatie vereist."
+      "unlock_exclusive_badges_8k_photo_uploads": "Ontgrendel exclusieve insignes, de mogelijkheid om foto's in 8K-resolutie te uploaden en nog veel meer met een maandelijks abonnement."
     },
     "useimagevieweractions": {
       "downloading_image": "Afbeelding wordt gedownload...",
-      "failed_to_delete_photo": "Het lukte niet om de foto te verwijderen.",
-      "failed_to_remove_photo_from_gallery": "Kon de foto niet verwijderen uit de galerij.",
-      "link_copied_to_clipboard": "De link is gekopieerd naar het klembord!",
-      "loading": "Het laden is bezig...",
-      "not_authenticated": "Geen authenticatietoken gevonden.",
-      "photo_deleted_successfully": "Foto succesvol verwijderd.",
       "converting_to_png": "Afbeelding naar PNG converteren...",
       "png_download_ready": "PNG-conversie voltooid! Bezig met downloaden...",
       "failed_to_convert_to_png": "Het converteren van de afbeelding naar PNG is mislukt. In plaats daarvan wordt het origineel gedownload."
@@ -1455,29 +1237,11 @@
       "browser_notifications_are_blocked_please": "Meldingen van de browser worden geblokkeerd. Schakel ze alstublieft in via de instellingen van uw browser.",
       "browser_notifications_enabled_subscribin": "Meldingen van de browser zijn ingeschakeld! Abonneren op pushmeldingen...",
       "browser_notifications_were_not_enabled": "De browser notificaties waren niet ingeschakeld.",
-      "cleared_all_notifications": "Alle meldingen zijn verwijderd.",
-      "could_not_clear_notifications": "Kon de meldingen niet verwijderen.",
-      "could_not_dismiss_notification": "Kon de melding niet negeren.",
-      "could_not_mark_notifications_as_read": "Het was niet mogelijk om meldingen als gelezen te markeren.",
-      "could_not_subscribe_to_push_notification": "Het abonneren op pushnotificaties is niet gelukt.",
-      "could_not_subscribe_to_push_notifications": "Het abonneren op pushnotificaties is mislukt.",
-      "failed_to_clear_all_notifications": "Kon alle meldingen niet verwijderen.",
-      "failed_to_delete_notification": "Het lukte niet om de melding te verwijderen.",
-      "failed_to_fetch_notifications": "Het lukte niet om de meldingen op te halen.",
-      "failed_to_mark_all_as_read": "Kon niet alle items als gelezen markeren.",
-      "new_notification_title": "Nieuwe melding: {titel}",
-      "push_notifications_are_not_supported_by_": "Deze browser ondersteunt geen pushnotificaties.",
-      "successfully_subscribed_to_push_notifica": "Succesvol aangemeld voor pushnotificaties!"
-    },
-    "usephotogallery": {
-      "failed_to_fetch_photos_with_user": "Kon de foto's met de gebruiker niet ophalen.",
-      "no_authentication_token_found": "Geen authenticatietoken gevonden."
+      "new_notification_title": "Nieuwe melding: {titel}"
     },
     "userprofileeditmodal": {
       "customize_your_presence": "Pas uw profiel aan.",
       "failed_to_delete_account": "Het lukte niet om het account te verwijderen.",
-      "failed_to_upload_avatar": "Het lukte niet om het profielafbeelding te uploaden.",
-      "failed_to_upload_banner": "Het uploaden van de banner is mislukt.",
       "save_changes": "Opslaan",
       "tabs": {
         "account": "Account",
@@ -1487,7 +1251,16 @@
         "privacy": "Privacy."
       },
       "this_will_permanently_delete_your_accoun": "Dit zal uw account en alle bijbehorende gegevens permanent verwijderen.",
-      "your_account_has_been_deleted_successfully": "Uw account is succesvol verwijderd."
+      "your_account_has_been_deleted_successfully": "Uw account is succesvol verwijderd.",
+      "are_you_absolutely_sure": "Weet je het heel zeker?",
+      "this_will_delete": "Dit verwijdert:",
+      "delete_items": {
+        "photos": "Al je foto's",
+        "galleries": "Al je galerijen",
+        "profile": "Profielgegevens",
+        "settings": "Accountinstellingen"
+      },
+      "delete_my_account": "Mijn account verwijderen"
     },
     "userprofilepage": {
       "are_you_sure_block": "Deze gebruiker blokkeren? Diegene kan u dan niet meer volgen of met uw content interacteren.",
@@ -1525,16 +1298,9 @@
       "user_followed_successfully": "Gebruiker succesvol gevolgd.",
       "user_unfollowed_successfully": "De gebruiker is succesvol gevolgd gestopt."
     },
-    "useuserprofilecontent": {
-      "failed_to_fetch_favorites": "Het lukte niet om de favorieten op te halen.",
-      "failed_to_fetch_gallery_metadata": "Kon de informatie over de galerij niet ophalen.",
-      "failed_to_fetch_gallery_photos": "Kon de galerijfoto's niet ophalen.",
-      "failed_to_fetch_user_posts": "Kon de gebruikersberichten niet ophalen."
-    },
     "usevrchatcache": {
       "already_refreshing_user_data_please_wait": "De gebruikersgegevens worden al bijgewerkt, even geduld...",
       "failed_to_refresh_profile_data": "Het opnieuw ophalen van de profielgegevens is mislukt: {error}",
-      "failed_to_refresh_user_cache": "Het bijwerken van de gebruikerscache is mislukt: {error}",
       "please_log_in_to_refresh_your_profile_data": "Meld u aan om uw profielgegevens bij te werken.",
       "profile_data_refreshed_successfully": "Profielgegevens succesvol bijgewerkt."
     },
@@ -1551,8 +1317,7 @@
       "no_public_photos_yet": "Geen publieke foto's beschikbaar op dit moment.",
       "photos_will_appear_here_when_users_make_": "Foto's zullen hier verschijnen zodra gebruikers ze publiek maken.",
       "unable_to_load_photos": "Fout bij het laden van de foto's.",
-      "visit_world_in_vrchat": "Bezoek World in VRChat.",
-      "you_must_be_logged_in_to_favorite_photos": "U moet ingelogd zijn om foto's op te slaan als favorieten."
+      "visit_world_in_vrchat": "Bezoek World in VRChat."
     },
     "sharemodal": {
       "loading_collaborators": "Medewerkers laden...",
@@ -1568,9 +1333,6 @@
       "title": "Sociale links",
       "description": "Voeg links naar je andere sociale profielen toe. Deze worden voor iedereen zichtbaar op je profielpagina getoond.",
       "add_another_link": "Nog een link toevoegen"
-    },
-    "welcomepage": {
-      "fully_linked": "{app} is volledig gekoppeld en synchroniseert."
     },
     "brandingtab": {
       "locked_title": "Exclusief voor Mega Supporters",
@@ -1605,7 +1367,6 @@
         "photo": "foto",
         "profile": "profiel"
       },
-      "reason": "Overtreden richtlijn",
       "reason_placeholder": "Kies een richtlijn",
       "reasons": {
         "nsfw_explicit": "Expliciete of pornografische inhoud",
@@ -1823,7 +1584,6 @@
     "stats": {
       "description": "Bekijk alle statistieken en analysegegevens voor je profiel",
       "title": "Statistieken",
-      "loading": "Statistieken laden...",
       "total_users": "Totale geverifieerde gebruikers",
       "total_photos": "Totaal aantal foto's",
       "total_posts": "Totaal aantal berichten",
@@ -1833,14 +1593,12 @@
       "photo_to_post_ratio": "Foto-naar-bericht-verhouding",
       "cumulative": "Cumulatief",
       "daily": "Dagelijks",
-      "timeframe": "Tijdstip",
       "days_30": "30 dagen",
       "days_90": "90 dagen",
       "all_time": "Alle tijd",
       "user_registrations": "Gebruikersregistraties",
       "photo_uploads": "Foto-uploads",
       "feed_posts": "Feed-berichten",
-      "growth_over_time": "Groei in de loop der tijd",
       "error_loading": "Fout bij het laden van statistieken"
     },
     "support": {
@@ -1891,35 +1649,19 @@
   },
   "sidebar": {
     "sign_out": "Uitloggen",
-    "view_profile": "Bekijk profiel.",
-    "link_platform_account": "Link {platform} account",
-    "linked_to_platform": "Gelinkt met {platform}"
+    "link_platform_account": "Link {platform} account"
   },
   "welcomepage": {
-    "auto_sync": "Automatisch alle foto's synchroniseren.",
-    "auto_sync_desc": "Installeer de app om automatisch te beginnen met synchroniseren.",
     "customize_profile": "Profiel aanpassen",
-    "customize_profile_desc": "Pas uw aanwezigheid aan.",
     "download_desktop_client": "Download de desktopapplicatie.",
     "explore_dashboard": "Bekijk mijn dashboard.",
-    "followers": "Volgers.",
-    "grab_desktop_app": "Download de desktopapplicatie.",
-    "grab_desktop_app_desc": "De synchronisatie vereist de GalleVR-applicatie. Download deze, koppel het apparaat één keer en daarna zorgt het automatisch voor de rest.",
-    "loading_profile": "Het profiel wordt geladen...",
     "manual_warning_desc": "U bent ingelogd op de website, maar u kunt uw foto's niet automatisch synchroniseren of uploaden totdat u de applicatie voor uw computer hebt gekoppeld.",
     "manual_warning_title": "Koppel de desktop-app om bestanden te uploaden.",
-    "new_member": "Nieuw lid.",
     "next_steps": "Volgende stappen.",
-    "photos": "Foto's",
-    "preview_profile": "Profiel bekijken",
     "share_galleries": "Gedeelde galerijen",
-    "share_galleries_desc": "Stel themabundels samen voor de gemeenschap.",
-    "subtitle": "Het account is succesvol aangemaakt. U bent klaar om uw fotografie-avontuur in VRChat een niveau hoger te tillen!",
     "title_welcome": "Welkom bij."
   },
   "aboutpage": {
-    "title": "Over GalleVR",
-    "subtitle": "Gratis, onbeperkt en met open broncode. Ontwikkeld met liefde voor de VRChat-community.",
     "story_title": "Mijn verhaal.",
     "story_p1": "Ik heb GalleVR gemaakt omdat het lastig was om mijn foto's te vinden en te delen. De bestandsverkenner stopte vaak met werken, en ik wilde een veilige plek voor mijn foto's waar ik ze gemakkelijk kon delen. GalleVR tagt uw foto's automatisch met de locatie en de mensen erop, zodat u elke foto eenvoudig kunt terugvinden.",
     "story_p2": "Ik heb een platform ontwikkeld waar u al uw herinneringen kunt opslaan. In plaats van door mappen te bladeren, krijgt u een overzichtelijke galerij met uw foto's en een feed met de foto's die uw vrienden delen. Het is onbeperkte, gratis opslagruimte, ontworpen met virtual reality in gedachten, en met het oog op de gebruikers.",
@@ -1956,7 +1698,6 @@
       "login_q_desc": "No. If you sign up on the web or choose manual verification in the app, no credentials are required, and verification is done using your VRChat status."
     },
     "cta_title": "Klaar om uw VRChat-herinneringen te organiseren?",
-    "cta_desc": "Installeer GalleVR in slechts een paar minuten. Synchroniseer uw foto's, vind uw vrienden en begin vandaag nog met het organiseren van uw herinneringen.",
     "video_title": "Bekijk GalleVR in actie.",
     "video_desc": "Bekijk een korte demonstratie om te zien hoe het automatisch taggen, synchroniseren en organiseren van VRChat-screenshots werkt."
   },

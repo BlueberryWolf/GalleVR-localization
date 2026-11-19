@@ -10,8 +10,6 @@
   },
   "authmodal": {
     "change_status_instruction": "Cambia tu estado de VRChat al código de abajo para que el sistema sepa que realmente eres tú.",
-    "copied": "¡Copiado!",
-    "copy": "Copiar",
     "enter_username": "Ingresa tu nombre de usuario de VRChat para continuar.",
     "find_account": "Buscar cuenta",
     "found_you": "¿Te encontramos?",
@@ -296,7 +294,9 @@
     "clear_search": "Borrar búsqueda",
     "now": "ahora",
     "step_n": "Paso {n}",
-    "manual": "Manual"
+    "manual": "Manual",
+    "are_you_sure": "¿Estás seguro?",
+    "copied": "Copiado"
   },
   "components": {
     "accounttab": {
@@ -306,7 +306,6 @@
     },
     "accountverification": {
       "account_verification": "Verificación de la cuenta",
-      "after_verification_in_the_app_press_the_": "Después de la verificación en la aplicación, presiona el botón \"Continuar\" de abajo.",
       "already_friends_skip": "¿Ya somos amigos? Omitir",
       "primary_platform": "¿En qué plataforma juegas?",
       "vrchat_desc": "Usa tu nombre de pantalla de VRChat para comenzar",
@@ -316,19 +315,7 @@
       "resonite_search_error": "No se pudo encontrar este usuario de Resonite. Revisa la ortografía o prueba con su nombre de pantalla.",
       "vrchat_search_error": "No se pudo encontrar este usuario de VRChat. Revisa la ortografía o prueba con su ID de usuario de VRChat completo.",
       "verification_start_error": "Algo salió mal al iniciar la verificación. Inténtalo de nuevo.",
-      "alternative_method_using_a_code_in_your_": "Método alternativo usando un código en tu estado de {platformName}.",
-      "automatic_verification": "Verificación automática",
-      "automatic_verification_uses_a_secure_loc": "La verificación automática utiliza un proceso de inicio de sesión local seguro. Tus credenciales de {platformName} nunca se envían a los servidores de GalleVR. Simplemente sigue el proceso de incorporación integrado de la aplicación para comenzar.",
-      "back_to_options": "Volver a las opciones",
       "link_your_vrchat_account_to_keep_your_ph": "Vincula tu cuenta de {platformName} para mantener tus fotos privadas y seguras. Tus credenciales están a salvo y no se almacenan en los servidores de GalleVR.",
-      "manual_verification": "Verificación manual",
-      "manual_verification_uses_a_unique_code_t": "La verificación manual utiliza un código único que establecerás en tu estado de {platformName}. La aplicación te guiará en este proceso.",
-      "next_step": "Paso siguiente:",
-      "the_recommended_method_secure_private_an": "El método recomendado. Seguro, privado y rápido.",
-      "use_this_method_if_you_prefer_not_to_log": "Usa este método si prefieres no iniciar sesión con {platformName} localmente o si la verificación automática no funciona.",
-      "when_to_use": "Cuándo usar:",
-      "your_login_information_never_leaves_your": "Su información de inicio de sesión nunca sale de su dispositivo.",
-      "your_privacy_is_key": "Su privacidad es clave:",
       "who_are_you": "¿Quién eres?",
       "enter_user_id_instruction": "Ingresa tu nombre de pantalla/ID de usuario de VRChat (usr_...) o tu ID de usuario de Resonite (U-...)",
       "is_this_you": "¿Eres tú?",
@@ -352,37 +339,26 @@
       "lookup_profile": "Buscar perfil"
     },
     "adminbadgemodal": {
-      "assign": "Asignar",
-      "badge_updated": "Insignia actualizada",
       "done": "Listo",
-      "error": "Error: {error}",
-      "error_fetching_badges": "Error al obtener insignias: {error}",
       "fetching": "Obteniendo...",
-      "manage_badges": "Gestionar insignias",
-      "remove": "Quitar"
+      "manage_badges": "Gestionar insignias"
     },
     "appearancetab": {
       "1200x400px_recommended": "Se recomienda 1200x400px",
       "avatar_image": "Foto de perfil",
-      "banner_image": "Banner",
       "change_banner": "Cambiar banner",
       "customize_how_your_profile_looks_to_othe": "Personaliza cómo ven otros tu perfil",
       "profile_appearance": "Apariencia del perfil",
       "supports_most_image_formats_lol": "Soporta casi cualquier formato de imagen lol",
-      "this_will_be_your_profile_picture_visibl": "Esta será tu foto de perfil visible para todos.",
       "upload_new": "Subir nueva"
     },
     "basicinfotab": {
-      "a_short_status_displayed_on_your_profile": "Un estado corto que se muestra en tu perfil",
       "bio": "Bio",
       "display_name": "Nombre visible",
       "how_you_want_to_be_known": "Cómo quieres que te conozcan",
       "personal_information": "Información personal",
-      "tell_others_a_bit_about_yourself": "Cuéntale a otros un poco sobre ti",
       "tell_others_about_yourself": "Cuéntale a otros sobre ti",
-      "this_will_be_your_public_display_name": "Este será tu nombre de usuario público",
       "update_your_profile_information_visible_": "Actualiza la información de tu perfil visible para otros usuarios",
-      "whats_on_your_mind": "¿En qué estás pensando?",
       "status_placeholder": "¿Qué estás pensando?"
     },
     "batchactionstoolbar": {
@@ -394,31 +370,19 @@
     },
     "commentspanel": {
       "add_a_comment": "Comentar...",
-      "ago": "atrás",
       "be_the_first_to_comment": "Sé el primero en comentar",
-      "comment_deleted": "Comentario eliminado",
       "comments": "Comentarios",
       "comments_disabled_in_demo": "Comentarios desactivados en la demo",
-      "failed_to_add_comment": "Error al agregar comentario",
-      "failed_to_delete_comment": "Error al eliminar comentario",
-      "failed_to_update_favorite": "Error al actualizar favorito",
       "like_this_comment": "Dar me gusta a este comentario",
       "no_comments_yet": "Sin comentarios",
-      "now": "Ahora",
-      "second": "segundo",
-      "seconds": "segundos",
       "your_profile": "Tu perfil",
       "reply": "Responder",
       "replying_to": "Respondiendo a {name}"
-    },
-    "communityguidelinesheader": {
-      "help_us_keep_gallevr_a_safe_and_welcomin": "Ayúdanos a mantener a {appName} como un espacio seguro y agradable"
     },
     "communityguidelinespage": {
       "1_respect_and_conduct": "1. Respeto y conducta",
       "2_content_guidelines": "2. Directrices de contenido",
       "3_intellectual_property": "3. Propiedad intelectual",
-      "4_enforcement": "4. Cumplimiento de normas",
       "all_content_must_follow": "Todo el contenido debe cumplir con",
       "be_kind": "Sé amable:",
       "content_depicting_illegal_acts_extreme_v": "No se permite el contenido que muestre actos ilegales, violencia extrema o autolesiones, y se reportará a las autoridades de ser necesario.",
@@ -438,13 +402,9 @@
       "only_upload_photos_that_you_have_taken_o": "Sube únicamente fotos que hayas tomado tú o de las cuales tengas permiso para compartir.",
       "our_mission": "Nuestra misión",
       "own_your_captures": "Sé dueño de tus capturas:",
-      "permanent_ban_from_gallevr_services": "Baneo permanente de los servicios de {appName}.",
-      "removal_of_the_offending_content": "Eliminación del contenido infractor.",
       "respect_creators": "Respeta a los creadores:",
       "see_something_wrong": "¿Ves algo incorrecto?",
-      "temporary_suspension_of_your_account": "Suspensión temporal de tu cuenta.",
       "treat_others_with_respect_harassment_bul": "Trata a los demás con respeto. El acoso, el bullying y los discursos de odio no tienen cabida aquí.",
-      "violations_of_these_guidelines_may_resul": "Las violaciones a estas pautas pueden resultar en:",
       "vrchat_tos_compliance": "Cumplimiento de las Condiciones de servicio de {platformName}:",
       "vrchats_terms_of_service": "Condiciones de servicio de {platformName}",
       "we_reserve_the_right_to_determine_what_c": "El equipo de moderación se reserva el derecho de determinar qué constituye una violación y tomar las medidas correspondientes.",
@@ -477,18 +437,12 @@
     },
     "connectweb": {
       "browse_photos": "Explorar fotos",
-      "button_youll_be_automatically_signed_in_": "botón. Se iniciará tu sesión aquí automáticamente.",
       "click_me": "¡Haz clic aquí!",
       "code_expiration_info": "Ingresa esto en la app de {appName} para vincular al instante. (Expira en 10 min)",
       "create_galleries": "Crear galerías",
-      "just_one_click_away": "A solo un clic de distancia",
-      "launch_the_gallevr_app_you_just_installe": "Abre la app de {appName} que acabas de instalar y haz clic en el",
       "once_youre_in_you_can": "Una vez dentro, podrás:",
-      "open_gallery": "\"Abrir galería\"",
       "pair_instruction": "Ingresa este código en la app de escritorio de {appName} para vincularla a esta cuenta.",
-      "pair_with_desktop": "Vincular con app de escritorio",
       "share_moments": "Compartir momentos",
-      "the_final_step_is_to_connect_the_app_to_": "El último paso es conectar la app al sitio web. ¡Te damos la bienvenida a {appName}!",
       "youre_all_set": "¡Todo listo!",
       "generating_code": "Generando código...",
       "generate_code": "Generar código"
@@ -520,29 +474,15 @@
       "pick_another_gallery": "Elegir otra"
     },
     "creditspage": {
-      "android": "Android",
-      "anu_ui": "Anu UI",
-      "backend": "Backend",
       "camera_has_been_instrumental_in_gallevrs": "Camera ha sido fundamental en el desarrollo de {appName}, probando exhaustivamente nuevas funciones en {os}, Web y plataformas de {device}. Sus comentarios y conceptos de interfaz moldearon directamente el diseño y funcionalidad de la app, logrando una experiencia más intuitiva y amigable.",
       "core_team": "Equipo",
-      "dart": "Dart",
       "every_share_helps_gallevr_grow": "¡Cada vez que compartes ayudas a crecer a {appName}!",
-      "express": "Express",
-      "flutter": "Flutter",
-      "frontend": "Frontend",
-      "im_in_charge_of_everything_at_gallevr_it": "Me encargo de todo en {appName}. Comenzó como un pequeño script por necesidad personal y creció hasta convertirse en algo que me entusiasma compartir con el mundo. Sabía que tenía que crear {appName}, y tenía que hacerlo bien.",
       "im_incredibly_grateful_to_misname_for_de": "Estoy increíblemente agradecido con misname por diseñar el logo de {appName} y brindar valiosos consejos de diseño a lo largo del proyecto. Su talento creativo mejoró la identidad visual de {appName} y ayudó a que fuera más pulida y profesional.",
       "intro_paragraph": "¡Hola, soy {name}! {appName} es un proyecto apasionante en el que he estado trabajando en solitario durante casi {years} años. Está desarrollado desde cero puramente por amor a la comunidad de VR.",
-      "knex": "Knex",
-      "libwebp": "LibWebP",
       "logo_designer": "Diseño de logo",
-      "photo_watcher": "Observador de fotos",
-      "postgres": "Postgres",
-      "router": "Router",
       "sharers": "Compartidores",
       "special_thanks": "Agradecimientos especiales",
       "supporters": "Colaboradores",
-      "technologies": "Tecnologías",
       "tester_roles": {
         "creator_and_developer": "Creador y desarrollador",
         "lead_tester_and_ui_consultant": "Tester principal y consultor UI",
@@ -552,8 +492,6 @@
         "windows_quest": "Pruebas en Windows y Quest"
       },
       "testers": "Probadores",
-      "thanks_to_those_who_made_this_possible": "Gracias a quienes hicieron esto posible.",
-      "unocss": "UnoCSS",
       "vrchat_community": "Comunidad de {platformName}",
       "your_donations_help_keep_gallevr_running": "Tus donaciones ayudan a mantener GalleVR en funcionamiento",
       "your_support_and_feedback_mean_the_world": "Tu apoyo y tus comentarios significan el mundo para mí"
@@ -570,31 +508,19 @@
       "range_selected": "Rango seleccionado"
     },
     "downloadapp": {
-      "download_apk": "Descargar APK",
-      "download_appimage": "Descargar AppImage",
-      "download_deb": "Descargar .deb",
-      "download_flatpak": "Descargar .flatpak",
-      "download_tar": "Descargar .tar.gz",
       "download_the_gallevr_app": "Descarga la aplicación de {appName}",
       "first_choose_your_platform_the_app_is_re": "Primero, elige tu plataforma. La aplicación es necesaria para autenticar y subir tus fotos desde el juego.",
-      "for_linux": "Para Linux",
       "for_pc_vr": "Para PC VR",
-      "in_review_sideload_available": "En revisión para la tienda de Meta Quest. ¡Mantente al tanto! Puedes instalarla por sideload por ahora.",
       "linux_description": "Elige tu formato de paquete preferido para Linux.",
-      "linux_desktop": "Escritorio de Linux",
       "plug_and_play": "Conectar y usar",
       "requires_sideloading": "Requiere Sideloading",
       "standalone_vr": "VR Autónomo"
-    },
-    "favoritesheader": {
-      "your_collection_of_favorite_memories": "Tu colección de recuerdos favoritos"
     },
     "favoritespage": {
       "mark_some_photos_as_favorites_to_see_the": "Marca algunas fotos como favoritas para verlas aquí",
       "no_favorite_photos_yet": "Aún no hay fotos favoritas"
     },
     "feedheader": {
-      "explore_the_latest_moments_from_the_comm": "Explora los últimos momentos de la comunidad",
       "feed": "Feed"
     },
     "feedpage": {
@@ -608,14 +534,11 @@
       "empty_new_title": "No hay publicaciones nuevas.",
       "empty_trending_desc": "Vuelve más tarde para ver qué es tendencia.",
       "empty_trending_title": "No hay publicaciones en tendencia ahora mismo.",
-      "failed_to_fetch_feed": "Error al cargar el feed",
       "gallery": "Galería",
-      "loading_feed": "Cargando feed...",
       "new_post": "Nuevo post",
       "next_post": "Siguiente publicación",
       "photo": "Foto",
       "previous_post": "Publicación anterior",
-      "post_not_found_or_you_do_not_have_access": "Publicación no encontrada o no tienes acceso.",
       "share_gallery": "Compartir una galería",
       "share_photo": "Compartir una foto",
       "scroll_to_top": "Volver arriba",
@@ -624,23 +547,23 @@
     },
     "feedpostcard": {
       "delete_post": "Eliminar post",
-      "post_link_copied": "¡Enlace de publicación copiado!",
       "report_post": "Reportar publicación",
       "this_action_cannot_be_undone_the_post_wi": "Esta acción no se puede deshacer. La publicación se eliminará de forma permanente."
     },
     "galleriesheader": {
-      "galleries": "Galerías",
-      "organize_and_share_your_vr_photos": "Organiza y comparte tus fotos de VR"
+      "galleries": "Galerías"
     },
     "galleriespage": {
       "create_a_gallery_to_organize_your_photos": "Crea una galería para organizar tus fotos",
       "failed_to_create_gallery": "Error al crear galería",
       "failed_to_delete_gallery": "Error al eliminar galería",
-      "failed_to_update_gallery": "Error al actualizar galería",
       "gallery_created_successfully": "Galería creada con éxito",
       "gallery_deleted_successfully": "Galería eliminada con éxito",
       "gallery_updated_successfully": "Galería actualizada con éxito",
-      "no_user_id_available": "No hay ID de usuario disponible"
+      "no_user_id_available": "No hay ID de usuario disponible",
+      "leave_gallery_confirm": "¿Seguro que quieres salir de \"{name}\"?",
+      "delete_gallery_confirm": "¿Seguro que quieres eliminar \"{name}\"?",
+      "you_will_lose_access": "Perderás el acceso a esta galería."
     },
     "gallerycard": {
       "edit_gallery": "Editar galería"
@@ -682,7 +605,6 @@
       "select_instance_type": "Instancia"
     },
     "galleryheader": {
-      "browse_your_vr_photos": "Explora tus fotos de VR",
       "search": "Buscar..."
     },
     "gallerypage": {
@@ -692,10 +614,7 @@
     },
     "galleryselector": {
       "create_a_gallery": "Crear una galería",
-      "failed_to_add_photo_to_gallery": "Error al agregar foto a la galería",
-      "no_description": "Sin descripción",
-      "no_galleries_available": "No hay galerías disponibles",
-      "photo_added_to_gallery": "Foto agregada a la galería"
+      "no_galleries_available": "No hay galerías disponibles"
     },
     "gallerytab": {
       "hide_gallery_from_profile": "Ocultar galería del perfil",
@@ -706,12 +625,8 @@
     "galleryviewer": {
       "added_count_photos_to_gallery": "Se agregaron con éxito {count} fotos a la galería",
       "added_count_photos_to_gallery_partial": "Se agregaron {succeeded} de {total} fotos a la galería. {failed} fallaron",
-      "an_error_occurred_while_adding_photos": "Ocurrió un error al agregar fotos",
       "deleted_count_photos": "Se eliminaron con éxito {count} fotos",
       "deleted_count_photos_partial": "Se eliminaron {succeeded} de {total} fotos. {failed} fallaron",
-      "failed_to_add_photo": "Error al agregar foto",
-      "failed_to_load_gallery": "Error al cargar la galería",
-      "failed_to_load_gallery_photos": "Error al cargar las fotos de la galería",
       "no_photos_found_in_this_gallery": "No se encontraron fotos en esta galería",
       "search_gallery_photos": "Buscar fotos de la galería...",
       "try_adjusting_your_search": "Intenta ajustar tu búsqueda"
@@ -721,7 +636,6 @@
       "default_sort": "Orden predeterminado",
       "filters": "Filtros:",
       "from_date": "Desde {date}",
-      "gallery_link_copied": "¡Enlace de galería copiado!",
       "share": "Compartir",
       "show_less": "Mostrar menos",
       "until_date": "Hasta {date}",
@@ -733,7 +647,7 @@
       "database": "Base de datos",
       "disk": "Disco",
       "every_10s": "Cada 10s",
-      "live_update": "Actualización en vivo",
+      "live_update": "Actualización automática",
       "load_history": "Cargar historial",
       "postgresql": "PostgreSQL",
       "process": "Proceso",
@@ -749,14 +663,12 @@
       "instance": "Instancia:"
     },
     "homeheader": {
-      "welcome_back": "Hola,",
-      "your_vr_photo_dashboard": "Tu panel de fotos de VR"
+      "welcome_back": "Hola,"
     },
     "homepage": {
       "browse_search_and_manage_all_your_vr_pho": "Explora, busca y administra todas tus fotos de VR.",
       "community_feed": "Feed de la comunidad",
       "no_photos_of_you_by_others_found": "No se encontraron fotos tuyas tomadas por otros",
-      "photos_of_you_by_others": "Fotos contigo de otros",
       "photos_you_are_in": "Fotos en las que estás",
       "photos_you_might_be_in": "Fotos en las que podrías estar",
       "no_photos_you_are_in_found": "No se encontraron fotos etiquetadas",
@@ -782,7 +694,6 @@
       "contrast": "Contraste",
       "curves": "Curvas",
       "edit_image": "Editar imagen",
-      "edits_applied_successfully": "¡Ediciones aplicadas con éxito!",
       "free_filters": "Filtros gratis",
       "mega": "Mega",
       "presets": "Presets",
@@ -808,7 +719,6 @@
       "change_promo_image": "Cambiar imagen promocional",
       "click_to_upload": "haz clic para subir",
       "failed_to_read_image_file": "No se pudo leer el archivo de imagen seleccionado",
-      "file_is_too_large_maximum_size_is_5mb": "El archivo es demasiado grande. El tamaño máximo es 5MB.",
       "image_preview": "Previsualización de imagen",
       "leave_empty_to_use_your_vrchat_profile_p": "Déjalo vacío para usar tu foto de perfil de {platformName}.",
       "or": "O",
@@ -827,10 +737,6 @@
       "could_not_load_image": "No se pudo cargar la imagen",
       "draw_a_box_around_someone_to_tag_them": "Dibuja un recuadro alrededor de alguien para etiquetarle",
       "edited_label": "(editada)",
-      "edited_photo_uploaded_successfully_reloa": "¡Foto editada subida con éxito! Recargando...",
-      "failed_to_load_comments": "Error al cargar comentarios",
-      "failed_to_remove_tag": "Error al quitar etiqueta",
-      "failed_to_save_tag": "Error al guardar etiqueta",
       "filter_people_in_photo": "Filtrar personas en la foto...",
       "finish_tagging": "Terminar etiquetado",
       "finish_stickers": "Finalizar stickers",
@@ -841,7 +747,6 @@
       "remove_tag": "Quitar etiqueta",
       "tag_people": "Etiquetar personas",
       "tag_this_person": "Etiquetar a esta persona",
-      "uploading_edited_photo": "Subiendo foto editada...",
       "flip_horizontal": "Voltear horizontalmente",
       "flipping_image": "Volteando imagen..."
     },
@@ -849,9 +754,7 @@
       "are_you_sure_you_want_to_delete_this_photo": "¿De verdad quieres eliminar esta foto?",
       "are_you_sure_you_want_to_delete_this_post_this_action_cannot_be_undone": "¿De verdad quieres eliminar esta publicación? Esta acción no se puede deshacer.",
       "are_you_sure_you_want_to_remove_this_photo_from_the_gallery": "¿De verdad quieres quitar esta foto de la galería?",
-      "downloading_image": "Descargando imagen...",
       "failed_to_delete_photo": "Error al eliminar la foto",
-      "failed_to_remove_photo": "Error al quitar la foto",
       "failed_to_remove_photo_from_gallery": "Error al quitar la foto de la galería",
       "photo_deleted_successfully": "Foto eliminada con éxito",
       "photo_removed_from_gallery": "Foto quitada de la galería",
@@ -859,9 +762,7 @@
     },
     "imageviewercontrols": {
       "add_to_gallery": "Agregar a la galería",
-      "added_count_photos_to_gallery": "Se agregaron {count} fotos a la galería",
       "copy_link": "Copiar enlace",
-      "deleted_count_photos": "Se eliminaron {count} fotos",
       "download": "Descargar",
       "edit_photo": "Editar foto",
       "more_actions": "Más acciones",
@@ -897,18 +798,15 @@
       "upgrade_to_upload": "¡Mejora a Super Supporter para subir los tuyos!",
       "delete_permanently": "Eliminar permanentemente",
       "remove_from_saved": "Quitar de guardados",
-      "delete_sticker": "Eliminar sticker"
+      "delete_sticker": "Eliminar sticker",
+      "delete_sticker_desc": "Esto eliminará permanentemente el sticker de todas las fotos y comentarios. Esta acción no se puede deshacer."
     },
     "landingcta": {
       "download_app": "Descargar app",
-      "free_to_use": "Gratis",
       "gallevr_is_free_with_unlimited_storage_j": "{appName} es gratuito y con almacenamiento ilimitado. Solo vincula tu cuenta de {platformName} para comenzar.",
       "get_started_now": "Comenzar ahora",
       "in_minutes": "En minutos",
-      "instant_setup": "Inicio rápido",
-      "join_the_vr_community_organizing_their_m": "Únete a la comunidad de VR que organiza sus recuerdos con {appName}",
-      "no_extra_account_needed": "Sin necesidad de otra cuenta.",
-      "private_by_default": "Privado por defecto"
+      "no_extra_account_needed": "Sin necesidad de otra cuenta."
     },
     "landingdownload": {
       "become_a_supporter": "Conviértete en colaborador",
@@ -919,13 +817,11 @@
       "gallevr_is_a_solo_project_your_support_h": "{appName} es un proyecto en solitario. Tu apoyo ayuda a cubrir los costos y mantiene la plataforma viva para todos.",
       "join_our_amazing_supporters": "¡Únete a nuestros increíbles colaboradores!",
       "need_help": "¿Necesitas ayuda?",
-      "quest_pico": "{device} / {device}",
       "support_development": "Apoyar el desarrollo",
       "support_gallevr": "Apoyar a {appName}",
       "supporter_badge": "Insignia de colaborador",
       "try_new_features_first": "Prueba nuevas funciones primero",
-      "view_setup_guide": "Ver guía de configuración",
-      "vr_application": "Aplicación de VR"
+      "view_setup_guide": "Ver guía de configuración"
     },
     "landingfeatures": {
       "browse_on_your_phone_view_in_vr": "Explora en tu teléfono, míralo en VR",
@@ -958,8 +854,6 @@
       "free_unlimited_and_built_with_love": "Crea una galería limpia con tus recuerdos, encuéntralos al instante y compártelos fácilmente.",
       "gallevr_app": "App de {appName}",
       "gallevr_is_a_social_platform_for_your_vr": "¿Cansado de buscar en carpetas locales desordenadas?",
-      "pathfinder_announcement": "Reclama hoy tu insignia exclusiva de 'Pionero'",
-      "show_me_more": "Mostrar más",
       "vr_photos": "Fotos de VR"
     },
     "landingjourney": {
@@ -974,54 +868,33 @@
     },
     "landingpage": {
       "a_social_platform_for_your_vr_photos_cap": "Una plataforma social para tus fotos de VR. Captura, comparte y encuentra tus momentos favoritos al instante.",
-      "authentication_failed": "Error de autenticación",
-      "authentication_failed_please_try_again": "Error de autenticación. Inténtalo de nuevo.",
       "copyright_all_rights_reserved": "© {year} {appName}. Todos los derechos reservados.",
-      "other_stuff": "Otras cosas",
-      "watch_video": "Ver video",
-      "welcome_back": "¡Te damos la bienvenida de nuevo!"
+      "watch_video": "Ver video"
     },
     "landingshowcase": {
       "a_full_social_platform": "Una plataforma social completa",
       "back_to_gallery": "Volver a la galería",
-      "build_your_brand_and_social_presence": "Crea tu marca y tu presencia social",
       "features": {
         "favorites": {
           "description": "Marca tus mejores momentos con un corazón. Tus favoritos se sincronizan al instante en todos tus dispositivos.",
-          "label": "Favoritos",
-          "title": "Favoritos curados"
+          "label": "Favoritos"
         },
         "gallery": {
           "description": "No más escarbar en carpetas ni preguntarse dónde quedó esa toma perfecta. Todo está exactamente donde lo esperas.",
-          "label": "Fotos",
-          "title": "Todas tus fotos, justo aquí"
+          "label": "Fotos"
         },
         "profile": {
           "description": "Presume tus mejores capturas y sigue a tus amigos para ver sus últimas aventuras en el metaverso.",
-          "label": "Perfil",
-          "title": "Tu identidad de VR"
+          "label": "Perfil"
         },
         "viewer": {
           "description": "Cada foto contiene metadatos sobre dónde fue tomada y quién estaba allí. Toca los nombres de los jugadores para visitar sus perfiles.",
-          "label": "Visor",
-          "title": "Visor de detalles enriquecido"
+          "label": "Visor"
         }
       },
-      "filter_as_you_type_find_what_you_want": "Filtra mientras escribes, encuentra lo que quieres",
-      "find_your_photos_instantly": "Encuentra tus fotos al instante",
-      "follow_friends_to_see_their_latest_adven": "Sigue a tus amigos para ver sus últimas aventuras",
-      "gallevr": "{appName}",
       "heart_photos_in_the_gallery_to_see_them_": "Marca con un corazón las fotos en la galería para verlas aquí",
       "i_was_tired_of_scrolling_through_endless": "Estaba cansado de desplazarme por carpetas interminables. Así que creé una mejor manera de explorar, compartir e interactuar con recuerdos de VR.",
-      "instant_profile_access_for_anyone_presen": "Acceso instantáneo al perfil de cualquiera que esté presente",
-      "mark_your_best_photos_as_favorites": "Marca tus mejores fotos como favoritas",
-      "no_favorites_yet": "Aún no hay favoritos",
-      "oneclick_favoriting_from_any_view": "Favoritos con un solo clic desde cualquier vista",
-      "remember_the_exact_world_and_instance": "Recuerda el mundo y la instancia exacta",
-      "see_every_player_present_in_the_photo": "Ve a cada jugador presente en la foto",
-      "showcase_your_journey_and_top_shots": "Muestra tu trayectoria y tus mejores tomas",
-      "syncs_instantly_across_all_your_devices": "Se sincroniza al instante en todos tus dispositivos",
-      "your_best_moments_always_one_tap_away": "Tus mejores momentos, siempre a un toque de distancia"
+      "no_favorites_yet": "Aún no hay favoritos"
     },
     "landingtestimonials": {
       "hear_from_the_awesome_people_who_are_alr": "Escucha a las increíbles personas que ya usan {appName}",
@@ -1039,11 +912,12 @@
       "no_additional_information": "Sin información extra",
       "photo_info": "Info de la foto",
       "players": "Jugadores",
-      "world": "Mundo"
+      "world": "Mundo",
+      "file": "Archivo",
+      "photographer": "Fotógrafo"
     },
     "notificationspanel": {
       "avatar_alt": "Avatar del actor para la notificación {id}",
-      "get_notified_even_when_the_page_is_in_th": "Recibe notificaciones incluso cuando la página esté en segundo plano.",
       "notifications": "Notificaciones",
       "you_have_no_notifications": "No tienes notificaciones"
     },
@@ -1053,16 +927,12 @@
       "you_must_be_logged_in": "Debes iniciar sesión.",
       "you_must_be_logged_in_to_support_us": "Debes iniciar sesión para apoyarnos."
     },
-    "photogallery": {
-      "failed_to_fetch_photos_with_user": "Error al obtener las fotos con el usuario"
-    },
     "photopickermodal": {
       "clear_search": "Limpiar búsqueda",
       "filter_placeholder": "Filtrar por mundo, jugador o fecha...",
       "loading_photos": "Cargando tus fotos...",
       "no_photos_match": "Ninguna foto coincide con el filtro",
       "pick_one_photo": "Elige una foto de tu galería",
-      "pick_up_to_5_photos": "Elige hasta 5 fotos de tu galería",
       "photos_selected": "{count} foto seleccionada | {count} fotos seleccionadas",
       "select": "Seleccionar",
       "select_a_photo": "Seleccionar una foto",
@@ -1083,13 +953,10 @@
     },
     "platforminstructions": {
       "apk": ".apk",
-      "appimage": ".AppImage",
       "download_and_open_the": "Descarga y abre el archivo",
-      "download_appimage": "Descargar AppImage",
       "enable_vrchat_logging": "Activar el registro (Logging) de {platformName}",
       "exe": ".exe",
       "file": "archivo.",
-      "file_from_the_previous_step": "archivo del paso anterior.",
       "file_in_your_pico_browser": "archivo en el navegador de tu {device}.",
       "find_and_open_it_from_your_main_app_libr": "Búscalo y ábrelo desde tu biblioteca principal de aplicaciones.",
       "find_and_open_it_from_your_unknown_sourc": "Búscalo y ábrelo desde tu biblioteca de \"Orígenes desconocidos\".",
@@ -1103,17 +970,12 @@
       "get_the": "Obtén el",
       "go_back_to_step_1_and_select_your_platfo": "Vuelve al paso 1 y selecciona tu plataforma para ver las instrucciones específicas de instalación.",
       "in_vrchat_go_to_settings_debug_and_set_l": "En {platformName}, ve a Configuración → Debug y cambia la opción Logging a \"Full\".",
-      "install_apk": "Instalar APK",
       "launch_gallevr": "Iniciar {appName}",
-      "make_executable": "Hacer ejecutable",
       "open_gallevr": "Abrir {appName}",
       "open_the_app_from_your_desktop_or_start_": "Abre la aplicación desde tu escritorio o el menú de inicio.",
       "open_the_file_and_follow_the_installatio": "Abre el archivo y sigue el asistente de instalación.",
       "please_select_a_platform": "Selecciona una plataforma:",
-      "right_click_the_appimage_file_go_to_permissions_a": "Haz clic derecho en el archivo AppImage, ve a Propiedades o Permisos y marca \"Permitir ejecutar el archivo como un programa\".",
       "run_installer": "Ejecutar instalador",
-      "sideload_apk": "Instalar APK (Sideload)",
-      "use_sidequest_or_adb_to_install_the_down": "Usa Side{device} o ADB para instalar el archivo descargado",
       "view_on_meta_store": "Ver en la tienda de Meta",
       "resonite_integration": "Integración con Resonite",
       "resonite_desc": "Si estás usando {appName} con Resonite, asegúrate de tener instalado lo siguiente para garantizar una experiencia completamente fluida con el seguimiento de metadatos de fotos:",
@@ -1145,18 +1007,15 @@
     "profileheader": {
       "followers": "seguidores",
       "following": "siguiendo",
-      "gallevr_join_date": "Fecha de unión a {appName}",
       "joined_gallevr": "Se unió a {appName}",
       "joined_vrchat": "Se unió a {platformName}",
       "manage": "Gestionar",
       "profile_banner": "Banner del perfil",
-      "profile_link_copied": "¡Enlace del perfil copiado!",
       "report_user": "Reportar usuario",
       "share_profile": "Compartir perfil",
       "this_user_is_not_registered_on_gallevr_d": "Este usuario no está registrado en {appName}. Se muestran datos públicos de {platformName}.",
       "total_favorites": "Favoritos totales",
       "views": "Vistas",
-      "vrchat_join_date": "Fecha de unión a {platformName}",
       "vrchat_profile": "Perfil de {platformName}",
       "block_user": "Bloquear usuario",
       "unblock_user": "Desbloquear usuario",
@@ -1182,13 +1041,8 @@
       "posts": "Posts",
       "showcase": "Destacados"
     },
-    "publicgallerypage": {
-      "failed_to_load_photos": "Error al cargar las fotos",
-      "please_log_in_to_favorite_photos": "Inicia sesión para agregar fotos a favoritos"
-    },
     "reportmodal": {
       "additional_details": "Detalles",
-      "failed_to_submit_report": "Error al reportar",
       "failed_to_submit_report_please_try_again": "Error al enviar el reporte. Inténtalo de nuevo.",
       "harassment_or_bullying": "Acoso o intimidación",
       "illegal_content": "Contenido ilegal",
@@ -1230,30 +1084,12 @@
       "date_this_year": "Este año",
       "date_today": "Hoy",
       "date_yesterday": "Ayer",
-      "no_recent_searches": "Sin búsquedas recientes",
-      "recent_searches": "Recientes",
       "scroll_for_more": "Desplázate para ver más resultados (Mostrando {current} de {total})",
       "search_date": "date: Buscar por fecha (marzo, la semana pasada, before 2025...)",
       "search_edited": "edited: Filtrar por estado de edición (yes/no)",
       "search_player": "player: Buscar por nombre del jugador",
       "search_world": "world: Buscar por nombre del mundo",
       "type_to_search": "Escribe para buscar {type}..."
-    },
-    "searchresultspage": {
-      "discover_photos": "Descubrir fotos",
-      "enter_a_search_term_above_to_find_users_": "Escribe un término de búsqueda arriba para encontrar usuarios y fotos",
-      "find_users": "Buscar usuarios",
-      "find_users_and_photos": "Buscar usuarios y fotos",
-      "loading_more_results": "Cargando más resultados...",
-      "no_more_results_to_load": "No hay más resultados que cargar",
-      "no_photos_found_matching_your_search": "No se encontraron fotos que coincidan con la búsqueda.",
-      "no_users_found_matching_your_search": "No se encontraron usuarios que coincidan con la búsqueda.",
-      "results_for": "Resultados de",
-      "scroll_for_more_results": "Desplázate para ver más resultados",
-      "search": "Búsqueda",
-      "search_users_or_photos": "Buscar usuarios o fotos...",
-      "start_your_search": "Inicia tu búsqueda",
-      "users": "Usuarios"
     },
     "settingspage": {
       "account": "Cuenta",
@@ -1272,11 +1108,9 @@
       "language_es": "Español",
       "language_nl": "Nederlands",
       "language_ja": "日本語",
-      "manage_your_preferences_and_account": "Ajustes de cuenta y preferencias",
       "reduced_motion": "Movimiento reducido",
       "select_format": "Selecciona el formato...",
       "select_language": "Selecciona el idioma...",
-      "settings": "Configuración",
       "sign_out": "Cerrar sesión",
       "sign_out_description": "Cierra la sesión en este navegador. Tendrás que volver a iniciar sesión para gestionar tus fotos.",
       "ui_language": "Idioma",
@@ -1290,8 +1124,6 @@
       "go_home": "Ir al inicio"
     },
     "setuppage": {
-      "gallevr_setup": "Instalar {appName}",
-      "lets_get_you_set_up_in_just_a_few_minute": "Vamos a dejar todo listo en unos pocos minutos.",
       "steps": {
         "connect": "Conectar",
         "download": "Descargar",
@@ -1300,43 +1132,29 @@
       }
     },
     "sharetofeedmodal": {
-      "a_title_is_required_to_share_a_post": "Se requiere un título para compartir una publicación.",
       "add_a_catchy_title": "Añade un título...",
-      "failed_to_share_post": "Error al compartir",
       "landscape_avatar_event": "paisaje, avatar, evento",
-      "photo_shared_to_the_feed": "¡Foto compartida en el feed!",
       "share_post": "Compartir",
       "show_world_data": "Mostrar datos del mundo",
       "show_player_tags": "Mostrar etiquetas de jugador"
     },
     "sidebar": {
       "collapse": "Contraer",
-      "collapse_sidebar": "Contraer",
       "expand": "Expandir",
       "expand_sidebar": "Expandir",
       "go_to_landing_page": "Ir a la página de inicio",
       "profile": "Perfil"
     },
     "successpage": {
-      "all_features_have_been_automatically_act": "Todas las funciones se han activado automáticamente para tu cuenta. Puedes administrar tu suscripción cuando quieras en la configuración de tu perfil.",
-      "eternal_gratitude": "Mi eterna gratitud",
-      "helps_me_keep_the_lights_on_and_the_serv": "me ayuda a mantener los servidores activos y rápidos.",
-      "it_might_take_a_few_seconds_for_the_badg": "Puede tomar unos segundos para que la insignia aparezca en todos lados mientras se actualiza la caché. ¡Gracias por tu paciencia!",
-      "keeping_the_lights_on": "Mantener los servidores activos",
-      "profile_update": "Perfil actualizado",
       "return_home": "Ir al inicio",
       "support": "¡apoyo!",
       "thank_you_for_the": "Muchas gracias por el",
-      "updating_your_profile_stats": "Actualizando las estadísticas de tu perfil...",
       "view_your_profile": "Ver tu perfil",
       "what_youve_unlocked": "Lo que has desbloqueado",
-      "your_contribution_as_a": "Tu contribución como",
-      "your_donation_goes_directly_towards_runn": "Tu donación va directamente a los costos operativos, alojamiento de imágenes y a mantener el sitio web rápido para todos."
+      "donator": "Donante"
     },
     "supportpage": {
-      "always": "siempre",
       "any": "ningún",
-      "be_free_for_everyone_help_keep_it_that_w": "sea gratuito para todos. Ayuda a que siga siendo así.",
       "benefits": {
         "100_highlights_day": "100 destacados / día",
         "15_highlights_day": "15 destacados / día",
@@ -1351,7 +1169,6 @@
         "early_access_features": "Funciones con acceso anticipado",
         "extra_image_filters": "Filtros de imagen adicionales",
         "heart_badge_on_profile": "Insignia de corazón en el perfil",
-        "image_editor": "Editor de imágenes",
         "keeping_the_lights_on": "Mantener servidores activos",
         "personal_branding_options": "Opciones de branding personal",
         "priority_dev_support": "Soporte de desarrollo prioritario",
@@ -1370,25 +1187,16 @@
       "ensuring_your_data_stays_private_and_the": "Asegurando que tus datos se mantengan privados y el sitio seguro.",
       "every_bit_helps_maintain_gallevr_unlocks": "Cada pequeño aporte ayuda a mantener {appName}. ¡Desbloquea la insignia de \"Donador\"!",
       "explore_tiers": "Explorar niveles",
-      "external_cloud_services_everything_is_ho": "servicios externos de la nube. Todo está alojado de forma local y construido por mí. Un enorme agradecimiento a mi amigo",
       "failed_to_open_billing_portal": "Error al abrir el portal de facturación.",
       "failed_to_start_checkout": "¿Has iniciado sesión? Error al iniciar el proceso de pago.",
       "failed_to_start_donation": "Error al iniciar la donación.",
-      "for_providing_the_hosting_that_makes_thi": "por proporcionar el hosting que hace que todo esto sea posible.",
       "from_me_to_you": "De mí para ti",
       "future_tech": "Tecnología futura",
-      "gallevr_is_a_passion_project_ive_been_wo": "{appName} es un proyecto apasionante en el que he estado trabajando solo durante casi",
-      "gallevr_will": "{appName}",
-      "help_keep_gallevr_growing": "¡Ayuda a mantener {appName} en crecimiento!",
       "helping_me_keep_gallevr_running": "Ayudándome a mantener a {appName} en funcionamiento.",
-      "hi_there_im": "Hola, soy",
       "how_your_donation_helps": "Cómo ayuda tu donación",
       "intro_paragraph_1": "¡Hola, soy {name}! {appName} es un proyecto apasionante en el que he estado trabajando en solitario durante casi {years} años. Está desarrollado desde cero puramente por amor a la comunidad de VR.",
       "intro_paragraph_2": "He pasado mucho tiempo descifrando cómo mantener este servicio gratuito e ilimitado para todos en {windows}, {linux}, {quest} y {pico}.",
       "intro_paragraph_3": "Para mantener tus datos privados, no utilizo {any} servicio externo de la nube. Todo está alojado de forma local y construido por mí. Un enorme agradecimiento a mi amigo {venrey} por proporcionar el hosting que hace que todo esto sea posible.",
-      "its_developed_from_scratch_purely_out_of": ". Está desarrollado desde cero puramente por amor a la comunidad de VR.",
-      "ive_spent_a_long_time_figuring_out_how_t": "He pasado mucho tiempo descifrando cómo mantener este servicio gratuito e ilimitado para todos en",
-      "linux": "{os}",
       "manage_my_subscription": "Administrar mi suscripción",
       "mo": "/mes",
       "monthly_membership": "Membresía mensual",
@@ -1399,10 +1207,8 @@
       "secure_stripe_payment": "Pago seguro con {service}",
       "security_stability": "Seguridad y estabilidad",
       "send_a_tip": "Enviar propina",
-      "stripe": "{service}",
       "subscribe_now": "Suscribirse ahora",
       "subscription_cancelled": "Suscripción cancelada.",
-      "support_galle": "Apoyar a {appName}",
       "support_is_never_required_but_it_means_e": "El apoyo nunca es obligatorio, pero lo significa todo para mantener a {appName} con vida. He pasado incontables noches investigando la manera correcta de programar las cosas en lugar de tomar atajos, porque creo que esta comunidad merece herramientas que estén hechas para durar.",
       "supporting_development_of_new_communityf": "Apoyando el desarrollo de nuevas funciones de VR centradas en la comunidad.",
       "tiers": {
@@ -1419,34 +1225,10 @@
           "name": "Colaborador"
         }
       },
-      "to_keep_your_data_private_we_dont_use": "Para mantener tus datos privados, no utilizo",
-      "unlock_exclusive_badges_8k_photo_uploads": "Desbloquea insignias exclusivas, subidas de fotos en 8K y más con una suscripción mensual.",
-      "venrey": "Venrey"
-    },
-    "useauth": {
-      "invalid_profile_response": "Respuesta de perfil no válida"
-    },
-    "usecachemanagement": {
-      "all_caches_cleared_successfully": "Caché borrada",
-      "data_refreshed_successfully": "Datos actualizados",
-      "failed_to_clear_cache_pattern": "Error al borrar el patrón de caché",
-      "failed_to_clear_caches": "Error al borrar las cachés",
-      "failed_to_refresh_data": "Error al actualizar los datos"
-    },
-    "usefavorites": {
-      "please_login_to_favorite_images": "Inicia sesión para agregar imágenes a favoritos"
-    },
-    "usefavoritesstate": {
-      "authentication_required": "Se requiere autenticación"
+      "unlock_exclusive_badges_8k_photo_uploads": "Desbloquea insignias exclusivas, subidas de fotos en 8K y más con una suscripción mensual."
     },
     "useimagevieweractions": {
       "downloading_image": "Descargando imagen...",
-      "failed_to_delete_photo": "Error al eliminar la foto",
-      "failed_to_remove_photo_from_gallery": "Error al quitar la foto de la galería",
-      "link_copied_to_clipboard": "¡Enlace copiado al portapapeles!",
-      "loading": "Cargando...",
-      "not_authenticated": "No se encontró ningún token de autenticación",
-      "photo_deleted_successfully": "Foto eliminada con éxito",
       "converting_to_png": "Convirtiendo imagen a PNG...",
       "png_download_ready": "¡Conversión a PNG completa! Descargando...",
       "failed_to_convert_to_png": "Error al convertir a PNG. Descargando original en su lugar."
@@ -1455,29 +1237,11 @@
       "browser_notifications_are_blocked_please": "Las notificaciones del navegador están bloqueadas. Actívalas en la configuración de tu navegador.",
       "browser_notifications_enabled_subscribin": "¡Notificaciones del navegador activadas! Suscribiéndose a las notificaciones push...",
       "browser_notifications_were_not_enabled": "Las notificaciones del navegador no estaban activadas.",
-      "cleared_all_notifications": "Notificaciones borradas",
-      "could_not_clear_notifications": "Error al borrar notificaciones",
-      "could_not_dismiss_notification": "No se pudo descartar la notificación.",
-      "could_not_mark_notifications_as_read": "No se pudieron marcar las notificaciones como leídas.",
-      "could_not_subscribe_to_push_notification": "No se pudo suscribir a las notificaciones push.",
-      "could_not_subscribe_to_push_notifications": "No se pudo suscribir a las notificaciones push.",
-      "failed_to_clear_all_notifications": "Error al borrar todas las notificaciones",
-      "failed_to_delete_notification": "Error al eliminar la notificación",
-      "failed_to_fetch_notifications": "Error al obtener las notificaciones",
-      "failed_to_mark_all_as_read": "Error al marcar todas como leídas",
-      "new_notification_title": "Nueva notificación: {title}",
-      "push_notifications_are_not_supported_by_": "Las notificaciones push no son compatibles con este navegador.",
-      "successfully_subscribed_to_push_notifica": "¡Suscripción a las notificaciones push realizada con éxito!"
-    },
-    "usephotogallery": {
-      "failed_to_fetch_photos_with_user": "Error al obtener las fotos con el usuario",
-      "no_authentication_token_found": "No se encontró ningún token de autenticación"
+      "new_notification_title": "Nueva notificación: {title}"
     },
     "userprofileeditmodal": {
       "customize_your_presence": "Personaliza tu presencia",
       "failed_to_delete_account": "Error al eliminar la cuenta",
-      "failed_to_upload_avatar": "Error al subir el avatar",
-      "failed_to_upload_banner": "Error al subir el banner",
       "save_changes": "Guardar cambios",
       "tabs": {
         "account": "Cuenta",
@@ -1487,7 +1251,16 @@
         "privacy": "Privacidad"
       },
       "this_will_permanently_delete_your_accoun": "Esto eliminará permanentemente tu cuenta y todos los datos asociados.",
-      "your_account_has_been_deleted_successfully": "Tu cuenta se ha eliminado con éxito"
+      "your_account_has_been_deleted_successfully": "Tu cuenta se ha eliminado con éxito",
+      "are_you_absolutely_sure": "¿Estás completamente seguro?",
+      "this_will_delete": "Esto eliminará:",
+      "delete_items": {
+        "photos": "Todas tus fotos",
+        "galleries": "Todas tus galerías",
+        "profile": "Información del perfil",
+        "settings": "Configuración de la cuenta"
+      },
+      "delete_my_account": "Eliminar mi cuenta"
     },
     "userprofilepage": {
       "are_you_sure_block": "¿Bloquear a este usuario? No podrá seguirte ni interactuar con tu contenido.",
@@ -1525,16 +1298,9 @@
       "user_followed_successfully": "Usuario seguido con éxito",
       "user_unfollowed_successfully": "Usuario dejado de seguir con éxito"
     },
-    "useuserprofilecontent": {
-      "failed_to_fetch_favorites": "Error al obtener favoritos",
-      "failed_to_fetch_gallery_metadata": "Error al obtener los metadatos de la galería",
-      "failed_to_fetch_gallery_photos": "Error al obtener las fotos de la galería",
-      "failed_to_fetch_user_posts": "Error al obtener las publicaciones del usuario"
-    },
     "usevrchatcache": {
       "already_refreshing_user_data_please_wait": "Ya se están actualizando los datos del usuario, por favor espera...",
       "failed_to_refresh_profile_data": "Error al actualizar los datos del perfil: {error}",
-      "failed_to_refresh_user_cache": "Error al actualizar la caché de usuario: {error}",
       "please_log_in_to_refresh_your_profile_data": "Inicia sesión para actualizar los datos de tu perfil",
       "profile_data_refreshed_successfully": "Perfil actualizado"
     },
@@ -1551,8 +1317,7 @@
       "no_public_photos_yet": "Aún no hay fotos públicas",
       "photos_will_appear_here_when_users_make_": "Las fotos aparecerán aquí cuando los usuarios las hagan públicas",
       "unable_to_load_photos": "No se pudieron cargar las fotos",
-      "visit_world_in_vrchat": "Visitar mundo en VRChat",
-      "you_must_be_logged_in_to_favorite_photos": "Debes iniciar sesión para agregar fotos a favoritos"
+      "visit_world_in_vrchat": "Visitar mundo en VRChat"
     },
     "sharemodal": {
       "loading_collaborators": "Cargando colaboradores...",
@@ -1568,9 +1333,6 @@
       "title": "Enlaces sociales",
       "description": "Añade enlaces a tus otros perfiles sociales. Se mostrarán en tu página de perfil para que todos los vean.",
       "add_another_link": "Añadir otro enlace"
-    },
-    "welcomepage": {
-      "fully_linked": "{app} está completamente vinculado y sincronizando."
     },
     "brandingtab": {
       "locked_title": "Exclusivo para Mega Supporters",
@@ -1605,7 +1367,6 @@
         "photo": "foto",
         "profile": "perfil"
       },
-      "reason": "Norma incumplida",
       "reason_placeholder": "Elige una norma",
       "reasons": {
         "nsfw_explicit": "Contenido explícito o pornográfico",
@@ -1823,7 +1584,6 @@
     "stats": {
       "description": "Monitorea el crecimiento y actividad de la comunidad de GalleVR.",
       "title": "Estadísticas",
-      "loading": "Cargando estadísticas...",
       "total_users": "Usuarios verificados totales",
       "total_photos": "Fotos totales",
       "total_posts": "Publicaciones totales del feed",
@@ -1833,14 +1593,12 @@
       "photo_to_post_ratio": "Proporción de fotos a publicaciones",
       "cumulative": "Crecimiento acumulativo",
       "daily": "Actividad diaria",
-      "timeframe": "Periodo de tiempo",
       "days_30": "Últimos 30 días",
       "days_90": "Últimos 90 días",
       "all_time": "Todo el tiempo",
       "user_registrations": "Registros de usuarios",
       "photo_uploads": "Subidas de fotos",
       "feed_posts": "Posts del feed",
-      "growth_over_time": "Crecimiento de GalleVR a lo largo del tiempo",
       "error_loading": "Error al cargar estadísticas. Por favor, inténtalo de nuevo más tarde."
     },
     "support": {
@@ -1891,35 +1649,19 @@
   },
   "sidebar": {
     "sign_out": "Cerrar sesión",
-    "view_profile": "Ver perfil",
-    "link_platform_account": "Vincular cuenta de {platform}",
-    "linked_to_platform": "Vinculado a {platform}"
+    "link_platform_account": "Vincular cuenta de {platform}"
   },
   "welcomepage": {
-    "auto_sync": "Sincronización automática de fotos",
-    "auto_sync_desc": "Consigue la app para empezar a sincronizar automáticamente.",
     "customize_profile": "Personalizar perfil",
-    "customize_profile_desc": "Personaliza tu presencia.",
     "download_desktop_client": "Descargar cliente de escritorio",
     "explore_dashboard": "Explorar mi panel",
-    "followers": "Seguidores",
-    "grab_desktop_app": "Obtén la app de escritorio",
-    "grab_desktop_app_desc": "La sincronización requiere la aplicación de GalleVR. Descárgala, vincúlala una vez y ella se encargará del resto para siempre.",
-    "loading_profile": "Cargando previsualización de perfil...",
     "manual_warning_desc": "Has iniciado sesión en el sitio web, pero no puedes sincronizar ni subir tus fotos automáticamente hasta que vincules la aplicación de escritorio.",
     "manual_warning_title": "Vincula la app de escritorio para subir fotos",
-    "new_member": "Nuevo miembro",
     "next_steps": "Pasos siguientes",
-    "photos": "Fotos",
-    "preview_profile": "Previsualizar perfil",
     "share_galleries": "Compartir galerías",
-    "share_galleries_desc": "Crea álbumes para la comunidad.",
-    "subtitle": "Cuenta creada con éxito. ¡Todo listo para llevar tu trayectoria fotográfica de VRChat al siguiente nivel!",
     "title_welcome": "Bienvenido a"
   },
   "aboutpage": {
-    "title": "Acerca de GalleVR",
-    "subtitle": "Gratuito, ilimitado y de código abierto. Creado con 💜 para la comunidad de VRChat.",
     "story_title": "Mi historia",
     "story_p1": "Creé GalleVR porque resultaba incómodo buscar y compartir mis fotos. El explorador de archivos dejaba de responder y yo quería un hogar para mis fotos que fuera privado, pero fácil de compartir. GalleVR etiqueta tus fotos automáticamente con el mundo y los jugadores presentes para que puedas encontrar cualquier foto fácilmente.",
     "story_p2": "Así que construí un lugar donde puedes ponerlo todo. En lugar de escarbar en tus carpetas, obtienes una galería limpia de tus recuerdos y un feed con las fotos que tus amigos comparten. Es almacenamiento ilimitado y gratuito diseñado pensando en VR y en la gente que lo habita.",
@@ -1956,7 +1698,6 @@
       "login_q_desc": "No. Si te registras en la web o eliges la verificación manual en la app, no se requieren credenciales, y la verificación se realiza usando tu estado de VRChat."
     },
     "cta_title": "¿Todo listo para organizar tus recuerdos de VRChat?",
-    "cta_desc": "Configura GalleVR en solo unos minutos. Sincroniza tus capturas de pantalla, encuentra a tus amigos y comienza a organizar tus recuerdos hoy mismo.",
     "video_title": "Mira a GalleVR en acción",
     "video_desc": "Realiza un recorrido rápido para ver cómo funciona el etiquetado, la sincronización y la organización automática de las capturas de pantalla de VRChat."
   },

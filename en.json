@@ -10,8 +10,6 @@
   },
   "authmodal": {
     "change_status_instruction": "Change your VRChat status to the code below so the system knows it's really you.",
-    "copied": "Copied!",
-    "copy": "Copy",
     "enter_username": "Enter your VRChat username to continue.",
     "find_account": "Find Account",
     "found_you": "Found you?",
@@ -296,7 +294,9 @@
     "clear_search": "Clear search",
     "now": "now",
     "step_n": "Step {n}",
-    "manual": "Manual"
+    "manual": "Manual",
+    "are_you_sure": "Are you sure?",
+    "copied": "Copied"
   },
   "components": {
     "accounttab": {
@@ -306,7 +306,6 @@
     },
     "accountverification": {
       "account_verification": "Account Verification",
-      "after_verification_in_the_app_press_the_": "After verification in the app, press the \"Continue\" button below.",
       "already_friends_skip": "Already friends? Skip",
       "primary_platform": "Which platform do you play on?",
       "vrchat_desc": "Use your VRChat display name to get started",
@@ -316,19 +315,7 @@
       "resonite_search_error": "Could not find this Resonite user. Check spelling or try their display name.",
       "vrchat_search_error": "Could not find this VRChat user. Please check spelling or try their full User ID.",
       "verification_start_error": "Something went wrong starting verification. Please try again.",
-      "alternative_method_using_a_code_in_your_": "Alternative method using a code in your {platformName} status.",
-      "automatic_verification": "Automatic Verification",
-      "automatic_verification_uses_a_secure_loc": "Automatic verification uses a secure local login process. Your {platformName} credentials are never sent to GalleVR's servers. Simply follow the app's built-in onboarding to get started.",
-      "back_to_options": "Back to Options",
       "link_your_vrchat_account_to_keep_your_ph": "Link your {platformName} account to keep your photos private and secure. Your credentials are safe and are not stored on GalleVR's servers.",
-      "manual_verification": "Manual Verification",
-      "manual_verification_uses_a_unique_code_t": "Manual verification uses a unique code that you'll set in your {platformName} status. The app will guide you through this process.",
-      "next_step": "Next Step:",
-      "the_recommended_method_secure_private_an": "The recommended method. Secure, private, and quick.",
-      "use_this_method_if_you_prefer_not_to_log": "Use this method if you prefer not to login with {platformName} locally or if automatic verification isn't working.",
-      "when_to_use": "When to use:",
-      "your_login_information_never_leaves_your": "Your login information never leaves your device.",
-      "your_privacy_is_key": "Your Privacy is Key:",
       "who_are_you": "Who are you?",
       "enter_user_id_instruction": "Enter your VRChat Display Name/User ID (usr_...) or Resonite User ID (U-...).",
       "is_this_you": "Is this you?",
@@ -352,37 +339,26 @@
       "lookup_profile": "Lookup Profile"
     },
     "adminbadgemodal": {
-      "assign": "Assign",
-      "badge_updated": "Badge updated",
       "done": "Done",
-      "error": "Error: {error}",
-      "error_fetching_badges": "Error fetching badges: {error}",
       "fetching": "Fetching...",
-      "manage_badges": "Manage Badges",
-      "remove": "Remove"
+      "manage_badges": "Manage Badges"
     },
     "appearancetab": {
       "1200x400px_recommended": "1200x400px recommended",
       "avatar_image": "Avatar Image",
-      "banner_image": "Banner Image",
       "change_banner": "Change Banner",
       "customize_how_your_profile_looks_to_othe": "Customize how your profile looks to others",
       "profile_appearance": "Profile Appearance",
       "supports_most_image_formats_lol": "Supports most image formats lol",
-      "this_will_be_your_profile_picture_visibl": "This will be your profile picture visible to everyone.",
       "upload_new": "Upload New"
     },
     "basicinfotab": {
-      "a_short_status_displayed_on_your_profile": "A short status displayed on your profile",
       "bio": "Bio",
       "display_name": "Display Name",
       "how_you_want_to_be_known": "How you want to be known",
       "personal_information": "Personal Information",
-      "tell_others_a_bit_about_yourself": "Tell others a bit about yourself",
       "tell_others_about_yourself": "Tell others about yourself",
-      "this_will_be_your_public_display_name": "This will be your public display name",
       "update_your_profile_information_visible_": "Update your profile information visible to other users",
-      "whats_on_your_mind": "What's on your mind?",
       "status_placeholder": "What's on your mind?"
     },
     "batchactionstoolbar": {
@@ -394,31 +370,19 @@
     },
     "commentspanel": {
       "add_a_comment": "Add a comment...",
-      "ago": "ago",
       "be_the_first_to_comment": "Be the first to comment",
-      "comment_deleted": "Comment deleted",
       "comments": "Comments",
       "comments_disabled_in_demo": "Comments disabled in demo",
-      "failed_to_add_comment": "Failed to add comment",
-      "failed_to_delete_comment": "Failed to delete comment",
-      "failed_to_update_favorite": "Failed to update favorite",
       "like_this_comment": "Like this comment",
       "no_comments_yet": "No comments yet",
-      "now": "now",
-      "second": "second",
-      "seconds": "seconds",
       "your_profile": "Your profile",
       "reply": "Reply",
       "replying_to": "Replying to {name}"
-    },
-    "communityguidelinesheader": {
-      "help_us_keep_gallevr_a_safe_and_welcomin": "Help keep {appName} a safe and welcoming space"
     },
     "communityguidelinespage": {
       "1_respect_and_conduct": "1. Respect and Conduct",
       "2_content_guidelines": "2. Content Guidelines",
       "3_intellectual_property": "3. Intellectual Property",
-      "4_enforcement": "4. Enforcement",
       "all_content_must_follow": "All content must follow",
       "be_kind": "Be Kind:",
       "content_depicting_illegal_acts_extreme_v": "Content depicting illegal acts, extreme violence, or self-harm is not allowed and will be reported to authorities if necessary.",
@@ -438,13 +402,9 @@
       "only_upload_photos_that_you_have_taken_o": "Only upload photos that you have taken or have permission to share.",
       "our_mission": "Our Mission",
       "own_your_captures": "Own Your Captures:",
-      "permanent_ban_from_gallevr_services": "Permanent ban from {appName} services.",
-      "removal_of_the_offending_content": "Removal of the offending content.",
       "respect_creators": "Respect Creators:",
       "see_something_wrong": "See something wrong?",
-      "temporary_suspension_of_your_account": "Temporary suspension of your account.",
       "treat_others_with_respect_harassment_bul": "Treat others with respect. Harassment, bullying, and hate speech have no place here.",
-      "violations_of_these_guidelines_may_resul": "Violations of these guidelines may result in:",
       "vrchat_tos_compliance": "{platformName} TOS Compliance:",
       "vrchats_terms_of_service": "{platformName}'s Terms of Service",
       "we_reserve_the_right_to_determine_what_c": "The moderation team reserves the right to determine what constitutes a violation and take action accordingly.",
@@ -477,18 +437,12 @@
     },
     "connectweb": {
       "browse_photos": "Browse Photos",
-      "button_youll_be_automatically_signed_in_": "button. You'll be automatically signed in here.",
       "click_me": "Click me!",
       "code_expiration_info": "Enter this in the {appName} app to pair instantly. (Expires in 10 min)",
       "create_galleries": "Create Galleries",
-      "just_one_click_away": "Just One Click Away",
-      "launch_the_gallevr_app_you_just_installe": "Launch the {appName} app you just installed and click the",
       "once_youre_in_you_can": "Once you're in, you can:",
-      "open_gallery": "\"Open Gallery\"",
       "pair_instruction": "Enter this code in the {appName} Desktop App to link it to this account.",
-      "pair_with_desktop": "Pair with Desktop App",
       "share_moments": "Share Moments",
-      "the_final_step_is_to_connect_the_app_to_": "The final step is to connect the app to the website. Welcome to {appName}!",
       "youre_all_set": "You're All Set!",
       "generating_code": "Generating code...",
       "generate_code": "Generate code"
@@ -520,29 +474,15 @@
       "pick_another_gallery": "Pick another"
     },
     "creditspage": {
-      "android": "Android",
-      "anu_ui": "Anu UI",
-      "backend": "Backend",
       "camera_has_been_instrumental_in_gallevrs": "Camera has been instrumental in {appName}'s development, extensively testing new features across {os}, Web and {device} platforms. His feedback and UI concepts have directly shaped the app's design and functionality, making the experience more intuitive and user-friendly.",
       "core_team": "Core Team",
-      "dart": "Dart",
       "every_share_helps_gallevr_grow": "Every share helps {appName} grow!",
-      "express": "Express",
-      "flutter": "Flutter",
-      "frontend": "Frontend",
-      "im_in_charge_of_everything_at_gallevr_it": "I'm in charge of everything at {appName}. It started as a small script out of personal necessity, then grew into something I'm excited to share with the world. I knew I had to make {appName}, and I had to make it right.",
       "im_incredibly_grateful_to_misname_for_de": "I'm incredibly grateful to misname for designing the {appName} logo and providing valuable design pointers throughout the project. Her creative talent improved {appName}'s visual identity and helped make it more polished and professional.",
       "intro_paragraph": "Hi there, I'm {name}! {appName} is a passion project I've been working on solo for almost {years} years . It's developed from scratch purely out of love for the VR community.",
-      "knex": "Knex",
-      "libwebp": "LibWebP",
       "logo_designer": "Logo Designer",
-      "photo_watcher": "Photo Watcher",
-      "postgres": "Postgres",
-      "router": "Router",
       "sharers": "Sharers",
       "special_thanks": "Special Thanks",
       "supporters": "Supporters",
-      "technologies": "Technologies",
       "tester_roles": {
         "creator_and_developer": "Creator & Developer",
         "lead_tester_and_ui_consultant": "Lead Tester & UI Consultant",
@@ -552,8 +492,6 @@
         "windows_quest": "Windows & Quest Testing"
       },
       "testers": "Testers",
-      "thanks_to_those_who_made_this_possible": "Thanks to those who made this possible.",
-      "unocss": "UnoCSS",
       "vrchat_community": "{platformName} Community",
       "your_donations_help_keep_gallevr_running": "Your donations help keep {appName} running",
       "your_support_and_feedback_mean_the_world": "Your support and feedback mean the world to me"
@@ -570,31 +508,19 @@
       "range_selected": "Range selected"
     },
     "downloadapp": {
-      "download_apk": "Download APK",
-      "download_appimage": "Download AppImage",
-      "download_deb": "Download .deb",
-      "download_flatpak": "Download .flatpak",
-      "download_tar": "Download .tar.gz",
       "download_the_gallevr_app": "Download the {appName} App",
       "first_choose_your_platform_the_app_is_re": "First, choose your platform. The app is required to authenticate and upload your photos from in-game.",
-      "for_linux": "For Linux",
       "for_pc_vr": "For PC VR",
-      "in_review_sideload_available": "In review for Meta Quest Store. Stay tuned! You can sideload for now.",
       "linux_description": "Choose your preferred package format for Linux.",
-      "linux_desktop": "Linux Desktop",
       "plug_and_play": "Plug and Play",
       "requires_sideloading": "Requires Sideloading",
       "standalone_vr": "Standalone VR"
-    },
-    "favoritesheader": {
-      "your_collection_of_favorite_memories": "Your collection of favorite memories"
     },
     "favoritespage": {
       "mark_some_photos_as_favorites_to_see_the": "Mark some photos as favorites to see them here",
       "no_favorite_photos_yet": "No favorite photos yet"
     },
     "feedheader": {
-      "explore_the_latest_moments_from_the_comm": "Explore the latest moments from the community",
       "feed": "Feed"
     },
     "feedpage": {
@@ -608,14 +534,11 @@
       "empty_new_title": "No new posts.",
       "empty_trending_desc": "Check back later to see what's trending.",
       "empty_trending_title": "No trending posts right now.",
-      "failed_to_fetch_feed": "Failed to fetch feed",
       "gallery": "Gallery",
-      "loading_feed": "Loading feed...",
       "new_post": "New post",
       "next_post": "Next post",
       "photo": "Photo",
       "previous_post": "Previous post",
-      "post_not_found_or_you_do_not_have_access": "Post not found or you do not have access.",
       "share_gallery": "Share a gallery",
       "share_photo": "Share a photo",
       "scroll_to_top": "Scroll to Top",
@@ -624,23 +547,23 @@
     },
     "feedpostcard": {
       "delete_post": "Delete Post",
-      "post_link_copied": "Post link copied!",
       "report_post": "Report Post",
       "this_action_cannot_be_undone_the_post_wi": "This action cannot be undone. The post will be permanently removed."
     },
     "galleriesheader": {
-      "galleries": "Galleries",
-      "organize_and_share_your_vr_photos": "Organize and share your VR photos"
+      "galleries": "Galleries"
     },
     "galleriespage": {
       "create_a_gallery_to_organize_your_photos": "Create a gallery to organize your photos",
       "failed_to_create_gallery": "Failed to create gallery",
       "failed_to_delete_gallery": "Failed to delete gallery",
-      "failed_to_update_gallery": "Failed to update gallery",
       "gallery_created_successfully": "Gallery created successfully",
       "gallery_deleted_successfully": "Gallery deleted successfully",
       "gallery_updated_successfully": "Gallery updated successfully",
-      "no_user_id_available": "No user ID available"
+      "no_user_id_available": "No user ID available",
+      "leave_gallery_confirm": "Are you sure you want to leave \"{name}\"?",
+      "delete_gallery_confirm": "Are you sure you want to delete \"{name}\"?",
+      "you_will_lose_access": "You will lose access to this gallery."
     },
     "gallerycard": {
       "edit_gallery": "Edit Gallery"
@@ -682,7 +605,6 @@
       "select_instance_type": "Select Instance Type"
     },
     "galleryheader": {
-      "browse_your_vr_photos": "Browse your VR photos",
       "search": "Search..."
     },
     "gallerypage": {
@@ -692,10 +614,7 @@
     },
     "galleryselector": {
       "create_a_gallery": "Create a gallery",
-      "failed_to_add_photo_to_gallery": "Failed to add photo to gallery",
-      "no_description": "No description",
-      "no_galleries_available": "No galleries available",
-      "photo_added_to_gallery": "Photo added to gallery"
+      "no_galleries_available": "No galleries available"
     },
     "gallerytab": {
       "hide_gallery_from_profile": "Hide gallery from profile",
@@ -706,12 +625,8 @@
     "galleryviewer": {
       "added_count_photos_to_gallery": "Successfully added {count} photos to the gallery",
       "added_count_photos_to_gallery_partial": "Added {succeeded} of {total} photos to the gallery. {failed} failed",
-      "an_error_occurred_while_adding_photos": "An error occurred while adding photos",
       "deleted_count_photos": "Successfully deleted {count} photos",
       "deleted_count_photos_partial": "Deleted {succeeded} of {total} photos. {failed} failed",
-      "failed_to_add_photo": "Failed to add photo",
-      "failed_to_load_gallery": "Failed to load gallery",
-      "failed_to_load_gallery_photos": "Failed to load gallery photos",
       "no_photos_found_in_this_gallery": "No photos found in this gallery",
       "search_gallery_photos": "Search gallery photos...",
       "try_adjusting_your_search": "Try adjusting your search"
@@ -721,7 +636,6 @@
       "default_sort": "Default Sort",
       "filters": "Filters:",
       "from_date": "From {date}",
-      "gallery_link_copied": "Gallery link copied!",
       "share": "Share",
       "show_less": "Show Less",
       "until_date": "Until {date}",
@@ -733,7 +647,7 @@
       "database": "Database",
       "disk": "Disk",
       "every_10s": "Every 10s",
-      "live_update": "Live Update",
+      "live_update": "Auto-refresh",
       "load_history": "Load History",
       "postgresql": "PostgreSQL",
       "process": "Process",
@@ -749,14 +663,12 @@
       "instance": "Instance:"
     },
     "homeheader": {
-      "welcome_back": "Welcome Back,",
-      "your_vr_photo_dashboard": "Your VR Photo Dashboard"
+      "welcome_back": "Welcome Back,"
     },
     "homepage": {
       "browse_search_and_manage_all_your_vr_pho": "Browse, search, and manage all your VR photos.",
       "community_feed": "Community Feed",
       "no_photos_of_you_by_others_found": "No photos with you by others found",
-      "photos_of_you_by_others": "Photos with You by Others",
       "photos_you_are_in": "Photos You're In",
       "photos_you_might_be_in": "Photos You Might Be In",
       "no_photos_you_are_in_found": "No tagged photos found",
@@ -782,7 +694,6 @@
       "contrast": "Contrast",
       "curves": "Curves",
       "edit_image": "Edit Image",
-      "edits_applied_successfully": "Edits applied successfully!",
       "free_filters": "Free Filters",
       "mega": "Mega",
       "presets": "Presets",
@@ -808,7 +719,6 @@
       "change_promo_image": "Change Promo Image",
       "click_to_upload": "click to upload",
       "failed_to_read_image_file": "Failed to read the selected image file",
-      "file_is_too_large_maximum_size_is_5mb": "File is too large. Maximum size is 5MB.",
       "image_preview": "Image preview",
       "leave_empty_to_use_your_vrchat_profile_p": "Leave empty to use your {platformName} profile picture.",
       "or": "OR",
@@ -827,10 +737,6 @@
       "could_not_load_image": "Could not load image",
       "draw_a_box_around_someone_to_tag_them": "Draw a box around someone to tag them",
       "edited_label": "(edited)",
-      "edited_photo_uploaded_successfully_reloa": "Edited photo uploaded successfully! Reloading...",
-      "failed_to_load_comments": "Failed to load comments",
-      "failed_to_remove_tag": "Failed to remove tag",
-      "failed_to_save_tag": "Failed to save tag",
       "filter_people_in_photo": "Filter people in photo...",
       "finish_tagging": "Finish tagging",
       "finish_stickers": "Finish Stickers",
@@ -841,7 +747,6 @@
       "remove_tag": "Remove tag",
       "tag_people": "Tag people",
       "tag_this_person": "Tag this person",
-      "uploading_edited_photo": "Uploading edited photo...",
       "flip_horizontal": "Flip Horizontally",
       "flipping_image": "Flipping image..."
     },
@@ -849,9 +754,7 @@
       "are_you_sure_you_want_to_delete_this_photo": "Are you sure you want to delete this photo?",
       "are_you_sure_you_want_to_delete_this_post_this_action_cannot_be_undone": "Are you sure you want to delete this post? This action cannot be undone.",
       "are_you_sure_you_want_to_remove_this_photo_from_the_gallery": "Are you sure you want to remove this photo from the gallery?",
-      "downloading_image": "Downloading image...",
       "failed_to_delete_photo": "Failed to delete photo",
-      "failed_to_remove_photo": "Failed to remove photo",
       "failed_to_remove_photo_from_gallery": "Failed to remove photo from gallery",
       "photo_deleted_successfully": "Photo deleted successfully",
       "photo_removed_from_gallery": "Photo removed from gallery",
@@ -859,9 +762,7 @@
     },
     "imageviewercontrols": {
       "add_to_gallery": "Add to gallery",
-      "added_count_photos_to_gallery": "Added {count} photos to gallery",
       "copy_link": "Copy link",
-      "deleted_count_photos": "Deleted {count} photos",
       "download": "Download",
       "edit_photo": "Edit Photo",
       "more_actions": "More actions",
@@ -897,18 +798,15 @@
       "upgrade_to_upload": "Upgrade to Super Supporter to upload your own!",
       "delete_permanently": "Permanently Delete",
       "remove_from_saved": "Remove from Saved",
-      "delete_sticker": "Delete Sticker"
+      "delete_sticker": "Delete Sticker",
+      "delete_sticker_desc": "This will permanently delete the sticker from all photos and comments. This cannot be undone."
     },
     "landingcta": {
       "download_app": "Download App",
-      "free_to_use": "Free to use",
       "gallevr_is_free_with_unlimited_storage_j": "{appName} is free with unlimited storage. Just link your {platformName} account to get started.",
       "get_started_now": "Get Started Now",
       "in_minutes": "In Minutes",
-      "instant_setup": "Instant setup",
-      "join_the_vr_community_organizing_their_m": "Join the VR community organizing their memories with {appName}",
-      "no_extra_account_needed": "No extra account needed.",
-      "private_by_default": "Private by default"
+      "no_extra_account_needed": "No extra account needed."
     },
     "landingdownload": {
       "become_a_supporter": "Become a Supporter",
@@ -919,13 +817,11 @@
       "gallevr_is_a_solo_project_your_support_h": "{appName} is a solo project. Your support helps cover costs and keeps the platform alive for everyone.",
       "join_our_amazing_supporters": "Join the amazing supporters!",
       "need_help": "Need help?",
-      "quest_pico": "{device} / {device}",
       "support_development": "Support Development",
       "support_gallevr": "Support {appName}",
       "supporter_badge": "Supporter Badge",
       "try_new_features_first": "Try New Features First",
-      "view_setup_guide": "View Setup Guide",
-      "vr_application": "VR application"
+      "view_setup_guide": "View Setup Guide"
     },
     "landingfeatures": {
       "browse_on_your_phone_view_in_vr": "Browse on your phone, view in VR",
@@ -958,8 +854,6 @@
       "free_unlimited_and_built_with_love": "Build a clean gallery of your memories, instantly found, easily shared.",
       "gallevr_app": "{appName} App",
       "gallevr_is_a_social_platform_for_your_vr": "Tired of digging through messy local folders?",
-      "pathfinder_announcement": "Claim your exclusive 'Pathfinder' badge today",
-      "show_me_more": "Show me More",
       "vr_photos": "VR Photos"
     },
     "landingjourney": {
@@ -974,54 +868,33 @@
     },
     "landingpage": {
       "a_social_platform_for_your_vr_photos_cap": "A social platform for your VR photos. Capture, share, and instantly find your favorite moments.",
-      "authentication_failed": "Authentication failed",
-      "authentication_failed_please_try_again": "Authentication failed. Please try again.",
       "copyright_all_rights_reserved": "© {year} {appName}. All rights reserved.",
-      "other_stuff": "Other Stuff",
-      "watch_video": "Watch Video",
-      "welcome_back": "Welcome back!"
+      "watch_video": "Watch Video"
     },
     "landingshowcase": {
       "a_full_social_platform": "A Full Social Platform",
       "back_to_gallery": "Back to Gallery",
-      "build_your_brand_and_social_presence": "Build your brand and social presence",
       "features": {
         "favorites": {
           "description": "Mark your best moments with a heart. Your favorites are synced across all your devices.",
-          "label": "Favorites",
-          "title": "Curated Favorites"
+          "label": "Favorites"
         },
         "gallery": {
           "description": "No more digging through folders or wondering where that perfect shot went. Everything is exactly where you expect it.",
-          "label": "Photos",
-          "title": "All Your Photos, Right Here"
+          "label": "Photos"
         },
         "profile": {
           "description": "Show off your best shots and follow your friends to see their latest adventures in the metaverse.",
-          "label": "Profile",
-          "title": "Your VR Identity"
+          "label": "Profile"
         },
         "viewer": {
           "description": "Every photo contains metadata about where it was taken and who was there. Tap player names to visit their profiles.",
-          "label": "Viewer",
-          "title": "Rich Detail Viewer"
+          "label": "Viewer"
         }
       },
-      "filter_as_you_type_find_what_you_want": "Filter as you type, find what you want",
-      "find_your_photos_instantly": "Find your photos instantly",
-      "follow_friends_to_see_their_latest_adven": "Follow friends to see their latest adventures",
-      "gallevr": "{appName}",
       "heart_photos_in_the_gallery_to_see_them_": "Heart photos in the gallery to see them here",
       "i_was_tired_of_scrolling_through_endless": "I was tired of scrolling through endless folders. So I built a better way to browse, share, and interact with VR memories.",
-      "instant_profile_access_for_anyone_presen": "Instant profile access for anyone present",
-      "mark_your_best_photos_as_favorites": "Mark your best photos as favorites",
-      "no_favorites_yet": "No favorites yet",
-      "oneclick_favoriting_from_any_view": "One-click favoriting from any view",
-      "remember_the_exact_world_and_instance": "Remember the exact world and instance",
-      "see_every_player_present_in_the_photo": "See every player present in the photo",
-      "showcase_your_journey_and_top_shots": "Showcase your journey and top shots",
-      "syncs_instantly_across_all_your_devices": "Syncs instantly across all your devices",
-      "your_best_moments_always_one_tap_away": "Your best moments, always one tap away"
+      "no_favorites_yet": "No favorites yet"
     },
     "landingtestimonials": {
       "hear_from_the_awesome_people_who_are_alr": "Hear from the awesome people who are already using {appName}",
@@ -1039,11 +912,12 @@
       "no_additional_information": "No additional information",
       "photo_info": "Photo Info",
       "players": "Players",
-      "world": "World"
+      "world": "World",
+      "file": "File",
+      "photographer": "Photographer"
     },
     "notificationspanel": {
       "avatar_alt": "Avatar of actor for notification {id}",
-      "get_notified_even_when_the_page_is_in_th": "Get notified even when the page is in the background.",
       "notifications": "Notifications",
       "you_have_no_notifications": "You have no notifications."
     },
@@ -1053,16 +927,12 @@
       "you_must_be_logged_in": "You must be logged in.",
       "you_must_be_logged_in_to_support_us": "You must be logged in to support us."
     },
-    "photogallery": {
-      "failed_to_fetch_photos_with_user": "Failed to fetch photos with user"
-    },
     "photopickermodal": {
       "clear_search": "Clear search",
       "filter_placeholder": "Filter by world, player or date...",
       "loading_photos": "Loading your photos...",
       "no_photos_match": "No photos match your filter",
       "pick_one_photo": "Pick one photo from your gallery",
-      "pick_up_to_5_photos": "Pick up to 5 photos from your gallery",
       "photos_selected": "{count} photo selected | {count} photos selected",
       "select": "Select",
       "select_a_photo": "Select a Photo",
@@ -1083,13 +953,10 @@
     },
     "platforminstructions": {
       "apk": ".apk",
-      "appimage": ".AppImage",
       "download_and_open_the": "Download and open the",
-      "download_appimage": "Download AppImage",
       "enable_vrchat_logging": "Enable {platformName} Logging",
       "exe": ".exe",
       "file": "file.",
-      "file_from_the_previous_step": "file from the previous step.",
       "file_in_your_pico_browser": "file in your {device} browser.",
       "find_and_open_it_from_your_main_app_libr": "Find and open it from your main app library.",
       "find_and_open_it_from_your_unknown_sourc": "Find and open it from your \"Unknown Sources\" library.",
@@ -1103,17 +970,12 @@
       "get_the": "Get the",
       "go_back_to_step_1_and_select_your_platfo": "Go back to Step 1 and select your platform to see specific installation instructions.",
       "in_vrchat_go_to_settings_debug_and_set_l": "In {platformName}, go to Settings → Debug and set Logging to \"Full\".",
-      "install_apk": "Install APK",
       "launch_gallevr": "Launch {appName}",
-      "make_executable": "Make Executable",
       "open_gallevr": "Open {appName}",
       "open_the_app_from_your_desktop_or_start_": "Open the app from your desktop or Start Menu.",
       "open_the_file_and_follow_the_installatio": "Open the file and follow the installation wizard.",
       "please_select_a_platform": "Please select a platform:",
-      "right_click_the_appimage_file_go_to_permissions_a": "Right-click the AppImage file, go to Permissions, and check \"Allow executing file as program\".",
       "run_installer": "Run Installer",
-      "sideload_apk": "Sideload APK",
-      "use_sidequest_or_adb_to_install_the_down": "Use Side{device} or ADB to install the downloaded",
       "view_on_meta_store": "View on Meta Store",
       "resonite_integration": "Resonite Integration",
       "resonite_desc": "If you are using {appName} with Resonite, make sure you have the following installed to ensure a completely seamless experience with photo metadata tracking:",
@@ -1145,18 +1007,15 @@
     "profileheader": {
       "followers": "followers",
       "following": "following",
-      "gallevr_join_date": "{appName} Join Date",
       "joined_gallevr": "Joined {appName}",
       "joined_vrchat": "Joined {platformName}",
       "manage": "Manage",
       "profile_banner": "Profile banner",
-      "profile_link_copied": "Profile link copied!",
       "report_user": "Report User",
       "share_profile": "Share Profile",
       "this_user_is_not_registered_on_gallevr_d": "This user is not registered on {appName}. Displaying public {platformName} data.",
       "total_favorites": "Total Favorites",
       "views": "Views",
-      "vrchat_join_date": "{platformName} Join Date",
       "vrchat_profile": "{platformName} Profile",
       "block_user": "Block User",
       "unblock_user": "Unblock User",
@@ -1182,13 +1041,8 @@
       "posts": "Posts",
       "showcase": "Showcase"
     },
-    "publicgallerypage": {
-      "failed_to_load_photos": "Failed to load photos",
-      "please_log_in_to_favorite_photos": "Please log in to favorite photos"
-    },
     "reportmodal": {
       "additional_details": "Additional Details",
-      "failed_to_submit_report": "Failed to submit report",
       "failed_to_submit_report_please_try_again": "Failed to submit report. Please try again.",
       "harassment_or_bullying": "Harassment or Bullying",
       "illegal_content": "Illegal Content",
@@ -1230,30 +1084,12 @@
       "date_this_year": "This year",
       "date_today": "Today",
       "date_yesterday": "Yesterday",
-      "no_recent_searches": "No recent searches",
-      "recent_searches": "Recent Searches",
       "scroll_for_more": "Scroll for more results (Showing {current} of {total})",
       "search_date": "date: Search by date (March, last week, before 2025...)",
       "search_edited": "edited: Filter by edited status (yes/no)",
       "search_player": "player: Search by player name",
       "search_world": "world: Search by world name",
       "type_to_search": "Type to search for {type}..."
-    },
-    "searchresultspage": {
-      "discover_photos": "Discover photos",
-      "enter_a_search_term_above_to_find_users_": "Enter a search term above to find users and photos",
-      "find_users": "Find users",
-      "find_users_and_photos": "Find users and photos",
-      "loading_more_results": "Loading more results...",
-      "no_more_results_to_load": "No more results to load",
-      "no_photos_found_matching_your_search": "No photos found matching your search.",
-      "no_users_found_matching_your_search": "No users found matching your search.",
-      "results_for": "Results for",
-      "scroll_for_more_results": "Scroll for more results",
-      "search": "Search",
-      "search_users_or_photos": "Search users or photos...",
-      "start_your_search": "Start Your Search",
-      "users": "Users"
     },
     "settingspage": {
       "account": "Account",
@@ -1272,11 +1108,9 @@
       "language_es": "Español",
       "language_nl": "Nederlands",
       "language_ja": "日本語",
-      "manage_your_preferences_and_account": "Manage your preferences and account",
       "reduced_motion": "Reduced Motion",
       "select_format": "Select format...",
       "select_language": "Select language...",
-      "settings": "Settings",
       "sign_out": "Sign Out",
       "sign_out_description": "Sign out of this browser. You will need to sign in again to manage photos.",
       "ui_language": "UI Language",
@@ -1290,8 +1124,6 @@
       "go_home": "Go Home"
     },
     "setuppage": {
-      "gallevr_setup": "{appName} Setup",
-      "lets_get_you_set_up_in_just_a_few_minute": "Let's get you set up in just a few minutes.",
       "steps": {
         "connect": "Connect",
         "download": "Download",
@@ -1300,43 +1132,29 @@
       }
     },
     "sharetofeedmodal": {
-      "a_title_is_required_to_share_a_post": "A title is required to share a post.",
       "add_a_catchy_title": "Add a catchy title...",
-      "failed_to_share_post": "Failed to share post.",
       "landscape_avatar_event": "landscape, avatar, event",
-      "photo_shared_to_the_feed": "Photo shared to the feed!",
       "share_post": "Share Post",
       "show_world_data": "Show World Data",
       "show_player_tags": "Show Player Tags"
     },
     "sidebar": {
       "collapse": "Collapse",
-      "collapse_sidebar": "Collapse Sidebar",
       "expand": "Expand",
       "expand_sidebar": "Expand Sidebar",
       "go_to_landing_page": "Go to Landing Page",
       "profile": "Profile"
     },
     "successpage": {
-      "all_features_have_been_automatically_act": "All features have been automatically activated for your account. You can manage your subscription anytime from your profile settings.",
-      "eternal_gratitude": "My eternal gratitude",
-      "helps_me_keep_the_lights_on_and_the_serv": "helps me keep the lights on and the servers fast.",
-      "it_might_take_a_few_seconds_for_the_badg": "It might take a few seconds for the badge to appear everywhere as the cache refreshes. Thank you for your patience!",
-      "keeping_the_lights_on": "Keeping the Lights On",
-      "profile_update": "Profile Update",
       "return_home": "Return Home",
       "support": "support!",
       "thank_you_for_the": "Thank you for the",
-      "updating_your_profile_stats": "Updating your profile stats...",
       "view_your_profile": "View Your Profile",
       "what_youve_unlocked": "What you've unlocked",
-      "your_contribution_as_a": "Your contribution as a",
-      "your_donation_goes_directly_towards_runn": "Your donation goes directly towards running costs, image hosting, and keeping the website fast for everyone."
+      "donator": "Donator"
     },
     "supportpage": {
-      "always": "always",
       "any": "any",
-      "be_free_for_everyone_help_keep_it_that_w": "be free for everyone. Help keep it that way.",
       "benefits": {
         "100_highlights_day": "100 Highlights / day",
         "15_highlights_day": "15 Highlights / day",
@@ -1351,7 +1169,6 @@
         "early_access_features": "Early Access Features",
         "extra_image_filters": "Extra Image Filters",
         "heart_badge_on_profile": "Heart Badge on Profile",
-        "image_editor": "Image Editor",
         "keeping_the_lights_on": "Keep the lights on",
         "personal_branding_options": "Personal Branding Options",
         "priority_dev_support": "Priority Dev Support",
@@ -1370,25 +1187,16 @@
       "ensuring_your_data_stays_private_and_the": "Ensuring your data stays private and the site stays secure.",
       "every_bit_helps_maintain_gallevr_unlocks": "Every bit helps maintain {appName}. Unlocks the \"Donator\" badge!",
       "explore_tiers": "Explore Tiers",
-      "external_cloud_services_everything_is_ho": "external cloud services. Everything is hosted in-house and built by me. A huge shoutout to my friend",
       "failed_to_open_billing_portal": "Failed to open billing portal.",
       "failed_to_start_checkout": "Failed to start checkout. Are you logged in?",
       "failed_to_start_donation": "Failed to start donation.",
-      "for_providing_the_hosting_that_makes_thi": "for providing the hosting that makes this all possible.",
       "from_me_to_you": "From Me to You",
       "future_tech": "Future Tech",
-      "gallevr_is_a_passion_project_ive_been_wo": "{appName} is a passion project I've been working on solo for almost",
-      "gallevr_will": "{appName} will",
-      "help_keep_gallevr_growing": "Help keep {appName} growing!",
       "helping_me_keep_gallevr_running": "Helping me keep {appName} running.",
-      "hi_there_im": "Hi there, I'm",
       "how_your_donation_helps": "How your donation helps",
       "intro_paragraph_1": "Hi there, I'm {name} ! {appName} is a passion project I've been working on solo for almost {years} years . It's developed from scratch purely out of love for the VR community.",
       "intro_paragraph_2": "I've spent a long time figuring out how to keep this service free and unlimited for everyone across {windows}, {linux}, {quest}, and {pico} .",
       "intro_paragraph_3": "To keep your data private, I don't use {any} external cloud services. Everything is hosted in-house and built by me. A huge shoutout to my friend {venrey} for providing the hosting that makes this all possible.",
-      "its_developed_from_scratch_purely_out_of": ". It's developed from scratch purely out of love for the VR community.",
-      "ive_spent_a_long_time_figuring_out_how_t": "I've spent a long time figuring out how to keep this service free and unlimited for everyone across",
-      "linux": "{os}",
       "manage_my_subscription": "Manage My Subscription",
       "mo": "/mo",
       "monthly_membership": "Monthly Membership",
@@ -1399,10 +1207,8 @@
       "secure_stripe_payment": "Secure {service} Payment",
       "security_stability": "Security & Stability",
       "send_a_tip": "Send a Tip",
-      "stripe": "{service}",
       "subscribe_now": "Subscribe Now",
       "subscription_cancelled": "Subscription cancelled.",
-      "support_galle": "Support {appName}",
       "support_is_never_required_but_it_means_e": "Support is never required, but it means everything to keep {appName} alive. I've spent countless nights researching the proper way to build things rather than taking shortcuts, because I believe this community deserves tools that are built to last.",
       "supporting_development_of_new_communityf": "Supporting development of new community-focused VR features.",
       "tiers": {
@@ -1419,34 +1225,10 @@
           "name": "Supporter"
         }
       },
-      "to_keep_your_data_private_we_dont_use": "To keep your data private, I don't use",
-      "unlock_exclusive_badges_8k_photo_uploads": "Unlock exclusive badges, 8K photo uploads, and more with a monthly subscription.",
-      "venrey": "Venrey"
-    },
-    "useauth": {
-      "invalid_profile_response": "Invalid profile response"
-    },
-    "usecachemanagement": {
-      "all_caches_cleared_successfully": "All caches cleared successfully",
-      "data_refreshed_successfully": "Data refreshed successfully",
-      "failed_to_clear_cache_pattern": "Failed to clear cache pattern",
-      "failed_to_clear_caches": "Failed to clear caches",
-      "failed_to_refresh_data": "Failed to refresh data"
-    },
-    "usefavorites": {
-      "please_login_to_favorite_images": "Please login to favorite images"
-    },
-    "usefavoritesstate": {
-      "authentication_required": "Authentication required"
+      "unlock_exclusive_badges_8k_photo_uploads": "Unlock exclusive badges, 8K photo uploads, and more with a monthly subscription."
     },
     "useimagevieweractions": {
       "downloading_image": "Downloading image...",
-      "failed_to_delete_photo": "Failed to delete photo",
-      "failed_to_remove_photo_from_gallery": "Failed to remove photo from gallery",
-      "link_copied_to_clipboard": "Link copied to clipboard!",
-      "loading": "Loading...",
-      "not_authenticated": "No authentication token found",
-      "photo_deleted_successfully": "Photo deleted successfully",
       "converting_to_png": "Converting image to PNG...",
       "png_download_ready": "PNG conversion complete! Downloading...",
       "failed_to_convert_to_png": "Failed to convert image to PNG. Downloading original instead."
@@ -1455,29 +1237,11 @@
       "browser_notifications_are_blocked_please": "Browser notifications are blocked. Please enable them in your browser settings.",
       "browser_notifications_enabled_subscribin": "Browser notifications enabled! Subscribing to push...",
       "browser_notifications_were_not_enabled": "Browser notifications were not enabled.",
-      "cleared_all_notifications": "Cleared all notifications.",
-      "could_not_clear_notifications": "Could not clear notifications.",
-      "could_not_dismiss_notification": "Could not dismiss notification.",
-      "could_not_mark_notifications_as_read": "Could not mark notifications as read.",
-      "could_not_subscribe_to_push_notification": "Could not subscribe to push notifications.",
-      "could_not_subscribe_to_push_notifications": "Could not subscribe to push notifications.",
-      "failed_to_clear_all_notifications": "Failed to clear all notifications",
-      "failed_to_delete_notification": "Failed to delete notification",
-      "failed_to_fetch_notifications": "Failed to fetch notifications",
-      "failed_to_mark_all_as_read": "Failed to mark all as read",
-      "new_notification_title": "New Notification: {title}",
-      "push_notifications_are_not_supported_by_": "Push notifications are not supported by this browser.",
-      "successfully_subscribed_to_push_notifica": "Successfully subscribed to push notifications!"
-    },
-    "usephotogallery": {
-      "failed_to_fetch_photos_with_user": "Failed to fetch photos with user",
-      "no_authentication_token_found": "No authentication token found"
+      "new_notification_title": "New Notification: {title}"
     },
     "userprofileeditmodal": {
       "customize_your_presence": "Customize your presence",
       "failed_to_delete_account": "Failed to delete account",
-      "failed_to_upload_avatar": "Failed to upload avatar",
-      "failed_to_upload_banner": "Failed to upload banner",
       "save_changes": "Save Changes",
       "tabs": {
         "account": "Account",
@@ -1487,7 +1251,16 @@
         "privacy": "Privacy"
       },
       "this_will_permanently_delete_your_accoun": "This will permanently delete your account and all associated data.",
-      "your_account_has_been_deleted_successfully": "Your account has been deleted successfully"
+      "your_account_has_been_deleted_successfully": "Your account has been deleted successfully",
+      "are_you_absolutely_sure": "Are you absolutely sure?",
+      "this_will_delete": "This will delete:",
+      "delete_items": {
+        "photos": "All your photos",
+        "galleries": "All your galleries",
+        "profile": "Profile information",
+        "settings": "Account settings"
+      },
+      "delete_my_account": "Delete My Account"
     },
     "userprofilepage": {
       "are_you_sure_block": "Block this user? They won't be able to follow you or interact with your content.",
@@ -1525,16 +1298,9 @@
       "user_followed_successfully": "User followed successfully",
       "user_unfollowed_successfully": "User unfollowed successfully"
     },
-    "useuserprofilecontent": {
-      "failed_to_fetch_favorites": "Failed to fetch favorites",
-      "failed_to_fetch_gallery_metadata": "Failed to fetch gallery metadata",
-      "failed_to_fetch_gallery_photos": "Failed to fetch gallery photos",
-      "failed_to_fetch_user_posts": "Failed to fetch user posts"
-    },
     "usevrchatcache": {
       "already_refreshing_user_data_please_wait": "Already refreshing user data, please wait...",
       "failed_to_refresh_profile_data": "Failed to refresh profile data: {error}",
-      "failed_to_refresh_user_cache": "Failed to refresh user cache: {error}",
       "please_log_in_to_refresh_your_profile_data": "Please log in to refresh your profile data",
       "profile_data_refreshed_successfully": "Profile data refreshed successfully"
     },
@@ -1551,8 +1317,7 @@
       "no_public_photos_yet": "No Public Photos Yet",
       "photos_will_appear_here_when_users_make_": "Photos will appear here when users make them public",
       "unable_to_load_photos": "Unable to Load Photos",
-      "visit_world_in_vrchat": "Visit World in VRChat",
-      "you_must_be_logged_in_to_favorite_photos": "You must be logged in to favorite photos"
+      "visit_world_in_vrchat": "Visit World in VRChat"
     },
     "sharemodal": {
       "loading_collaborators": "Loading collaborators...",
@@ -1568,9 +1333,6 @@
       "title": "Social Links",
       "description": "Add links to your other social profiles. These will be displayed on your profile page for everyone to see.",
       "add_another_link": "Add Another Link"
-    },
-    "welcomepage": {
-      "fully_linked": "{app} is fully linked and syncing."
     },
     "brandingtab": {
       "locked_title": "Mega Supporter Exclusive",
@@ -1605,7 +1367,6 @@
         "photo": "photo",
         "profile": "profile"
       },
-      "reason": "Guideline broken",
       "reason_placeholder": "Pick a guideline",
       "reasons": {
         "nsfw_explicit": "Explicit or pornographic content",
@@ -1823,7 +1584,6 @@
     "stats": {
       "description": "Track the growth and activity of the GalleVR community.",
       "title": "Statistics",
-      "loading": "Loading statistics...",
       "total_users": "Total Verified Users",
       "total_photos": "Total Photos",
       "total_posts": "Total Feed Posts",
@@ -1833,14 +1593,12 @@
       "photo_to_post_ratio": "Photo to Post Ratio",
       "cumulative": "Cumulative Growth",
       "daily": "Daily Activity",
-      "timeframe": "Timeframe",
       "days_30": "Last 30 Days",
       "days_90": "Last 90 Days",
       "all_time": "All Time",
       "user_registrations": "User Registrations",
       "photo_uploads": "Photo Uploads",
       "feed_posts": "Feed Posts",
-      "growth_over_time": "GalleVR Growth Over Time",
       "error_loading": "Failed to load statistics. Please try again later."
     },
     "support": {
@@ -1891,35 +1649,19 @@
   },
   "sidebar": {
     "sign_out": "Sign Out",
-    "view_profile": "View Profile",
-    "link_platform_account": "Link {platform} account",
-    "linked_to_platform": "Linked to {platform}"
+    "link_platform_account": "Link {platform} account"
   },
   "welcomepage": {
-    "auto_sync": "Auto-sync all photos",
-    "auto_sync_desc": "Get the app to start syncing automatically.",
     "customize_profile": "Customize Profile",
-    "customize_profile_desc": "Personalize your presence.",
     "download_desktop_client": "Download Desktop Client",
     "explore_dashboard": "Explore My Dashboard",
-    "followers": "Followers",
-    "grab_desktop_app": "Grab the Desktop App",
-    "grab_desktop_app_desc": "Syncing requires the GalleVR application. Download, pair once, and it takes care of the rest forever.",
-    "loading_profile": "Loading profile preview...",
     "manual_warning_desc": "You are signed into the website, but you cannot automatically sync or upload your photos until you link the desktop application.",
     "manual_warning_title": "Link Desktop App to Upload",
-    "new_member": "New Member",
     "next_steps": "Next Steps",
-    "photos": "Photos",
-    "preview_profile": "Preview Profile",
     "share_galleries": "Share Galleries",
-    "share_galleries_desc": "Curate albums for the community.",
-    "subtitle": "Account created successfully. You are ready to level up your VRChat photography journey!",
     "title_welcome": "Welcome to"
   },
   "aboutpage": {
-    "title": "About GalleVR",
-    "subtitle": "Free, unlimited, and open source. Built with 💜 for the VRChat community.",
     "story_title": "My Story",
     "story_p1": "I made GalleVR because it was inconvenient to find and share my photos. The file explorer would stop responding, and I wanted a home for my photos that was private, but easy to share. GalleVR automatically tags your photos with the world and the players in it so you can find any photo with ease.",
     "story_p2": "So I built a place where you can just put everything. Instead of digging through your folders, you get a clean gallery of your memories, and a feed with the photos your friends are sharing. It's unlimited, free storage that's built with VR, and the people in it, in mind.",
@@ -1956,7 +1698,6 @@
       "login_q_desc": "No. If you sign up on the web or choose manual verification in the app, no credentials are required, and verification is done using your VRChat status."
     },
     "cta_title": "Ready to organize your VRChat memories?",
-    "cta_desc": "Set up GalleVR in just a few minutes. Sync your screenshots, find your friends, and start organizing your memories today.",
     "video_title": "Watch GalleVR in Action",
     "video_desc": "Take a quick walkthrough tour to see how automatically tagging, syncing, and organizing VRChat screenshots works."
   },

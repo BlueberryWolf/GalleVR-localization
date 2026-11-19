@@ -10,8 +10,6 @@
   },
   "authmodal": {
     "change_status_instruction": "本当にあなたであることを確認するため、VRChatのステータスを以下のコードに変更してください。",
-    "copied": "コピーしました！",
-    "copy": "コピー",
     "enter_username": "続行するにはVRChatのユーザー名を入力してください。",
     "find_account": "アカウントを検索",
     "found_you": "あなたですか？",
@@ -296,7 +294,9 @@
     "clear_search": "検索をクリア",
     "now": "今",
     "step_n": "ステップ {n}",
-    "manual": "手動"
+    "manual": "手動",
+    "are_you_sure": "本当によろしいですか？",
+    "copied": "コピーしました"
   },
   "components": {
     "accounttab": {
@@ -306,7 +306,6 @@
     },
     "accountverification": {
       "account_verification": "アカウント認証",
-      "after_verification_in_the_app_press_the_": "アプリ内での認証後、下の「続行」ボタンを押してください。",
       "already_friends_skip": "既にフレンドですか？スキップ",
       "primary_platform": "どのプラットフォームでプレイしていますか？",
       "vrchat_desc": "VRChatの表示名を使用して開始",
@@ -316,19 +315,7 @@
       "resonite_search_error": "このResoniteユーザーが見つかりませんでした。綴りを確認するか、表示名をお試しください。",
       "vrchat_search_error": "このVRChatユーザーが見つかりませんでした。綴りを確認するか、正確なVRChatユーザーIDを使用してください。",
       "verification_start_error": "認証の開始中に問題が発生しました。もう一度お試しください。",
-      "alternative_method_using_a_code_in_your_": "{platformName} のステータスにコードを入力する代替の認証方法です。",
-      "automatic_verification": "自動認証",
-      "automatic_verification_uses_a_secure_loc": "自動認証は安全なローカルログインプロセスを使用します。{platformName} の認証情報がGalleVRのサーバーに送信されることはありません。アプリの指示に従ってセットアップを開始してください。",
-      "back_to_options": "オプションに戻る",
       "link_your_vrchat_account_to_keep_your_ph": "{platformName} アカウントを連携して、写真をプライベートで安全に保ちます。認証情報は安全であり、GalleVRのサーバーには保存されません。",
-      "manual_verification": "手動認証",
-      "manual_verification_uses_a_unique_code_t": "手動認証では、{platformName} のステータスに設定する固有のコードを使用します。アプリがこの手順をご案内します。",
-      "next_step": "次のステップ:",
-      "the_recommended_method_secure_private_an": "推奨される方法です。安全でプライバシーが守られ、素早く完了します。",
-      "use_this_method_if_you_prefer_not_to_log": "{platformName} をローカルでログインしたくない場合や、自動認証が機能しない場合は、この方法を使用してください。",
-      "when_to_use": "使用するケース:",
-      "your_login_information_never_leaves_your": "ログイン情報がデバイスの外部に送信されることはありません。",
-      "your_privacy_is_key": "プライバシーについて:",
       "who_are_you": "あなたのアカウントはどちらですか？",
       "enter_user_id_instruction": "VRChatの表示名、ユーザーID (usr_...)、またはResoniteのユーザーID (U-...) を入力してください。",
       "is_this_you": "あなたですか？",
@@ -352,37 +339,26 @@
       "lookup_profile": "プロフィールを検索"
     },
     "adminbadgemodal": {
-      "assign": "割り当て",
-      "badge_updated": "バッジを更新しました",
       "done": "完了",
-      "error": "エラー: {error}",
-      "error_fetching_badges": "バッジの取得エラー: {error}",
       "fetching": "取得中...",
-      "manage_badges": "バッジの管理",
-      "remove": "削除"
+      "manage_badges": "バッジの管理"
     },
     "appearancetab": {
       "1200x400px_recommended": "推奨サイズ: 1200x400px",
       "avatar_image": "アバター画像",
-      "banner_image": "バナー画像",
       "change_banner": "バナーを変更",
       "customize_how_your_profile_looks_to_othe": "他のユーザーから見たプロフィールの外観をカスタマイズします",
       "profile_appearance": "プロフィールの外観",
       "supports_most_image_formats_lol": "ほとんどの画像フォーマットに対応しています",
-      "this_will_be_your_profile_picture_visibl": "これは全員に表示されるプロフィール写真になります。",
       "upload_new": "新しくアップロード"
     },
     "basicinfotab": {
-      "a_short_status_displayed_on_your_profile": "プロフィールに表示される短いステータス",
       "bio": "自己紹介",
       "display_name": "表示名",
       "how_you_want_to_be_known": "希望する表示名",
       "personal_information": "個人情報",
-      "tell_others_a_bit_about_yourself": "自分について少し教えてください",
       "tell_others_about_yourself": "自分について教えてください",
-      "this_will_be_your_public_display_name": "これは公開される表示名になります",
       "update_your_profile_information_visible_": "他のユーザーに表示されるプロフィール情報を更新します",
-      "whats_on_your_mind": "今どうしてる？",
       "status_placeholder": "今なにしてる？"
     },
     "batchactionstoolbar": {
@@ -394,31 +370,19 @@
     },
     "commentspanel": {
       "add_a_comment": "コメントを追加...",
-      "ago": "前",
       "be_the_first_to_comment": "最初のコメントを書きましょう",
-      "comment_deleted": "コメントを削除しました",
       "comments": "コメント",
       "comments_disabled_in_demo": "デモ版ではコメント機能は無効になっています",
-      "failed_to_add_comment": "コメントの追加に失敗しました",
-      "failed_to_delete_comment": "コメントの削除に失敗しました",
-      "failed_to_update_favorite": "お気に入りの更新に失敗しました",
       "like_this_comment": "このコメントにいいね",
       "no_comments_yet": "まだコメントはありません",
-      "now": "たった今",
-      "second": "秒",
-      "seconds": "秒",
       "your_profile": "あなたのプロフィール",
       "reply": "返信",
       "replying_to": "{name} に返信中"
-    },
-    "communityguidelinesheader": {
-      "help_us_keep_gallevr_a_safe_and_welcomin": "{appName} を安全で歓迎される場所にするためにご協力ください"
     },
     "communityguidelinespage": {
       "1_respect_and_conduct": "1. 尊重と行動",
       "2_content_guidelines": "2. コンテンツのガイドライン",
       "3_intellectual_property": "3. 知的財産",
-      "4_enforcement": "4. ルールの執行",
       "all_content_must_follow": "すべてのコンテンツは以下に従う必要があります:",
       "be_kind": "親切であること:",
       "content_depicting_illegal_acts_extreme_v": "違法行為、極端な暴力、または自傷行為を描写するコンテンツは許可されておらず、必要に応じて当局に通報します。",
@@ -438,13 +402,9 @@
       "only_upload_photos_that_you_have_taken_o": "自分が撮影した写真、または共有する許可を得ている写真のみをアップロードしてください。",
       "our_mission": "ミッション",
       "own_your_captures": "自身のキャプチャを使用すること:",
-      "permanent_ban_from_gallevr_services": "{appName} サービスからの永久BAN(利用停止)。",
-      "removal_of_the_offending_content": "違反コンテンツの削除。",
       "respect_creators": "クリエイターを尊重すること:",
       "see_something_wrong": "問題を見つけましたか？",
-      "temporary_suspension_of_your_account": "アカウントの一時的な凍結。",
       "treat_others_with_respect_harassment_bul": "他者を尊重して接してください。ハラスメント、いじめ、ヘイトスピーチはここでは許されません。",
-      "violations_of_these_guidelines_may_resul": "これらのガイドラインに違反した場合、以下のような結果を招く可能性があります:",
       "vrchat_tos_compliance": "{platformName} 利用規約の遵守:",
       "vrchats_terms_of_service": "{platformName} 利用規約",
       "we_reserve_the_right_to_determine_what_c": "モデレーションチームは、何が違反にあたるかを判断し、それに応じて措置を講じる権利を留保します。",
@@ -477,18 +437,12 @@
     },
     "connectweb": {
       "browse_photos": "写真を閲覧",
-      "button_youll_be_automatically_signed_in_": "ボタンをクリックしてください。ここで自動的にサインインされます。",
       "click_me": "クリック！",
       "code_expiration_info": "{appName} アプリに入力してすぐにペアリングできます。(有効期限: 10分)",
       "create_galleries": "ギャラリーを作成",
-      "just_one_click_away": "あと1クリックで完了",
-      "launch_the_gallevr_app_you_just_installe": "先ほどインストールした {appName} アプリを起動し、",
       "once_youre_in_you_can": "サインインすると、以下のことができます:",
-      "open_gallery": "「ギャラリーを開く」",
       "pair_instruction": "このアカウントとリンクさせるには、{appName} デスクトップアプリにこのコードを入力してください。",
-      "pair_with_desktop": "デスクトップアプリとペアリング",
       "share_moments": "思い出を共有",
-      "the_final_step_is_to_connect_the_app_to_": "最後のステップは、アプリをウェブサイトに接続することです。{appName} へようこそ！",
       "youre_all_set": "準備完了！",
       "generating_code": "コードを生成中...",
       "generate_code": "コードを生成"
@@ -520,29 +474,15 @@
       "pick_another_gallery": "別のギャラリーを選ぶ"
     },
     "creditspage": {
-      "android": "Android",
-      "anu_ui": "Anu UI",
-      "backend": "バックエンド",
       "camera_has_been_instrumental_in_gallevrs": "Cameraは {appName} の開発において重要な役割を果たし、{os}、ウェブ、{device} プラットフォーム全体で新機能を徹底的にテストしてくれました。彼のフィードバックとUIコンセプトはアプリのデザインと機能に直接形を与え、より直感的でユーザーフレンドリーな体験を作り上げました。",
       "core_team": "コアチーム",
-      "dart": "Dart",
       "every_share_helps_gallevr_grow": "シェアして {appName} を広めましょう！",
-      "express": "Express",
-      "flutter": "Flutter",
-      "frontend": "フロントエンド",
-      "im_in_charge_of_everything_at_gallevr_it": "私は {appName} のすべてを担当しています。最初は個人的な必要性から小さなスクリプトとして始まりましたが、世界中の人々と共有したいと思えるものに成長しました。私は {appName} を作る運命にあり、それを正しく作り上げる必要がありました。",
       "im_incredibly_grateful_to_misname_for_de": "{appName} のロゴをデザインし、プロジェクトを通じて貴重なデザインのアドバイスを提供してくれたmisnameに心から感謝しています。彼女の創造的な才能は {appName} の視覚的なアイデンティティを向上させ、より洗練されたプロフェッショナルなものにするのに貢献しました。",
       "intro_paragraph": "こんにちは、{name} です！{appName} は、私がほぼ {years} 年間ソロで取り組んできた情熱的なプロジェクトです。VRコミュニティへの純粋な愛からゼロから開発されました。",
-      "knex": "Knex",
-      "libwebp": "LibWebP",
       "logo_designer": "ロゴデザイナー",
-      "photo_watcher": "Photo Watcher",
-      "postgres": "Postgres",
-      "router": "ルーター",
       "sharers": "シェアしてくれた人たち",
       "special_thanks": "スペシャルサンクス",
       "supporters": "サポーター",
-      "technologies": "使用技術",
       "tester_roles": {
         "creator_and_developer": "クリエイター＆開発者",
         "lead_tester_and_ui_consultant": "リードテスター＆UIコンサルタント",
@@ -552,8 +492,6 @@
         "windows_quest": "Windows & Quest テスト"
       },
       "testers": "テスター",
-      "thanks_to_those_who_made_this_possible": "これを実現させてくれた皆さんに感謝します。",
-      "unocss": "UnoCSS",
       "vrchat_community": "{platformName} コミュニティ",
       "your_donations_help_keep_gallevr_running": "皆さんの寄付が {appName} の運営を支えています",
       "your_support_and_feedback_mean_the_world": "皆さんのサポートとフィードバックが私の全てです"
@@ -570,31 +508,19 @@
       "range_selected": "期間が選択されました"
     },
     "downloadapp": {
-      "download_apk": "APKをダウンロード",
-      "download_appimage": "AppImageをダウンロード",
-      "download_deb": ".deb をダウンロード",
-      "download_flatpak": ".flatpak をダウンロード",
-      "download_tar": ".tar.gz をダウンロード",
       "download_the_gallevr_app": "{appName} アプリをダウンロード",
       "first_choose_your_platform_the_app_is_re": "まず、プラットフォームを選択してください。ゲーム内から写真を認証およびアップロードするにはアプリが必要です。",
-      "for_linux": "Linux用",
       "for_pc_vr": "PC VR向け",
-      "in_review_sideload_available": "Meta Questストアで審査中です。お楽しみに！現在はサイドロードして利用可能です。",
       "linux_description": "Linux用の希望のパッケージ形式を選択してください。",
-      "linux_desktop": "Linux デスクトップ",
       "plug_and_play": "プラグアンドプレイ",
       "requires_sideloading": "サイドロードが必要です",
       "standalone_vr": "スタンドアロンVR"
-    },
-    "favoritesheader": {
-      "your_collection_of_favorite_memories": "お気に入りの思い出コレクション"
     },
     "favoritespage": {
       "mark_some_photos_as_favorites_to_see_the": "写真をお気に入りに登録すると、ここに表示されます",
       "no_favorite_photos_yet": "まだお気に入りの写真はありません"
     },
     "feedheader": {
-      "explore_the_latest_moments_from_the_comm": "コミュニティからの最新の瞬間を探索しましょう",
       "feed": "フィード"
     },
     "feedpage": {
@@ -608,14 +534,11 @@
       "empty_new_title": "新しい投稿はありません。",
       "empty_trending_desc": "後でまたチェックして、トレンドの投稿を見てみましょう。",
       "empty_trending_title": "現在トレンド of 投稿はありません。",
-      "failed_to_fetch_feed": "フィードの取得に失敗しました",
       "gallery": "ギャラリー",
-      "loading_feed": "フィードを読み込み中...",
       "new_post": "新規投稿",
       "next_post": "次の投稿",
       "photo": "写真",
       "previous_post": "前の投稿",
-      "post_not_found_or_you_do_not_have_access": "投稿が見つからないか、アクセス権がありません。",
       "share_gallery": "ギャラリーを共有",
       "share_photo": "写真を共有",
       "scroll_to_top": "トップに戻る",
@@ -624,23 +547,23 @@
     },
     "feedpostcard": {
       "delete_post": "投稿を削除",
-      "post_link_copied": "投稿のリンクをコピーしました！",
       "report_post": "投稿を通報",
       "this_action_cannot_be_undone_the_post_wi": "この操作は元に戻せません。投稿は完全に削除されます。"
     },
     "galleriesheader": {
-      "galleries": "ギャラリー",
-      "organize_and_share_your_vr_photos": "VR写真を整理して共有しましょう"
+      "galleries": "ギャラリー"
     },
     "galleriespage": {
       "create_a_gallery_to_organize_your_photos": "ギャラリーを作成して写真を整理しましょう",
       "failed_to_create_gallery": "ギャラリーの作成に失敗しました",
       "failed_to_delete_gallery": "ギャラリーの削除に失敗しました",
-      "failed_to_update_gallery": "ギャラリーの更新に失敗しました",
       "gallery_created_successfully": "ギャラリーを作成しました",
       "gallery_deleted_successfully": "ギャラリーを削除しました",
       "gallery_updated_successfully": "ギャラリーを更新しました",
-      "no_user_id_available": "ユーザーIDがありません"
+      "no_user_id_available": "ユーザーIDがありません",
+      "leave_gallery_confirm": "「{name}」から退出してもよろしいですか？",
+      "delete_gallery_confirm": "「{name}」を削除してもよろしいですか？",
+      "you_will_lose_access": "このギャラリーにアクセスできなくなります。"
     },
     "gallerycard": {
       "edit_gallery": "ギャラリーを編集"
@@ -682,7 +605,6 @@
       "select_instance_type": "インスタンスタイプを選択"
     },
     "galleryheader": {
-      "browse_your_vr_photos": "VR写真を閲覧する",
       "search": "検索..."
     },
     "gallerypage": {
@@ -692,10 +614,7 @@
     },
     "galleryselector": {
       "create_a_gallery": "ギャラリーを作成",
-      "failed_to_add_photo_to_gallery": "ギャラリーへの写真追加に失敗しました",
-      "no_description": "説明なし",
-      "no_galleries_available": "利用可能なギャラリーはありません",
-      "photo_added_to_gallery": "ギャラリーに写真を追加しました"
+      "no_galleries_available": "利用可能なギャラリーはありません"
     },
     "gallerytab": {
       "hide_gallery_from_profile": "プロフィールからギャラリーを非表示にする",
@@ -706,12 +625,8 @@
     "galleryviewer": {
       "added_count_photos_to_gallery": "ギャラリーに {count} 枚の写真を追加しました",
       "added_count_photos_to_gallery_partial": "{total} 枚中 {succeeded} 枚をギャラリーに追加しました（{failed} 枚失敗）",
-      "an_error_occurred_while_adding_photos": "写真の追加中にエラーが発生しました",
       "deleted_count_photos": "{count} 枚の写真を削除しました",
       "deleted_count_photos_partial": "{total} 枚中 {succeeded} 枚を削除しました（{failed} 枚失敗）",
-      "failed_to_add_photo": "写真の追加に失敗しました",
-      "failed_to_load_gallery": "ギャラリーの読み込みに失敗しました",
-      "failed_to_load_gallery_photos": "ギャラリーの写真の読み込みに失敗しました",
       "no_photos_found_in_this_gallery": "このギャラリーには写真が見つかりません",
       "search_gallery_photos": "ギャラリーの写真を検索...",
       "try_adjusting_your_search": "検索条件を調整してみてください"
@@ -721,7 +636,6 @@
       "default_sort": "デフォルト順",
       "filters": "フィルター:",
       "from_date": "開始: {date}",
-      "gallery_link_copied": "ギャラリーのリンクをコピーしました！",
       "share": "共有",
       "show_less": "一部を表示",
       "until_date": "終了: {date}",
@@ -733,7 +647,7 @@
       "database": "データベース",
       "disk": "ディスク",
       "every_10s": "10秒ごと",
-      "live_update": "ライブアップデート",
+      "live_update": "自動更新",
       "load_history": "履歴を読み込む",
       "postgresql": "PostgreSQL",
       "process": "プロセス",
@@ -749,14 +663,12 @@
       "instance": "インスタンス:"
     },
     "homeheader": {
-      "welcome_back": "おかえりなさい、",
-      "your_vr_photo_dashboard": "あなたのVR写真ダッシュボード"
+      "welcome_back": "おかえりなさい、"
     },
     "homepage": {
       "browse_search_and_manage_all_your_vr_pho": "すべてのVR写真を閲覧、検索、管理します。",
       "community_feed": "コミュニティフィード",
       "no_photos_of_you_by_others_found": "他の人が撮影したあなたとの写真はありません",
-      "photos_of_you_by_others": "他の人が撮ったあなたとの写真",
       "photos_you_are_in": "あなたが写っている写真",
       "photos_you_might_be_in": "あなたが写っている可能性のある写真",
       "no_photos_you_are_in_found": "写っている写真が見つかりません",
@@ -782,7 +694,6 @@
       "contrast": "コントラスト",
       "curves": "カーブ",
       "edit_image": "画像を編集",
-      "edits_applied_successfully": "編集内容を適用しました！",
       "free_filters": "無料フィルター",
       "mega": "メガ",
       "presets": "プリセット",
@@ -808,7 +719,6 @@
       "change_promo_image": "プロモーション画像を変更",
       "click_to_upload": "クリックしてアップロード",
       "failed_to_read_image_file": "選択した画像ファイルを読み込めませんでした",
-      "file_is_too_large_maximum_size_is_5mb": "ファイルが大きすぎます。最大サイズは5MBです。",
       "image_preview": "画像のプレビュー",
       "leave_empty_to_use_your_vrchat_profile_p": "空のままにすると、{platformName} のプロフィール写真が使用されます。",
       "or": "または",
@@ -827,10 +737,6 @@
       "could_not_load_image": "画像を読み込めませんでした",
       "draw_a_box_around_someone_to_tag_them": "タグ付けする人を四角で囲んでください",
       "edited_label": "(編集済み)",
-      "edited_photo_uploaded_successfully_reloa": "編集した写真をアップロードしました！再読み込み中...",
-      "failed_to_load_comments": "コメントの読み込みに失敗しました",
-      "failed_to_remove_tag": "タグの削除に失敗しました",
-      "failed_to_save_tag": "タグの保存に失敗しました",
       "filter_people_in_photo": "写真に写っている人をフィルター...",
       "finish_tagging": "タグ付けを終了",
       "finish_stickers": "ステッカー完了",
@@ -841,7 +747,6 @@
       "remove_tag": "タグを削除",
       "tag_people": "人をタグ付け",
       "tag_this_person": "この人をタグ付け",
-      "uploading_edited_photo": "編集した写真をアップロード中...",
       "flip_horizontal": "左右反転",
       "flipping_image": "画像を反転中..."
     },
@@ -849,9 +754,7 @@
       "are_you_sure_you_want_to_delete_this_photo": "この写真を削除してもよろしいですか？",
       "are_you_sure_you_want_to_delete_this_post_this_action_cannot_be_undone": "この投稿を削除してもよろしいですか？この操作は元に戻せません。",
       "are_you_sure_you_want_to_remove_this_photo_from_the_gallery": "この写真をギャラリーから削除してもよろしいですか？",
-      "downloading_image": "画像をダウンロード中...",
       "failed_to_delete_photo": "写真の削除に失敗しました",
-      "failed_to_remove_photo": "写真の除外に失敗しました",
       "failed_to_remove_photo_from_gallery": "ギャラリーからの写真の削除に失敗しました",
       "photo_deleted_successfully": "写真を削除しました",
       "photo_removed_from_gallery": "ギャラリーから写真を削除しました",
@@ -859,9 +762,7 @@
     },
     "imageviewercontrols": {
       "add_to_gallery": "ギャラリーに追加",
-      "added_count_photos_to_gallery": "{count} 枚の写真をギャラリーに追加しました",
       "copy_link": "リンクをコピー",
-      "deleted_count_photos": "{count} 枚の写真を削除しました",
       "download": "ダウンロード",
       "edit_photo": "写真を編集",
       "more_actions": "その他のアクション",
@@ -897,18 +798,15 @@
       "upgrade_to_upload": "Super Supporter にアップグレードして自分のステッカーをアップロード！",
       "delete_permanently": "完全に削除",
       "remove_from_saved": "保存済みから削除",
-      "delete_sticker": "ステッカーを削除"
+      "delete_sticker": "ステッカーを削除",
+      "delete_sticker_desc": "このステッカーはすべての写真とコメントから完全に削除されます。この操作は元に戻せません。"
     },
     "landingcta": {
       "download_app": "アプリをダウンロード",
-      "free_to_use": "無料で利用可能",
       "gallevr_is_free_with_unlimited_storage_j": "{appName} は無料で無制限のストレージを提供します。{platformName} アカウントを連携するだけで始められます。",
       "get_started_now": "今すぐ始める",
       "in_minutes": "数分で完了",
-      "instant_setup": "瞬時にセットアップ",
-      "join_the_vr_community_organizing_their_m": "{appName} で思い出を整理しているVRコミュニティに参加しましょう",
-      "no_extra_account_needed": "追加のアカウントは不要です。",
-      "private_by_default": "デフォルトでプライベート"
+      "no_extra_account_needed": "追加のアカウントは不要です。"
     },
     "landingdownload": {
       "become_a_supporter": "サポーターになる",
@@ -919,13 +817,11 @@
       "gallevr_is_a_solo_project_your_support_h": "{appName} は個人プロジェクトです。皆様のサポートが運営費を賄い、プラットフォームを維持する助けになります。",
       "join_our_amazing_supporters": "素晴らしいサポーターの仲間入りをしましょう！",
       "need_help": "お困りですか？",
-      "quest_pico": "{device} / {device}",
       "support_development": "開発を支援する",
       "support_gallevr": "{appName} を支援",
       "supporter_badge": "サポーターバッジ",
       "try_new_features_first": "新機能をいち早く試す",
-      "view_setup_guide": "セットアップガイドを見る",
-      "vr_application": "VRアプリ"
+      "view_setup_guide": "セットアップガイドを見る"
     },
     "landingfeatures": {
       "browse_on_your_phone_view_in_vr": "スマホで閲覧、VRで表示",
@@ -958,8 +854,6 @@
       "free_unlimited_and_built_with_love": "思い出を整理し、瞬時に見つけ、簡単に共有できる美しいギャラリーを。",
       "gallevr_app": "{appName} アプリ",
       "gallevr_is_a_social_platform_for_your_vr": "ごちゃごちゃしたフォルダから写真を探すのに疲れていませんか？",
-      "pathfinder_announcement": "今なら限定『パスファインダー』バッジをプレゼント",
-      "show_me_more": "もっと詳しく",
       "vr_photos": "居場所"
     },
     "landingjourney": {
@@ -974,54 +868,33 @@
     },
     "landingpage": {
       "a_social_platform_for_your_vr_photos_cap": "VR写真のためのソーシャルプラットフォーム。撮影、共有、そしてお気に入りの瞬間をすぐに見つけ出します。",
-      "authentication_failed": "認証に失敗しました",
-      "authentication_failed_please_try_again": "認証に失敗しました。もう一度お試しください。",
       "copyright_all_rights_reserved": "© {year} {appName}. All rights reserved.",
-      "other_stuff": "その他",
-      "watch_video": "紹介動画を見る",
-      "welcome_back": "おかえりなさい！"
+      "watch_video": "紹介動画を見る"
     },
     "landingshowcase": {
       "a_full_social_platform": "充実したソーシャルプラットフォーム",
       "back_to_gallery": "ギャラリーに戻る",
-      "build_your_brand_and_social_presence": "ブランドとソーシャルプレゼンスを構築",
       "features": {
         "favorites": {
           "description": "最高の瞬間にハートマークを付けましょう。お気に入りはすべてのデバイスで同期されます。",
-          "label": "お気に入り",
-          "title": "厳選されたお気に入り"
+          "label": "お気に入り"
         },
         "gallery": {
           "description": "フォルダを探し回ったり、あの最高のショットがどこにいったか悩んだりする必要はもうありません。すべてが期待通りの場所にあります。",
-          "label": "写真",
-          "title": "すべての写真がここに"
+          "label": "写真"
         },
         "profile": {
           "description": "最高のショットを披露し、フレンドをフォローしてメタバースでの彼らの最新の冒険をチェックしましょう。",
-          "label": "プロフィール",
-          "title": "あなたのVRアイデンティティ"
+          "label": "プロフィール"
         },
         "viewer": {
           "description": "すべての写真には、撮影場所とそこにいた人のメタデータが含まれています。プレイヤー名をタップするとプロフィールにアクセスできます。",
-          "label": "ビューア",
-          "title": "リッチディテールビューア"
+          "label": "ビューア"
         }
       },
-      "filter_as_you_type_find_what_you_want": "入力しながらフィルタリングし、欲しいものを見つける",
-      "find_your_photos_instantly": "写真を瞬時に見つける",
-      "follow_friends_to_see_their_latest_adven": "フレンドをフォローして最新の冒険を見る",
-      "gallevr": "{appName}",
       "heart_photos_in_the_gallery_to_see_them_": "ギャラリーで写真にハートを付けると、ここに表示されます",
       "i_was_tired_of_scrolling_through_endless": "終わりのないフォルダをスクロールするのにはもううんざりでした。だから、VRの思い出を閲覧、共有、交流するためのもっと良い方法を作りました。",
-      "instant_profile_access_for_anyone_presen": "写真に写っている人のプロフィールに瞬時にアクセス",
-      "mark_your_best_photos_as_favorites": "最高の写真をお気に入りにマークする",
-      "no_favorites_yet": "まだお気に入りはありません",
-      "oneclick_favoriting_from_any_view": "どの画面からでもワンクリックでお気に入り追加",
-      "remember_the_exact_world_and_instance": "正確なワールドとインスタンスを記録",
-      "see_every_player_present_in_the_photo": "写真に写っているすべてのプレイヤーを表示",
-      "showcase_your_journey_and_top_shots": "あなたの旅と最高のショットをショーケースで披露",
-      "syncs_instantly_across_all_your_devices": "すべてのデバイス間で瞬時に同期",
-      "your_best_moments_always_one_tap_away": "最高の瞬間へ、いつでもワンタップで"
+      "no_favorites_yet": "まだお気に入りはありません"
     },
     "landingtestimonials": {
       "hear_from_the_awesome_people_who_are_alr": "すでに {appName} を使っている素晴らしいユーザーの声を聞いてみましょう",
@@ -1039,11 +912,12 @@
       "no_additional_information": "追加情報なし",
       "photo_info": "写真情報",
       "players": "プレイヤー",
-      "world": "ワールド"
+      "world": "ワールド",
+      "file": "ファイル",
+      "photographer": "撮影者"
     },
     "notificationspanel": {
       "avatar_alt": "通知 {id} のアクターのアバター",
-      "get_notified_even_when_the_page_is_in_th": "ページがバックグラウンドにある場合でも通知を受け取れます。",
       "notifications": "通知",
       "you_have_no_notifications": "通知はありません。"
     },
@@ -1053,16 +927,12 @@
       "you_must_be_logged_in": "ログインする必要があります。",
       "you_must_be_logged_in_to_support_us": "サポートするにはログインする必要があります。"
     },
-    "photogallery": {
-      "failed_to_fetch_photos_with_user": "ユーザーとの写真の取得に失敗しました"
-    },
     "photopickermodal": {
       "clear_search": "検索をクリア",
       "filter_placeholder": "ワールド、プレイヤー、または日付でフィルター...",
       "loading_photos": "写真を読み込み中...",
       "no_photos_match": "フィルターに一致する写真はありません",
       "pick_one_photo": "ギャラリーから写真を1枚選択",
-      "pick_up_to_5_photos": "ギャラリーから写真を最大5枚選択",
       "photos_selected": "{count}枚の写真を選択中",
       "select": "選択",
       "select_a_photo": "写真を選択",
@@ -1083,13 +953,10 @@
     },
     "platforminstructions": {
       "apk": ".apk",
-      "appimage": ".AppImage",
       "download_and_open_the": "ダウンロードして開く:",
-      "download_appimage": "AppImageをダウンロード",
       "enable_vrchat_logging": "{platformName} のログ出力を有効にする",
       "exe": ".exe",
       "file": "ファイル。",
-      "file_from_the_previous_step": "前のステップのファイル。",
       "file_in_your_pico_browser": "{device} ブラウザでファイルを開きます。",
       "find_and_open_it_from_your_main_app_libr": "メインのアプリライブラリから見つけて開きます。",
       "find_and_open_it_from_your_unknown_sourc": "「提供元不明のアプリ」ライブラリから見つけて開きます。",
@@ -1103,17 +970,12 @@
       "get_the": "取得:",
       "go_back_to_step_1_and_select_your_platfo": "ステップ1に戻り、プラットフォームを選択して特定のインストール手順を確認してください。",
       "in_vrchat_go_to_settings_debug_and_set_l": "{platformName} 内で、Settings → Debug に進み、Logging を「Full」に設定します。",
-      "install_apk": "APKをインストール",
       "launch_gallevr": "{appName} を起動",
-      "make_executable": "実行権限を付与",
       "open_gallevr": "{appName} を開く",
       "open_the_app_from_your_desktop_or_start_": "デスクトップまたはスタートメニューからアプリを開きます。",
       "open_the_file_and_follow_the_installatio": "ファイルを開き、インストールウィザードに従います。",
       "please_select_a_platform": "プラットフォームを選択してください:",
-      "right_click_the_appimage_file_go_to_permissions_a": "AppImageファイルを右クリックし、「プロパティ」の「アクセス権」から「プログラムとして実行可能」にチェックを入れてください。",
       "run_installer": "インストーラーを実行",
-      "sideload_apk": "APKをサイドロード",
-      "use_sidequest_or_adb_to_install_the_down": "SidequestまたはADBを使用してダウンロードしたファイルをインストールします",
       "view_on_meta_store": "Metaストアで見る",
       "resonite_integration": "Resonite 連携",
       "resonite_desc": "Resonite で {appName} を使用する場合は、写真のメタデータ追跡を完全にシームレスに行うために、以下がインストールされていることを確認してください。",
@@ -1145,18 +1007,15 @@
     "profileheader": {
       "followers": "フォロワー",
       "following": "フォロー",
-      "gallevr_join_date": "{appName} 参加日",
       "joined_gallevr": "{appName} に参加",
       "joined_vrchat": "{platformName} に参加",
       "manage": "管理",
       "profile_banner": "プロフィールバナー",
-      "profile_link_copied": "プロフィールリンクをコピーしました！",
       "report_user": "ユーザーを通報",
       "share_profile": "プロフィールを共有",
       "this_user_is_not_registered_on_gallevr_d": "このユーザーは {appName} に登録されていません。公開されている {platformName} データを表示しています。",
       "total_favorites": "合計お気に入り数",
       "views": "表示回数",
-      "vrchat_join_date": "{platformName} 参加日",
       "vrchat_profile": "{platformName} プロフィール",
       "block_user": "ユーザーをブロック",
       "unblock_user": "ブロック解除",
@@ -1182,13 +1041,8 @@
       "posts": "投稿",
       "showcase": "ショーケース"
     },
-    "publicgallerypage": {
-      "failed_to_load_photos": "写真の読み込みに失敗しました",
-      "please_log_in_to_favorite_photos": "写真をお気に入りに追加するにはログインしてください"
-    },
     "reportmodal": {
       "additional_details": "追加の詳細",
-      "failed_to_submit_report": "通報の送信に失敗しました",
       "failed_to_submit_report_please_try_again": "通報の送信に失敗しました。もう一度お試しください。",
       "harassment_or_bullying": "ハラスメントまたはいじめ",
       "illegal_content": "違法なコンテンツ",
@@ -1230,30 +1084,12 @@
       "date_this_year": "今年",
       "date_today": "今日",
       "date_yesterday": "昨日",
-      "no_recent_searches": "最近の検索はありません",
-      "recent_searches": "最近の検索",
       "scroll_for_more": "さらに読み込む (表示中: {current} / {total})",
       "search_date": "date: 日付で検索 (3月、先週、before 2025 など)",
       "search_edited": "edited: 編集済みステータスでフィルター (yes/no)",
       "search_player": "player: プレイヤー名で検索",
       "search_world": "world: ワールド名で検索",
       "type_to_search": "{type} を検索中..."
-    },
-    "searchresultspage": {
-      "discover_photos": "写真を見つける",
-      "enter_a_search_term_above_to_find_users_": "上の検索バーにキーワードを入力して、ユーザーと写真を見つけてください",
-      "find_users": "ユーザーを見つける",
-      "find_users_and_photos": "ユーザーと写真を見つける",
-      "loading_more_results": "さらに結果を読み込み中...",
-      "no_more_results_to_load": "これ以上の結果はありません",
-      "no_photos_found_matching_your_search": "検索に一致する写真が見つかりません。",
-      "no_users_found_matching_your_search": "検索に一致するユーザーが見つかりません。",
-      "results_for": "検索結果:",
-      "scroll_for_more_results": "スクロールしてさらに結果を表示",
-      "search": "検索",
-      "search_users_or_photos": "ユーザーや写真を検索...",
-      "start_your_search": "検索を開始",
-      "users": "ユーザー"
     },
     "settingspage": {
       "account": "アカウント",
@@ -1272,11 +1108,9 @@
       "language_es": "スペイン語",
       "language_nl": "Nederlands",
       "language_ja": "日本語",
-      "manage_your_preferences_and_account": "設定とアカウントを管理します",
       "reduced_motion": "視差効果を減らす",
       "select_format": "フォーマットを選択...",
       "select_language": "言語を選択...",
-      "settings": "設定",
       "sign_out": "サインアウト",
       "sign_out_description": "このブラウザからサインアウトします。写真を管理するには再度サインインする必要があります。",
       "ui_language": "UI言語",
@@ -1290,8 +1124,6 @@
       "go_home": "ホームへ"
     },
     "setuppage": {
-      "gallevr_setup": "{appName} セットアップ",
-      "lets_get_you_set_up_in_just_a_few_minute": "数分でセットアップを完了しましょう。",
       "steps": {
         "connect": "接続",
         "download": "ダウンロード",
@@ -1300,43 +1132,29 @@
       }
     },
     "sharetofeedmodal": {
-      "a_title_is_required_to_share_a_post": "投稿を共有するにはタイトルが必要です。",
       "add_a_catchy_title": "魅力的なタイトルを追加...",
-      "failed_to_share_post": "投稿の共有に失敗しました。",
       "landscape_avatar_event": "風景、アバター、イベント",
-      "photo_shared_to_the_feed": "写真をフィードに共有しました！",
       "share_post": "投稿を共有",
       "show_world_data": "ワールド情報を表示",
       "show_player_tags": "プレイヤーのタグを表示"
     },
     "sidebar": {
       "collapse": "折りたたむ",
-      "collapse_sidebar": "サイドバーを折りたたむ",
       "expand": "展開",
       "expand_sidebar": "サイドバーを展開",
       "go_to_landing_page": "トップページへ",
       "profile": "プロフィール"
     },
     "successpage": {
-      "all_features_have_been_automatically_act": "すべてのアカウント機能が自動的に有効になりました。サブスクリプションは、プロフィール設定からいつでも管理できます。",
-      "eternal_gratitude": "開発者からの永遠の感謝",
-      "helps_me_keep_the_lights_on_and_the_serv": "サーバーを高速に保ち、運営を続ける助けになります。",
-      "it_might_take_a_few_seconds_for_the_badg": "キャッシュを更新しているため、バッジがすべての場所に反映されるまで数秒かかる場合があります。お待ちいただきありがとうございます！",
-      "keeping_the_lights_on": "運営の継続",
-      "profile_update": "プロフィールの更新",
       "return_home": "ホームに戻る",
       "support": "サポートを！",
       "thank_you_for_the": "ありがとうございます、",
-      "updating_your_profile_stats": "プロフィールのステータスを更新中...",
       "view_your_profile": "プロフィールを見る",
       "what_youve_unlocked": "アンロックされたもの",
-      "your_contribution_as_a": "あなたの貢献 (",
-      "your_donation_goes_directly_towards_runn": "あなたの寄付は、運営費、画像ホスティング、そしてウェブサイトを皆のために高速に保つために直接使われます。"
+      "donator": "寄付者"
     },
     "supportpage": {
-      "always": "ずっと",
       "any": "いかなる",
-      "be_free_for_everyone_help_keep_it_that_w": "皆のために無料で提供し続けるため、ご協力をお願いします。",
       "benefits": {
         "100_highlights_day": "1日100回のハイライト",
         "15_highlights_day": "1日15回のハイライト",
@@ -1351,7 +1169,6 @@
         "early_access_features": "新機能の早期アクセス",
         "extra_image_filters": "追加の画像フィルター",
         "heart_badge_on_profile": "プロフィールにハートバッジ",
-        "image_editor": "画像エディター",
         "keeping_the_lights_on": "サーバー維持への支援",
         "personal_branding_options": "パーソナルブランディングオプション",
         "priority_dev_support": "優先的な開発者サポート",
@@ -1370,25 +1187,16 @@
       "ensuring_your_data_stays_private_and_the": "データがプライベートに保たれ、サイトが安全に維持されることを保証します。",
       "every_bit_helps_maintain_gallevr_unlocks": "少しの支援が {appName} の維持に役立ちます。「寄付者」バッジがアンロックされます！",
       "explore_tiers": "支援プランを見る",
-      "external_cloud_services_everything_is_ho": "外部クラウドサービスは使用していません。すべては社内でホストされ、私が構築しています。親友の",
       "failed_to_open_billing_portal": "請求ポータルを開けませんでした。",
       "failed_to_start_checkout": "チェックアウトを開始できませんでした。ログインしていますか？",
       "failed_to_start_donation": "寄付を開始できませんでした。",
-      "for_providing_the_hosting_that_makes_thi": "に、これを可能にしているホスティングの提供について、大きな感謝を捧げます。",
       "from_me_to_you": "私からあなたへ",
       "future_tech": "未来の技術",
-      "gallevr_is_a_passion_project_ive_been_wo": "{appName} は、私が",
-      "gallevr_will": "{appName} は",
-      "help_keep_gallevr_growing": "{appName} の成長を支援しましょう！",
       "helping_me_keep_gallevr_running": "{appName} の運営にご協力ください。",
-      "hi_there_im": "こんにちは、私は",
       "how_your_donation_helps": "寄付がどのように役立つか",
       "intro_paragraph_1": "こんにちは、{name} です！{appName} は、私がほぼ {years} 年間ソロで取り組んできた情熱的なプロジェクトです。VRコミュニティへの純粋な愛からゼロから開発されました。",
       "intro_paragraph_2": "{windows}、{linux}、{quest}、そして {pico} などすべての環境において、このサービスを誰でも無料で無制限に利用できるようにする方法を見つけ出すために、長い時間を費やしました。",
       "intro_paragraph_3": "皆さんのデータをプライベートに保つため、{any} 外部クラウドサービスは使用していません。すべてインハウスでホストし、私が構築しています。これを実現するホスティングを提供してくれた友人の {venrey} に心から感謝しています。",
-      "its_developed_from_scratch_purely_out_of": "年間一人で取り組んできた情熱のプロジェクトです。VRコミュニティへの純粋な愛からゼロから開発されました。",
-      "ive_spent_a_long_time_figuring_out_how_t": "すべての環境において、このサービスを誰でも無料で無制限に利用できるようにする方法を見つけ出すために、長い時間を費やしました:",
-      "linux": "{os}",
       "manage_my_subscription": "サブスクリプションの管理",
       "mo": "/月",
       "monthly_membership": "月額メンバーシップ",
@@ -1399,10 +1207,8 @@
       "secure_stripe_payment": "安全な {service} 決済",
       "security_stability": "セキュリティと安定性",
       "send_a_tip": "チップを送る",
-      "stripe": "{service}",
       "subscribe_now": "今すぐ購読する",
       "subscription_cancelled": "サブスクリプションをキャンセルしました。",
-      "support_galle": "{appName} をサポート",
       "support_is_never_required_but_it_means_e": "サポートは決して義務ではありませんが、{appName} を存続させるためにはとても意味のあることです。このコミュニティには長く使えるツールがふさわしいと信じているからこそ、近道をせず、正しい構築方法を研究するために数え切れないほどの夜を費やしてきました。",
       "supporting_development_of_new_communityf": "コミュニティに焦点を当てた新しいVR機能の開発をサポートします。",
       "tiers": {
@@ -1419,34 +1225,10 @@
           "name": "サポーター"
         }
       },
-      "to_keep_your_data_private_we_dont_use": "データをプライベートに保つため、外部のクラウドサービスは使用していません:",
-      "unlock_exclusive_badges_8k_photo_uploads": "月額サブスクリプションで限定バッジや8K写真のアップロードなどをアンロックしましょう。",
-      "venrey": "Venrey"
-    },
-    "useauth": {
-      "invalid_profile_response": "無効なプロフィールレスポンス"
-    },
-    "usecachemanagement": {
-      "all_caches_cleared_successfully": "すべてのキャッシュを正常にクリアしました",
-      "data_refreshed_successfully": "データを正常に更新しました",
-      "failed_to_clear_cache_pattern": "キャッシュパターンのクリアに失敗しました",
-      "failed_to_clear_caches": "キャッシュのクリアに失敗しました",
-      "failed_to_refresh_data": "データの更新に失敗しました"
-    },
-    "usefavorites": {
-      "please_login_to_favorite_images": "画像をお気に入りに追加するにはログインしてください"
-    },
-    "usefavoritesstate": {
-      "authentication_required": "認証が必要です"
+      "unlock_exclusive_badges_8k_photo_uploads": "月額サブスクリプションで限定バッジや8K写真のアップロードなどをアンロックしましょう。"
     },
     "useimagevieweractions": {
       "downloading_image": "画像をダウンロード中...",
-      "failed_to_delete_photo": "写真の削除に失敗しました",
-      "failed_to_remove_photo_from_gallery": "ギャラリーからの写真削除に失敗しました",
-      "link_copied_to_clipboard": "リンクをクリップボードにコピーしました！",
-      "loading": "読み込み中...",
-      "not_authenticated": "認証トークンが見つかりません",
-      "photo_deleted_successfully": "写真を正常に削除しました",
       "converting_to_png": "画像をPNGに変換中...",
       "png_download_ready": "PNGへの変換が完了しました！ダウンロードを開始します...",
       "failed_to_convert_to_png": "PNGへの変換に失敗しました。元の画像をダウンロードします。"
@@ -1455,29 +1237,11 @@
       "browser_notifications_are_blocked_please": "ブラウザ通知がブロックされています。ブラウザの設定で有効にしてください。",
       "browser_notifications_enabled_subscribin": "ブラウザ通知が有効になりました！プッシュ通知を購読中...",
       "browser_notifications_were_not_enabled": "ブラウザ通知が有効になっていません。",
-      "cleared_all_notifications": "すべての通知をクリアしました。",
-      "could_not_clear_notifications": "通知をクリアできませんでした。",
-      "could_not_dismiss_notification": "通知を消去できませんでした。",
-      "could_not_mark_notifications_as_read": "通知を既読にできませんでした。",
-      "could_not_subscribe_to_push_notification": "プッシュ通知を購読できませんでした。",
-      "could_not_subscribe_to_push_notifications": "プッシュ通知を購読できませんでした。",
-      "failed_to_clear_all_notifications": "すべての通知のクリアに失敗しました",
-      "failed_to_delete_notification": "通知の削除に失敗しました",
-      "failed_to_fetch_notifications": "通知の取得に失敗しました",
-      "failed_to_mark_all_as_read": "すべて既読にする処理に失敗しました",
-      "new_notification_title": "新しい通知: {title}",
-      "push_notifications_are_not_supported_by_": "このブラウザはプッシュ通知をサポートしていません。",
-      "successfully_subscribed_to_push_notifica": "プッシュ通知の購読に成功しました！"
-    },
-    "usephotogallery": {
-      "failed_to_fetch_photos_with_user": "ユーザーとの写真取得に失敗しました",
-      "no_authentication_token_found": "認証トークンが見つかりません"
+      "new_notification_title": "新しい通知: {title}"
     },
     "userprofileeditmodal": {
       "customize_your_presence": "あなたの存在をカスタマイズ",
       "failed_to_delete_account": "アカウントの削除に失敗しました",
-      "failed_to_upload_avatar": "アバターのアップロードに失敗しました",
-      "failed_to_upload_banner": "バナーのアップロードに失敗しました",
       "save_changes": "変更を保存",
       "tabs": {
         "account": "アカウント",
@@ -1487,7 +1251,16 @@
         "privacy": "プライバシー"
       },
       "this_will_permanently_delete_your_accoun": "これによりアカウントとすべての関連データが完全に削除されます。",
-      "your_account_has_been_deleted_successfully": "アカウントが正常に削除されました"
+      "your_account_has_been_deleted_successfully": "アカウントが正常に削除されました",
+      "are_you_absolutely_sure": "本当に削除してもよろしいですか？",
+      "this_will_delete": "以下が削除されます：",
+      "delete_items": {
+        "photos": "すべての写真",
+        "galleries": "すべてのギャラリー",
+        "profile": "プロフィール情報",
+        "settings": "アカウント設定"
+      },
+      "delete_my_account": "アカウントを削除"
     },
     "userprofilepage": {
       "are_you_sure_block": "このユーザーをブロックしますか？ 相手はあなたをフォローしたり、コンテンツを操作したりできなくなります。",
@@ -1525,16 +1298,9 @@
       "user_followed_successfully": "ユーザーをフォローしました",
       "user_unfollowed_successfully": "ユーザーのフォローを解除しました"
     },
-    "useuserprofilecontent": {
-      "failed_to_fetch_favorites": "お気に入りの取得に失敗しました",
-      "failed_to_fetch_gallery_metadata": "ギャラリーメタデータの取得に失敗しました",
-      "failed_to_fetch_gallery_photos": "ギャラリーの写真の取得に失敗しました",
-      "failed_to_fetch_user_posts": "ユーザーの投稿の取得に失敗しました"
-    },
     "usevrchatcache": {
       "already_refreshing_user_data_please_wait": "すでにユーザーデータを更新中です、しばらくお待ちください...",
       "failed_to_refresh_profile_data": "プロフィールデータの更新に失敗しました: {error}",
-      "failed_to_refresh_user_cache": "ユーザーキャッシュの更新に失敗しました: {error}",
       "please_log_in_to_refresh_your_profile_data": "プロフィールデータを更新するにはログインしてください",
       "profile_data_refreshed_successfully": "プロフィールデータを正常に更新しました"
     },
@@ -1551,8 +1317,7 @@
       "no_public_photos_yet": "まだ公開写真はありません",
       "photos_will_appear_here_when_users_make_": "ユーザーが写真を公開すると、ここに表示されます",
       "unable_to_load_photos": "写真を読み込めません",
-      "visit_world_in_vrchat": "VRChatでワールドを訪問",
-      "you_must_be_logged_in_to_favorite_photos": "写真をお気に入りに追加するにはログインする必要があります"
+      "visit_world_in_vrchat": "VRChatでワールドを訪問"
     },
     "sharemodal": {
       "loading_collaborators": "共同編集者を読み込み中...",
@@ -1568,9 +1333,6 @@
       "title": "ソーシャルリンク",
       "description": "他のソーシャルプロフィールへのリンクを追加します。プロフィールページに表示され、誰でも見ることができます。",
       "add_another_link": "リンクを追加"
-    },
-    "welcomepage": {
-      "fully_linked": "{app} は完全に連携され、同期中です。"
     },
     "brandingtab": {
       "locked_title": "Mega Supporter 限定",
@@ -1605,7 +1367,6 @@
         "photo": "写真",
         "profile": "プロフィール"
       },
-      "reason": "違反したガイドライン",
       "reason_placeholder": "ガイドラインを選択",
       "reasons": {
         "nsfw_explicit": "露骨・ポルノ的なコンテンツ",
@@ -1823,7 +1584,6 @@
     "stats": {
       "description": "GalleVRコミュニティの成長とアクティビティを記録します。",
       "title": "統計",
-      "loading": "統計を読み込み中...",
       "total_users": "総認証ユーザー数",
       "total_photos": "総写真枚数",
       "total_posts": "総フィード投稿数",
@@ -1833,14 +1593,12 @@
       "photo_to_post_ratio": "写真と投稿の比率",
       "cumulative": "累積の成長",
       "daily": "日別のアクティビティ",
-      "timeframe": "期間",
       "days_30": "過去30日間",
       "days_90": "過去90日間",
       "all_time": "全期間",
       "user_registrations": "ユーザー登録数",
       "photo_uploads": "写真アップロード数",
       "feed_posts": "フィード投稿",
-      "growth_over_time": "GalleVRの成長推移",
       "error_loading": "統計の読み込みに失敗しました。後ほどもう一度お試しください。"
     },
     "support": {
@@ -1891,35 +1649,19 @@
   },
   "sidebar": {
     "sign_out": "サインアウト",
-    "view_profile": "プロフィールを表示",
-    "link_platform_account": "{platform} アカウントを連携",
-    "linked_to_platform": "{platform} に連携済み"
+    "link_platform_account": "{platform} アカウントを連携"
   },
   "welcomepage": {
-    "auto_sync": "すべての写真を自動同期",
-    "auto_sync_desc": "アプリを使って自動的に同期を開始します。",
     "customize_profile": "プロフィールをカスタマイズ",
-    "customize_profile_desc": "自分のページをカスタマイズしましょう。",
     "download_desktop_client": "デスクトップクライアントをダウンロード",
     "explore_dashboard": "ダッシュボードを見る",
-    "followers": "フォロワー",
-    "grab_desktop_app": "デスクトップアプリを入手",
-    "grab_desktop_app_desc": "同期にはGalleVRアプリが必要です。ダウンロードして一度ペアリングするだけで、あとはすべて自動で行われます。",
-    "loading_profile": "プロフィールのプレビューを読み込み中...",
     "manual_warning_desc": "ウェブサイトにはサインインしていますが、デスクトップアプリをリンクするまで、写真を自動的に同期またはアップロードすることはできません。",
     "manual_warning_title": "アップロードするにはデスクトップアプリをリンクしてください",
-    "new_member": "新規メンバー",
     "next_steps": "次のステップ",
-    "photos": "写真",
-    "preview_profile": "プロフィールをプレビュー",
     "share_galleries": "ギャラリーを共有",
-    "share_galleries_desc": "コミュニティ向けにアルバムを整理します。",
-    "subtitle": "アカウントが正常に作成されました。VRChatでの写真撮影の旅をレベルアップする準備が整いました！",
     "title_welcome": "ようこそ"
   },
   "aboutpage": {
-    "title": "GalleVRについて",
-    "subtitle": "無料、無制限、そしてオープンソース。VRChatコミュニティのために💜を込めて作られました。",
     "story_title": "私のストーリー",
     "story_p1": "VRChatの写真を整理したり共有したりするのが不便だったため、GalleVRを作りました。Windowsのファイルエクスプローラーを開こうとすると応答しなくなることが多く、プライベートでありながら簡単に共有できる写真の「ホーム」が欲しかったのです。GalleVRは写真が撮影されたワールドやその場にいたプレイヤーを自動的にタグ付けするため、どんな写真でも簡単に見つけることができます。",
     "story_p2": "そこで、すべてをまとめて置いておける場所を作りました。フォルダーを探し回る代わりに、思い出のクリーンなギャラリーと、フレンドが共有している写真のフィードが表示されます。VRと、そこにいる人々のことを考えて作られた、無料かつ無制限のストレージです。",
@@ -1956,7 +1698,6 @@
       "login_q_desc": "いいえ。ウェブサイトで登録する場合、またはアプリで手動認証を選択する場合は、ログイン情報は不要です。VRChatのステータスを利用して認証が行われます。"
     },
     "cta_title": "VRChatの思い出を整理する準備はできましたか？",
-    "cta_desc": "わずか数分でGalleVRをセットアップできます。スクリーンショットを同期し、フレンドを見つけ、今すぐバーチャルフォトグラフィのポートフォリオを作成しましょう。",
     "video_title": "紹介ビデオ",
     "video_desc": "スクリーンショットの自動タグ付け、同期、整理機能の実際の動作を動画でご確認いただけます。"
   },
